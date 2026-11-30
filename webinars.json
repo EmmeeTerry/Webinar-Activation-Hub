@@ -1,5 +1,5 @@
 {
-  "lastRefreshed": "2026-11-30T05:37:36.923017+00:00",
+  "lastRefreshed": "2026-11-30T17:59:41.458973+00:00",
   "webinars": [
     {
       "id": "the-economics-of-modern-storage-infrastructure-lower-risk-faster-ai-value-better-roi",
@@ -806,7 +806,7 @@
         "salesEmail": "https://hitachivantara.sharepoint.com/:w:/s/GlobalCampaignsAssets505/IQCmIkNUeK2TT71432dyoHjlASQelwA2WIGcL-N19KNY1PI?e=hVwfqm",
         "sdrEmail": null,
         "paidSocial": null,
-        "social": null,
+        "social": "https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fadvocacy.sproutsocial.com%2Fcurrent%2F15960800&data=05%7C02%7Csulochna.khokhrai%40hitachivantara.com%7C7c9d0ca635a94e0ffcea08df4ef168f3%7C18791e1761594f52a8d4de814ca8284a%7C0%7C0%7C639316470935987634%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=eH37QeFFQZ%2ByYMDzWTC4AvczSdf9xlhdiFw2hGWrwbs%3D&reserved=0",
         "attendance": null,
         "partnerCampaign": null
       },
@@ -825,7 +825,7 @@
           "type": "Webinar",
           "campaign": "AI Data Foundation",
           "useCase": "High Performance AI-Ready Infrastructure",
-          "url": "From AI Pilots to Production: Why Your Storage Strategy Matters",
+          "url": "https://www.brighttalk.com/webcast/12821/679754",
           "score": 6
         },
         {
@@ -1044,9 +1044,9 @@
     {
       "id": "from-ai-pilots-to-production-why-your-storage-strategy-matters",
       "title": "From AI Pilots to Production: Why Your Storage Strategy Matters",
-      "date": "2027-01-28",
-      "dateDisplay": "Jan 28, 2027",
-      "status": "Planned",
+      "date": "2027-01-21",
+      "dateDisplay": "Jan 21, 2027",
+      "status": "Upcoming",
       "campaign": "AI Data Foundation",
       "useCase": "High Performance AI-Ready Infrastructure",
       "audience": "Enterprise",
@@ -1057,11 +1057,11 @@
       "activationStatus": "Not Started",
       "readiness": "Planning",
       "whyUse": "Use this for enterprise conversations around high performance ai-ready infrastructure.",
-      "abstract": "",
+      "abstract": "What will it take to move your AI initiatives from pilot to production\u2014and is your storage ready? Join GigaOm analyst Whit Walters and Hitachi Vantara to explore the latest GigaOm Radar Report for Storage for AI Workloads and discover what sets AI storage leaders apart. Learn why Hitachi Vantara earned Leader and Fast Mover recognition, what to look for when evaluating storage for AI, and how Hitachi iQ helps bridge the gap between experimentation and production. Attend to gain a clearer perspective on the storage decisions that can shape your next step in AI.",
       "webinarImage": null,
       "marketoOutboundImage": null,
       "links": {
-        "watch": null,
+        "watch": "https://www.brighttalk.com/webcast/12821/679754",
         "marketingEmail": null,
         "salesEmail": null,
         "sdrEmail": null,
@@ -1085,7 +1085,7 @@
           "type": "Webinar",
           "campaign": "AI Data Foundation",
           "useCase": "High Performance AI-Ready Infrastructure",
-          "url": "From AI Pilots to Production: Why Your Storage Strategy Matters",
+          "url": "https://www.brighttalk.com/webcast/12821/679754",
           "score": 6
         },
         {
