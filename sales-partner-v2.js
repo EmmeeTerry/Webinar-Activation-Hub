@@ -491,7 +491,19 @@ const internalLinks=byId('internalTemplateLinks');
 internalLinks?.querySelector(':scope > p')?.remove();
 if(internalLinks&&!internalLinks.querySelector('details,form,button'))internalLinks.hidden=true;
 const translatePanel=byId('translatePanel');
-emailEditor.append(editHeading,editIntro,subjectLabel,emailSubject,...(translatePanel?[translatePanel]:[]),emailPreview,plainFields,sendHeading,compactHelp,actions,sendStatus,quickTools,secondaryActions,help,internalLinks);
+const continueBar=document.createElement('div');
+continueBar.id='previewContinue';
+continueBar.style.cssText='display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;border:1px solid #e0e5ed;border-radius:4px;background:#f8fafc;padding:10px 12px;margin:2px 0 10px';
+const previewHint=document.createElement('span');
+previewHint.textContent='Review the full email by scrolling inside the preview.';
+previewHint.style.cssText='color:#5c6470;font-size:12px';
+const nextStepButton=document.createElement('button');
+nextStepButton.type='button';nextStepButton.id='continueToSend';
+nextStepButton.textContent='Continue to Step 3: Send email ↓';
+nextStepButton.style.cssText='border:0;border-radius:3px;background:#ce0000;color:#fff;font-weight:700;padding:10px 13px;cursor:pointer;font-size:12px';
+nextStepButton.onclick=()=>sendHeading.scrollIntoView({behavior:'smooth',block:'start'});
+continueBar.append(previewHint,nextStepButton);
+emailEditor.append(editHeading,editIntro,subjectLabel,emailSubject,...(translatePanel?[translatePanel]:[]),emailPreview,plainFields,continueBar,sendHeading,compactHelp,actions,sendStatus,quickTools,secondaryActions,help,internalLinks);
 const editorStyle=document.createElement('style');
 editorStyle.textContent=[
  '.email-edit-instructions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:0 0 12px}',
