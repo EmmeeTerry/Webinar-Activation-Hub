@@ -22,7 +22,40 @@ sidebar.parentElement.insertBefore(filter,categoryLabel);
 filter.addEventListener('change',applyFilters);
 const requestedAudience=new URLSearchParams(location.search).get('audience');
 if(['Sales','PAM','Both'].includes(requestedAudience))filter.value=requestedAudience;
-byId('clearFilters').addEventListener('click',()=>{filter.value='All';applyFilters()});
+// Compact quick views: keep them together with the existing Clear filters action.
+const clearButton=byId('clearFilters');
+const quickViewRow=document.createElement('div');
+quickViewRow.className='email-quick-views';
+quickViewRow.setAttribute('aria-label','Email template quick views');
+quickViewRow.style.cssText='display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin:3px 0 11px';
+clearButton.parentNode.insertBefore(quickViewRow,clearButton);
+const quickViewButtons=[
+ ['PAM','View all To Partner'],
+ ['Sales','View all To Customer']
+].map(([audience,label])=>{
+ const button=document.createElement('button');
+ button.type='button';button.className='email-quick-view';
+ button.textContent=label;button.dataset.audience=audience;
+ button.style.cssText='font-size:11px;line-height:1.3;padding:7px 9px;border:1px solid #d0d7e2;background:#fff;color:#203047;border-radius:4px;cursor:pointer;flex:1 1 auto';
+ button.onclick=()=>{
+  byId('search').value='';byId('categoryFilter').value='';byId('regionFilter').value='';
+  filter.value=audience;showAllEmails=true;applyFilters();
+ };
+ quickViewRow.append(button);return button;
+});
+clearButton.textContent='Clear filters';
+clearButton.style.cssText='font-size:11px;line-height:1.3;padding:7px 9px;margin:0;border:0;background:transparent;text-decoration:underline;color:#546171;cursor:pointer';
+quickViewRow.append(clearButton);
+const priorAudienceChange=filter.onchange;
+filter.addEventListener('change',()=>{
+ for(const button of quickViewButtons){
+  const active=button.dataset.audience===filter.value&&!byId('search').value.trim()&&!byId('categoryFilter').value&&!byId('regionFilter').value;
+  button.style.fontWeight=active?'700':'400';
+  button.style.borderColor=active?'#bd0018':'#d0d7e2';
+ }
+});
+clearButton.addEventListener('click',()=>{filter.value='All';showAllEmails=true;applyFilters();for(const button of quickViewButtons){button.style.fontWeight='400';button.style.borderColor='#d0d7e2'}});
+
 const pageTitle=document.querySelector('header h1');if(pageTitle)pageTitle.textContent='Sales & PAM Email Template Hub';
 const eyebrow=document.querySelector('header .eyebrow');if(eyebrow)eyebrow.textContent='HITACHI VANTARA / SALES & PAM ENABLEMENT';
 const editorLabel=document.querySelector('.editor .kicker');if(editorLabel)editorLabel.textContent='CUSTOMER & PARTNER OUTREACH';
