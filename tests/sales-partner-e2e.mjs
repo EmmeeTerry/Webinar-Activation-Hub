@@ -31,7 +31,7 @@ try{
  // Flow: review the email (step 2), then send it (step 3).
  const order=await page.evaluate(()=>{const e=document.getElementById('edit');return [document.getElementById('richEmail'),e.querySelector('#eml'),document.getElementById('contactPersonalizeOptions')].map(n=>[...e.querySelectorAll('*')].indexOf(n))});
  assert(order[0]>=0&&order[0]<order[1]&&order[1]<order[2],'Preview, then Outlook send actions, then contact-list sending');
- const inCustomize=await page.evaluate(()=>{const subject=document.getElementById('subject'),panel=document.getElementById('translatePanel'),rich=document.getElementById('richEmail');return !!panel&&subject.compareDocumentPosition(panel)&Node.DOCUMENT_POSITION_FOLLOWING&&panel.compareDocumentPosition(rich)&Node.DOCUMENT_POSITION_FOLLOWING});
+ const inCustomize=await page.evaluate(()=>{const edit=document.getElementById('edit'),elements=[...edit.querySelectorAll('*')],subject=document.getElementById('subject'),panel=document.getElementById('translatePanel'),rich=document.getElementById('richEmail');return !!panel&&elements.indexOf(subject)>=0&&elements.indexOf(subject)<elements.indexOf(panel)&&elements.indexOf(panel)<elements.indexOf(rich)});
  assert(inCustomize,'Translate must be within Step 2 customization, between subject and email preview');
  await page.evaluate(()=>{window.Translator={create:async()=>({translate:async text=>'ES: '+text})}});
  await page.locator('#translationLanguage').selectOption('es');
