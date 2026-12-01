@@ -448,7 +448,7 @@ async function loadTranslationEngine(lang){
  translationStatus('Preparing translation… First use may require a download. The page remains usable.');
  if(workerLanguage!==lang){
   if(workerLanguage)stopTranslationWorker('A different language was selected');
-  workerLanguage=lang;modelLoadPromise=workerRequest('load',lang);
+  workerLanguage=lang;modelLoadPromise=workerRequest('load',lang).catch(error=>{stopTranslationWorker(error.message);throw error});
  }
  await modelLoadPromise;
  return text=>workerRequest('translate',lang,text);
@@ -511,8 +511,9 @@ async function applyTranslationSelection(){
   translationStatus('Translated. Review your email before sending.')
  }catch(error){
   if(request!==translationRequest||selected?.id!==old.id)return;
+  // Capture the selected language in the standalone fallback before restoring English.
+  if(window.parent!==window){updateTranslationFullTabLink();$('translationFullTab').hidden=false}
   langField.value='en';restoreTranslationOriginal();$('translationReset').hidden=true;
-  if(window.parent!==window){$('translationFullTab').hidden=false;updateTranslationFullTabLink()}
   const detail=String(error?.message||error||'Unknown error');
   const networkIssue=/failed to fetch|fetch dynamically|network|cdn|load failed|model|403|404|cors|timeout/i.test(detail);
   translationStatus(networkIssue
