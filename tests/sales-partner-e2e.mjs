@@ -61,6 +61,15 @@ try{
  }catch(error){return {ok:false,error:String(error?.message||error)}}});
  assert(realLibrary.ok,'Real translation library failed to load in Chrome: '+JSON.stringify(realLibrary));
  console.log('PASS: Real Transformers.js ES module loads and exposes translation pipeline and runtime');
+ const realResult=await page.evaluate(async()=>{try{
+  window.Translator=undefined;
+  const promise=(async()=>{const translate=await loadTranslationEngine('es');return await translate('Good morning, our partners.');})();
+  const output=await Promise.race([promise,new Promise((_,reject)=>setTimeout(()=>reject(Error('Real translation did not complete in 110 seconds')),110000))]);
+  return {ok:typeof output==='string'&&output.trim().length>0&&output.toLowerCase()!=='good morning, our partners.',output};
+ }catch(error){return {ok:false,error:String(error?.message||error)}}});
+ assert(realResult.ok,'Real Spanish translation failed: '+JSON.stringify(realResult));
+ console.log('PASS: Real Spanish language model downloaded and translated a sentence: '+realResult.output);
+
  await page.evaluate(()=>{window.Translator={create:async()=>({translate:async text=>'ES: '+text})}});
  await page.locator('#translationLanguage').selectOption('es');
  await page.waitForFunction(()=>document.querySelector('#translationStatus')?.textContent.includes('Translation applied'),{timeout:25000});
