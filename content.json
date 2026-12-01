@@ -1,5 +1,5 @@
 {
-  "lastRefreshed": "2026-11-30T11:57:55.289973+00:00",
+  "lastRefreshed": "2026-12-01T02:47:21.342694+00:00",
   "items": [
     {
       "id": "10-reasons-to-buy-build-or-borrow-ai-implementation-ebook-1",
@@ -204,17 +204,17 @@
     {
       "id": "from-ai-pilots-to-production-why-your-storage-strategy-matters-webinar-5",
       "title": "From AI Pilots to Production: Why Your Storage Strategy Matters | Webinar",
-      "url": null,
+      "url": "https://www.brighttalk.com/webcast/12821/679754",
       "type": "Webinar",
       "campaign": "AI Data Foundation",
       "useCase": "High Performance AI-Ready Infrastructure",
       "funnelStage": "MOFU",
       "ownerTeam": "Global Campaigns",
       "audience": "Enterprise",
-      "status": "Planned",
+      "status": "In Production",
       "region": "Global",
-      "publishDate": "2027-01-28",
-      "publishDateDisplay": "Jan 28, 2027",
+      "publishDate": "2027-01-21",
+      "publishDateDisplay": "Jan 21, 2027",
       "partnerUse": true,
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
@@ -233,7 +233,7 @@
       "publishedByVendor": "Hitachi Vantara",
       "notes": "",
       "actionRequired": "",
-      "abstract": "",
+      "abstract": "What will it take to move your AI initiatives from pilot to production\u2014and is your storage ready? Join GigaOm analyst Whit Walters and Hitachi Vantara to explore the latest GigaOm Radar Report for Storage for AI Workloads and discover what sets AI storage leaders apart. Learn why Hitachi Vantara earned Leader and Fast Mover recognition, what to look for when evaluating storage for AI, and how Hitachi iQ helps bridge the gap between experimentation and production. Attend to gain a clearer perspective on the storage decisions that can shape your next step in AI.",
       "webinarImage": null,
       "approvedNewsImageUrl": null,
       "newsAnnouncement": "Not Requested",
@@ -257,8 +257,8 @@
       "audience": "Enterprise",
       "status": "In Production",
       "region": "Global",
-      "publishDate": "2026-12-01",
-      "publishDateDisplay": "Dec 01, 2026",
+      "publishDate": "2026-12-08",
+      "publishDateDisplay": "Dec 08, 2026",
       "partnerUse": true,
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
@@ -12390,6 +12390,59 @@
       "fiscalYear": "",
       "fiscalQuarter": "",
       "issueType": ""
+    },
+    {
+      "id": "count-your-cores-before-you-count-your-vmware-renewal-512",
+      "title": "Count Your Cores Before You Count Your VMware Renewal",
+      "url": "https://community.hitachivantara.com/blogs/andre-gremett/2026/11/23/count-your-cores-before-you-count-your-vmware-renewal",
+      "type": "Blog",
+      "campaign": "Data Modernization & Resilience",
+      "useCase": "Data Platform Architectures & Economics",
+      "funnelStage": "MOFU",
+      "ownerTeam": "PMM",
+      "audience": "Enterprise",
+      "status": "Live",
+      "region": "Global",
+      "publishDate": "2026-11-24",
+      "publishDateDisplay": "Nov 24, 2026",
+      "partnerUse": true,
+      "paidMediaDate": null,
+      "paidMediaDateDisplay": "",
+      "primaryActivation": "",
+      "marketingEmail": null,
+      "outboundEmailEnterprise": null,
+      "outboundBannerEnterprise": null,
+      "marketoPreviewEnterprise": null,
+      "paidSocialAds": "https://community.hitachivantara.com/blogs/andre-gremett/2026/11/23/count-your-cores-before-you-count-your-vmware-renewal",
+      "salesEmail": "https://community.hitachivantara.com/blogs/andre-gremett/2026/11/23/count-your-cores-before-you-count-your-vmware-renewal",
+      "sdrEmail": null,
+      "usedInCampaign": "No",
+      "promotionDates": [
+        {
+          "channel": "Field activation",
+          "date": "Nov 30, 2026"
+        },
+        {
+          "channel": "Organic social",
+          "date": "Nov 30, 2026"
+        }
+      ],
+      "promotionPeriod": "",
+      "ownerIndividual": "Andy Gremett",
+      "publishedByVendor": "",
+      "notes": "Key message / Partner value  Give partners a timely, low-friction way to start VMware modernization conversations. The blog explains how qualifying one- or two-socket servers with 48 physical cores or fewer can benefit from lower per-node pricing for OpenShift Kubernetes Engine when Hitachi storage is attached or workloads run on Hitachi compute.  Customer challenge / Use case  Customers facing VMware renewals need practical modernization options that support virtual machines, containers or both without forcing every workload down the same infrastructure path.  Products / Technologies  Hitachi VSP One; Red Hat OpenShift Kubernetes Engine; VMware  Primary use cases  Move virtual machines off VMware Run VMs and containers side by side Support developer platform environments Support multi-cluster environments  Funnel stage  Top to Middle of Funnel  Competitive positioning  Provides partners with an alternative for VMware customers evaluating VCF or VVF renewals. For qualifying Hitachi-attached environments, the Red Hat program can also improve the economics of OpenShift on mainstream one- and two-socket servers.  Call to action  Read the blog and use it in VMware modernization conversations with customers whose renewals are approaching.  Suggested timing  Use with accounts approximately 6\u201312 months ahead of a VMware renewal. The Red Hat program is available for one year.  Content URL  Use the Community blog URL you provided for Count Your Cores Before You Count Your VMware Renewal.",
+      "actionRequired": "Create promotion plan",
+      "abstract": "Help partners start VMware modernization conversations by showing how qualifying customers can take advantage of a one-year Red Hat program with lower per-node pricing for OpenShift Kubernetes Engine on Hitachi-attached infrastructure.",
+      "webinarImage": null,
+      "approvedNewsImageUrl": null,
+      "newsAnnouncement": "Not Requested",
+      "newsPublishedUrl": null,
+      "newsPublishedDate": null,
+      "marketoOutboundImage": "https://community.hitachivantara.com/blogs/andre-gremett/2026/11/23/count-your-cores-before-you-count-your-vmware-renewal",
+      "partnerCampaignLink": null,
+      "fiscalYear": "FY27",
+      "fiscalQuarter": "Q3",
+      "issueType": "; No Promo"
     }
   ]
 }
