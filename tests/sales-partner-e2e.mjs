@@ -30,8 +30,26 @@ try{
  assert.equal(await filteredPage.locator('#audienceFilter').inputValue(),'PAM','To Partner audience should restore');
  assert.equal(await filteredPage.locator('#categoryFilter').inputValue(),partnerCategory,'Category filter should restore');
  assert((await filteredPage.locator('#count').innerText()).startsWith('Showing'),'Shared filtered view shows all matching partner templates');
+ // Quick audience views must reset competing filters without changing editor or sharing tools.
+ await filteredPage.locator('#search').fill('unlikely-example-query');
+ await filteredPage.locator('.email-quick-view[data-audience="PAM"]').click();
+ assert.equal(await filteredPage.locator('#audienceFilter').inputValue(),'PAM');
+ assert.equal(await filteredPage.locator('#search').inputValue(),'');
+ assert.equal(await filteredPage.locator('#categoryFilter').inputValue(),'');
+ assert.equal(await filteredPage.locator('#regionFilter').inputValue(),'');
+ const partnerCount=await filteredPage.evaluate(()=>matches().length);
+ assert(partnerCount>0,'View all To Partner must show matching templates');
+ await filteredPage.locator('.email-quick-view[data-audience="Sales"]').click();
+ assert.equal(await filteredPage.locator('#audienceFilter').inputValue(),'Sales');
+ const customerCount=await filteredPage.evaluate(()=>matches().length);
+ assert(customerCount>0,'View all To Customer must show matching templates');
+ await filteredPage.locator('#clearFilters').click();
+ assert.equal(await filteredPage.locator('#audienceFilter').inputValue(),'All');
+ assert.equal(await filteredPage.locator('#categoryFilter').inputValue(),'');
+ assert.equal(await filteredPage.locator('#search').inputValue(),'');
+ assert(await filteredPage.locator('#shareFilteredView').isVisible(),'Share filtered view stays available');
  await filteredPage.close();
- console.log('PASS: Share To Partner + category filtered view and restore exact filters');
+ console.log('PASS: Share filtered view plus compact To Partner / To Customer quick views and Clear filters');
 
  await page.locator('#contactPersonalizeOptions summary').click();
  const csv='First Name,Partner Company,Email,Your Name\nAlex,Sample Partner,alex@example.com,Sales Representative\n';
