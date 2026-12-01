@@ -11,6 +11,20 @@ try{
  await page.goto(url,{waitUntil:'domcontentloaded'});
  await page.locator('#title').filter({hasText:'Hitachi at CES 2027'}).waitFor({timeout:25000});
  await page.waitForFunction(()=>document.querySelector('#eml')?.disabled===false,{timeout:25000});
+ const libraryDiscovery=await page.evaluate(()=>{
+  const box=document.querySelector('#contentLibraryInvite'),side=document.querySelector('aside.side');
+  const sidebarCount=document.querySelector('#count');
+  return {insideSidebar:side?.contains(box),afterResults:!!(sidebarCount.compareDocumentPosition(box)&Node.DOCUMENT_POSITION_FOLLOWING),
+   headline:box?.querySelector('h3')?.textContent,
+   copy:box?.innerText,link:box?.querySelector('a')?.href,
+   topBanner:!!document.querySelector('main > #contentLibraryInvite')}
+ });
+ assert(libraryDiscovery.insideSidebar&&libraryDiscovery.afterResults,'Content Library discovery should sit beneath the email template list');
+ assert(!libraryDiscovery.topBanner,'Remove large banner above email editor');
+ assert(libraryDiscovery.copy.includes('To Customer')&&libraryDiscovery.copy.includes('To Partner'),'Explain customer and partner emails');
+ assert(libraryDiscovery.link.includes('Content-Library.aspx'),'Link to Content Library SharePoint page');
+ console.log('PASS: Compact Content Library discovery beneath email template sidebar');
+
  // Keep the real email preview within a bounded area so Step 3 is discoverable.
  const previewState=await page.evaluate(()=>({
   height:document.getElementById('richEmail').getBoundingClientRect().height,
