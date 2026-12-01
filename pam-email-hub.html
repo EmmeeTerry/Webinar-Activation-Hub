@@ -12,16 +12,14 @@
 <p id="outlookStatus" class="note" role="status" aria-live="polite"></p>
 
 <a href="#leadPersonalization" id="leadPersonalizationLink" style="font-size:12px;display:inline-block;margin:3px 0 8px">Personalize from a contact list</a>
-<details id="translatePanel" style="margin:10px 0 16px;padding:13px 15px;border:1px solid #dedee2;border-radius:4px;background:#fafafa">
-<summary style="cursor:pointer;font-size:14px;font-weight:700;color:#b50016">Translate this email for partners</summary>
-<p class="muted" style="font-size:12px;margin:9px 0">Translate the subject and message without rebuilding the email. For formatted emails, the translation worksheet preserves the original design, images and links. No content is sent to a translation service by this Hub.</p>
-<div style="display:flex;flex-wrap:wrap;gap:9px;align-items:center"><label for="translationLanguage" style="margin:0">Target language</label><select id="translationLanguage" style="width:auto;min-width:165px;padding:9px"><option value="">Select language</option><option>Spanish</option><option>Portuguese (Brazil)</option><option>French</option><option>German</option><option>Italian</option><option>Japanese</option><option>Korean</option><option>Chinese (Simplified)</option><option>Chinese (Traditional)</option><option>Other</option></select><button type="button" id="translationDownload" class="btn">Download translation worksheet</button><button type="button" id="translationReset" class="btn">Restore original email</button></div>
-<p class="muted" style="font-size:12px">1. Download the CSV worksheet. 2. Translate the text in its <strong>Translation</strong> column with your approved translation tool. Keep the IDs and original text unchanged. 3. Upload the completed worksheet below to apply the translation.</p>
-<label for="translationUpload">Upload completed translation worksheet (.csv)</label><input id="translationUpload" type="file" accept=".csv,text/csv" style="max-width:420px">
-<p id="translationStatus" role="status" aria-live="polite" class="muted" style="font-size:12px"></p>
-<p class="muted" style="font-size:12px">Review all translated wording and links, and send yourself a test email before sending to partners. Do not use unapproved translation services for confidential content.</p>
-</details>
-<label for="subject">Email subject</label><input id="subject"><iframe id="richEmail" hidden title="Formatted email editor" sandbox="allow-same-origin allow-popups allow-popups-to-escape-sandbox" style="width:100%;min-height:500px;height:700px;border:1px solid #caccd0;background:#fff;margin:12px 0"></iframe><p id="richEmailNote" class="muted" style="font-size:12px">Click in the email below to edit. Check the result in Outlook before sending.</p><div id="plainEmailFields"><label for="body">Email body — edit freely</label><textarea id="body"></textarea></div>
+<label for="subject">Email subject</label><input id="subject"><div id="translatePanel" style="margin:14px 0;padding:12px 14px;border:1px solid #dedee2;border-radius:4px;background:#fafafa">
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px">
+<label for="translationLanguage" style="font-size:13px;font-weight:700;margin:0">Translate email for partners</label>
+<select id="translationLanguage" aria-label="Translate email into language" style="width:auto;min-width:165px;padding:9px">
+<option value="en">English (original)</option><option value="es">Spanish</option><option value="pt">Portuguese</option><option value="fr">French</option><option value="de">German</option><option value="ja">Japanese</option></select>
+<button type="button" id="translationReset" class="btn" hidden>Restore original</button>
+</div><p id="translationStatus" role="status" aria-live="polite" class="muted" style="font-size:12px;margin:8px 0 0">Choose a language to translate the subject and email automatically. Review the translation before sending.</p>
+</div><iframe id="richEmail" hidden title="Formatted email editor" sandbox="allow-same-origin allow-popups allow-popups-to-escape-sandbox" style="width:100%;min-height:500px;height:700px;border:1px solid #caccd0;background:#fff;margin:12px 0"></iframe><p id="richEmailNote" class="muted" style="font-size:12px">Click in the email below to edit. Check the result in Outlook before sending.</p><div id="plainEmailFields"><label for="body">Email body — edit freely</label><textarea id="body"></textarea></div>
 <div id="leadPersonalization" class="panel" tabindex="-1" style="padding:14px;margin:12px 0;background:#fafafa;scroll-margin-top:22px"><strong>Personalize from a lead list</strong><p class="muted">Upload a CSV file with columns such as <strong>First Name, Partner Company, Event Name*, Your Name, and Email</strong>. Use the sample file below.<br><em>*Event Name is optional (for event emails only).</em></p><div style="margin:10px 0"><button class="btn" id="csvTemplate" type="button">Download sample CSV</button></div><input type="file" id="leadFile" accept=".csv,text/csv"><label for="leadSelect">Choose recipient</label><select id="leadSelect" style="width:100%;padding:10px;border:1px solid #ccc"><option value="">No list loaded</option></select><div id="leadStatus" class="muted" role="status"></div></div>
 
 <details id="internalTemplateLinks" class="email-secondary" style="margin-top:14px;padding:10px 12px;border-top:1px solid #dedee2"><summary>Internal template links</summary><p>Copy a link to this template for a colleague.</p><button id="shareLink" class="btn">Copy internal template link</button></details>
@@ -113,7 +111,7 @@ function featuredEmails(arr){return [...arr].sort(newestFirst).slice(0,6)}
 function render(){const filtered=matches();const limited=!showAllEmails&&!$('search').value.trim()&&!$('categoryFilter').value&&!$('regionFilter').value;const shown=limited?featuredEmails(filtered):filtered;$('emails').replaceChildren();if(selected?.id==='resource-draft'){const b=document.createElement('button');b.className='email-item active';b.append(textEl('strong',selected.title),textEl('span','Custom draft from selected resource','pill'));b.onclick=()=>choose(selected);$('emails').append(b)}for(const item of shown){const b=document.createElement('button');b.className='email-item'+(selected?.id===item.id?' active':'');b.append(textEl('strong',item.title),textEl('span',item.category+(item.region?' · '+item.region:'')+' · '+(item.status||'Draft'),'pill'));b.onclick=()=>choose(item);$('emails').append(b)}$('count').textContent=(limited?'Featured templates: ':'Showing ')+shown.length+' of '+items.length+' email templates';$('toggleAllEmails').style.display=limited||showAllEmails?'block':'none';$('toggleAllEmails').textContent=showAllEmails?'Show featured templates':'Browse all '+items.length+' templates';if(!shown.length)$('emails').append(textEl('p','No matching templates. Try clearing filters.','empty'));}
 function applyFilters(){if(selected?.id==='resource-draft'){render();return}const found=matches();if(found.length&&(!selected||!found.some(x=>x.id===selected.id))){choose(found[0]);return}if(!found.length){$('edit').hidden=true;$('title').textContent='No matching email templates'}else if(selected){$('edit').hidden=false;$('title').textContent=selected.title}render()}
 function choose(item){
- $('translationUpload').value='';$('translationStatus').textContent='';
+ translationRequest++;translationOriginal=null;$('translationLanguage').value='en';$('translationLanguage').disabled=false;$('translationReset').hidden=true;translationStatus('Choose a language to translate the subject and email automatically. Review the translation before sending.');
  if(!item.htmlBody && item.body){
   const body=item.body.replace(/^Hi \[First Name\],?[ \t]*\r?\n+/i,'').replace(/\r?\n+Best,\s*\[Your Name\](?:\s*Partner Account Manager \| Hitachi Vantara)?(?:\s*Hitachi Vantara)?(?=\s|$)/gi,'');
   if(body!==item.body)item={...item,body};
@@ -358,62 +356,105 @@ $('shareLink').onclick=async()=>{if(!selected)return;const link=new URL(PAM_HUB_
   for(const key of hubContextKeys)if(key!=='email'&&current.searchParams.has(key))link.searchParams.set(key,current.searchParams.get(key));
  }else{const audience=selected.audience||'PAM';if(audience!=='Both')link.searchParams.set('audience',audience);link.searchParams.set('email',selected.id)}
  try{await navigator.clipboard.writeText(link.href);$('shareLink').textContent='Link copied!';setTimeout(()=>$('shareLink').textContent='Copy link to this email',1600)}catch(e){prompt('Copy this email link:',link.href)}};
-function translationSegments(html){
- const doc=new DOMParser().parseFromString(html,'text/html'),walker=doc.createTreeWalker(doc.body,NodeFilter.SHOW_TEXT),nodes=[];
- let node;while((node=walker.nextNode())){
-  if(!node.nodeValue.trim()||node.parentElement?.closest('script,style,noscript,svg,textarea'))continue;
-  nodes.push(node);
- }
- return {doc,nodes};
-}
-function translationRows(){
- if(!selected)return [];
- const rows=[['subject',$('subject').value]];
- if(selected.htmlBody){
-  const rich=currentRichHtml();
-  const parsed=translationSegments(rich||selected.htmlBody);
-  for(let i=0;i<parsed.nodes.length;i++)rows.push(['text-'+i,parsed.nodes[i].nodeValue.trim()]);
- }else rows.push(['body',$('body').value]);
- return rows;
-}
-function makeCsvCell(s){return '"'+String(s??'').replace(/"/g,'""')+'"'}
-$('translationDownload').onclick=()=>{
- if(!selected)return;
- const rows=translationRows();const lang=$('translationLanguage').value;
- if(!lang){$('translationStatus').textContent='Choose a target language first.';return}
- const csv='\uFEFF'+'ID,Original,Translation\r\n'+rows.map(([id,original])=>[id,original,''].map(makeCsvCell).join(',')).join('\r\n')+'\r\n';
- download(csv,'PAM-Email-Translation-'+lang.replace(/[^a-z0-9]+/gi,'-')+'.csv','text/csv;charset=utf-8');
- $('translationStatus').textContent='Worksheet downloaded for '+lang+'. Translate only the Translation column, then upload the CSV here.';
-};
-$('translationUpload').onchange=async e=>{
- const file=e.target.files?.[0];if(!file||!selected)return;
- try{
-  if(file.size>4e6)throw Error('Choose a CSV smaller than 4 MB.');
-  const language=$('translationLanguage').value;if(!language)throw Error('Choose the target language before uploading.');
-  const data=csvParse((await file.text()).replace(/^\uFEFF/,''));
-  if(data.length<2)throw Error('The worksheet is empty.');
-  const headers=data.shift().map(v=>v.trim().toLowerCase());
-  const idx={id:headers.indexOf('id'),original:headers.indexOf('original'),translation:headers.indexOf('translation')};
-  if(Object.values(idx).some(v=>v<0))throw Error('Worksheet must contain ID, Original and Translation columns.');
-  const translations=new Map();for(const row of data){const id=(row[idx.id]||'').trim(),translated=(row[idx.translation]||'').trim();if(id&&translated){if(translations.has(id))throw Error('Duplicate translation ID: '+id);translations.set(id,{original:row[idx.original]||'',translated})}}
-  const originals=translationRows(),expected=new Map(originals);
-  if(!translations.size)throw Error('No translations were provided. Fill the Translation column first.');
-  for(const [id,value] of translations){if(!expected.has(id))throw Error('Unexpected translation ID '+id+'. Download a fresh worksheet for this template.');if(expected.get(id)!==value.original)throw Error('The original wording for '+id+' has changed. Download a new worksheet and retry.')}
-  if(translations.has('subject'))$('subject').value=translations.get('subject').translated.replace(/[\r\n]+/g,' ');
-  if(selected.htmlBody){
-   const html=currentRichHtml()||selected.htmlBody,{doc,nodes}=translationSegments(html);
-   for(let i=0;i<nodes.length;i++){const value=translations.get('text-'+i);if(value)nodes[i].nodeValue=nodes[i].nodeValue.replace(nodes[i].nodeValue.trim(),value.translated)}
-   const result='<!doctype html><html><head>'+doc.head.innerHTML+'</head>'+doc.body.outerHTML+'</html>';
-   const frame=$('richEmail');
-   frame.addEventListener('load',()=>{frame.dataset.edited='yes';resizeRichEmail()},{once:true});
-   loadRichEmail(result);
-  }else if(translations.has('body'))$('body').value=translations.get('body').translated;
-  $('translationStatus').textContent='Applied '+translations.size+' translated sections in '+language+'. Review the email and send a test before sharing with partners.';
-  $('outlookStatus').textContent='Translated draft ready to review. Check the formatted layout and links before sending.';
- }catch(err){$('translationStatus').textContent='Could not apply translation: '+err.message}
-};
-$('translationReset').onclick=()=>{if(selected)choose(selected)};
 
+const translatorModels={es:'opus-mt-en-es',pt:'opus-mt-en-ROMANCE',fr:'opus-mt-en-fr',de:'opus-mt-en-de',ja:'opus-mt-en-jap'};
+let translationPipeline=null,translationModel='',translationRequest=0,translationOriginal=null;
+function translationStatus(message){$('translationStatus').textContent=message}
+function captureOriginalForTranslation(){
+ const html=selected?.htmlBody?currentRichHtml():null;
+ return {id:selected?.id,subject:$('subject').value,body:$('body').value,html:html||selected?.htmlBody||null}
+}
+function restoreTranslationOriginal(){
+ if(!translationOriginal)return;
+ $('subject').value=translationOriginal.subject;$('body').value=translationOriginal.body;
+ if(translationOriginal.html){
+  loadRichEmail(translationOriginal.html);
+  $('richEmail').addEventListener('load',()=>{$('richEmail').dataset.edited='yes';resizeRichEmail()},{once:true});
+ }
+}
+async function loadTranslationEngine(lang){
+ if(window.Translator?.create){
+  try{
+   const translator=await window.Translator.create({sourceLanguage:'en',targetLanguage:lang,monitor(m){m.addEventListener('downloadprogress',event=>{translationStatus('Preparing translation: '+Math.round(event.loaded*100)+'%')})}});
+   return async text=>translator.translate(text)
+  }catch(error){}
+ }
+ translationStatus('Preparing the '+$('translationLanguage').selectedOptions[0].textContent+' language model. First use may require a download.');
+ const {pipeline,env}=await import('https://cdn.jsdelivr.net/npm/@xenova/transformers@2.17.2/dist/transformers.min.js');
+ env.allowLocalModels=false;env.backends.onnx.wasm.numThreads=1;
+ if(translationModel!==lang||!translationPipeline){
+  if(translationPipeline?.dispose)await translationPipeline.dispose();
+  translationPipeline=null;translationModel='';
+  translationPipeline=await pipeline('translation','Xenova/'+translatorModels[lang],{quantized:true});
+  translationModel=lang
+ }
+ return async text=>{const result=await translationPipeline((lang==='pt'?'>>pt<< ':'')+text,{max_new_tokens:512});return result[0]?.translation_text||''}
+}
+async function translateEmailPhrase(value,translate){
+ const chunks=String(value).split(/(https?:\/\/[^\s<>"']+|\[[^\]]+\]|\n+)/gi),out=[];
+ for(const chunk of chunks){
+  if(!chunk.trim()||/^https?:\/\//i.test(chunk)||/^\[[^\]]+\]$/.test(chunk)||/^\n+$/.test(chunk)){out.push(chunk);continue}
+  const lead=chunk.match(/^\s*/)[0],tail=chunk.match(/\s*$/)[0],raw=chunk.trim();
+  if(!/[A-Za-z]/.test(raw)){out.push(chunk);continue}
+  const result=await translate(raw);
+  if(!result?.trim())throw Error('Translation engine returned empty text');
+  out.push(lead+result.trim()+tail)
+ }
+ return out.join('')
+}
+function editableEmailTextNodes(doc){
+ const walker=doc.createTreeWalker(doc.body,NodeFilter.SHOW_TEXT),nodes=[];let node;
+ while((node=walker.nextNode())){
+  if(!node.nodeValue.trim()||node.parentElement?.closest('script,style,noscript,svg,textarea'))continue;
+  if(/^https?:\/\//i.test(node.nodeValue.trim()))continue;
+  nodes.push(node)
+ }
+ return nodes
+}
+async function applyTranslationSelection(){
+ if(!selected)return;
+ const request=++translationRequest,lang=$('translationLanguage').value;
+ if(lang==='en'){
+  restoreTranslationOriginal();$('translationReset').hidden=true;
+  translationStatus('English original restored.');return
+ }
+ if(!translatorModels[lang]){translationStatus('This language is not yet supported.');return}
+ if(!translationOriginal||translationOriginal.id!==selected.id)translationOriginal=captureOriginalForTranslation();
+ const old=translationOriginal,langField=$('translationLanguage');
+ langField.disabled=true;$('translationReset').disabled=true;
+ translationStatus('Preparing translation…');
+ try{
+  const translate=await loadTranslationEngine(lang);
+  if(request!==translationRequest||selected?.id!==old.id)return;
+  translationStatus('Translating subject and email. The original design and links will be kept.');
+  const subject=await translateEmailPhrase(old.subject,translate);
+  let body=old.body,html=null;
+  if(old.html){
+   const doc=new DOMParser().parseFromString(old.html,'text/html'),nodes=editableEmailTextNodes(doc);
+   for(const node of nodes){
+    if(request!==translationRequest||selected?.id!==old.id)return;
+    node.nodeValue=await translateEmailPhrase(node.nodeValue,translate)
+   }
+   html='<!doctype html><html><head>'+doc.head.innerHTML+'</head>'+doc.body.outerHTML+'</html>'
+  }else body=await translateEmailPhrase(old.body,translate);
+  if(request!==translationRequest||selected?.id!==old.id)return;
+  $('subject').value=subject;
+  if(html){
+   loadRichEmail(html);
+   $('richEmail').addEventListener('load',()=>{$('richEmail').dataset.edited='yes';resizeRichEmail()},{once:true})
+  }else $('body').value=body;
+  $('translationReset').hidden=false;
+  translationStatus('Translation applied. Review the wording, images and links before sending.')
+ }catch(error){
+  if(request!==translationRequest||selected?.id!==old.id)return;
+  langField.value='en';restoreTranslationOriginal();$('translationReset').hidden=true;
+  translationStatus('Automatic translation is unavailable in this browser right now. The original email was restored. Try a supported desktop browser.')
+ }finally{
+  if(request===translationRequest){langField.disabled=false;$('translationReset').disabled=false}
+ }
+}
+$('translationLanguage').onchange=applyTranslationSelection;
+$('translationReset').onclick=()=>{$('translationLanguage').value='en';applyTranslationSelection()};
 $('reset').onclick=()=>{if(selected)choose(selected)};$('leadSelect').onchange=e=>{if(e.target.value!=='')fillLead(e.target.value);const status=$('leadStatus');if(e.target.value==='')status.textContent='Select a contact to prepare a draft.'};$('leadFile').onchange=async e=>{try{const file=e.target.files[0];if(!file)return;if(file.size>2e6)throw Error('Please use a CSV smaller than 2 MB.');const rows=csvParse((await file.text()).replace(/^\uFEFF/,''));if(rows.length<2)throw Error('The CSV needs a header and at least one recipient.');const heads=rows.shift().map(cleanKey);leads=rows.map(row=>Object.fromEntries(heads.map((head,i)=>[head,(row[i]||'').trim()])));$('leadSelect').replaceChildren(new Option('Select recipient',''));leads.forEach((lead,i)=>$('leadSelect').add(new Option([lead.firstname||lead.name||'Recipient '+(i+1),lead.partnercompany||lead.company||''].filter(Boolean).join(' — '),String(i))));$('leadStatus').textContent=leads.length+' recipients loaded locally. Select one to personalize.';}catch(err){$('leadStatus').textContent=err.message}};$('csvTemplate').onclick=()=>download('First Name,Partner Company,Event Name,Your Name,Email\r\nAlex,Example Partner,,Your Name,alex@example.com\r\n','pam-lead-list-template.csv','text/csv');$('insertResource').onclick=()=>{if(!resourceContext)return;const s=resourceContext;const snippet='\n\nRecommended '+(s.source==='webinar'?'webinar':'content')+': '+s.title+'\n'+(s.description||'')+'\n'+s.url;$('body').value=$('body').value.trimEnd()+snippet};$('toggleAllEmails').onclick=()=>{showAllEmails=!showAllEmails;render()};$('search').oninput=applyFilters;$('categoryFilter').onchange=applyFilters;$('regionFilter').onchange=applyFilters;$('clearFilters').onclick=()=>{$('search').value='';$('categoryFilter').value='';$('regionFilter').value='';applyFilters()};
 fetch('./pam-email-repository.json?ts='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Failed to load email repository');return r.json()}).then(j=>{items=(j.emails||[]).filter(x=>!/^\s*(?:DPAE|HCPO|CMR|CRMR)\b/i.test(x.title||''));return fetch('./pam-partner-submissions.json?ts='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():{emails:[]}).catch(()=>({emails:[]})).then(extra=>{const ids=new Set(items.map(x=>x.id));for(const item of extra.emails||[]){if(item.id&&!ids.has(item.id)&&item.title&&item.subject&&item.body){items.push(item);ids.add(item.id)}}});}).then(async()=>{const uploaded=await fetch('./pam-uploaded-emails.json?ts='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():{emails:[]}).catch(()=>({emails:[]}));const existing=new Set(items.map(x=>x.id));for(const item of uploaded.emails||[]){if(item.id&&!existing.has(item.id)&&item.subject&&(item.body||item.htmlBody)){items.push(item);existing.add(item.id)}}const catalogue=await fetch('./sales-partner-email-catalog.json?ts='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():{emails:[]}).catch(()=>({emails:[]}));const knownIds=new Set(items.map(x=>x.id));for(const mail of catalogue.emails||[]){if(mail.id&&!knownIds.has(mail.id)&&mail.title&&mail.subject&&(mail.body||mail.htmlBody)&&mail.approvalStatus==='Approved'&&['Sales','PAM','Both'].includes(mail.audience)){items.push(mail);knownIds.add(mail.id)}}if(window.__CES_PILOT__&&!items.some(x=>x.id===window.__CES_PILOT__.id))items.unshift(window.__CES_PILOT__);items=items.filter(x=>!/^\s*(?:DPAE|HCPO|CMR|CRMR)\b/i.test(x.title||''));items.forEach((x,i)=>x._libraryOrder=i);items.sort(newestFirst);const categories=[...new Set([...items.map(x=>x.category),...items.map(x=>x.objective)].filter(Boolean))].sort();for(const c of categories)$('categoryFilter').add(new Option(c,c));const standardRegions=['Global','US & Canada','Latin America','EMEA','APAC'];const regions=[...new Set([...standardRegions,...items.flatMap(x=>regionValues(x.region))])];$('regionFilter').replaceChildren(new Option('All regions',''));for(const reg of regions)$('regionFilter').add(new Option(reg,reg));render();const params=new URLSearchParams(location.search);if(params.get('source')&&params.get('title')&&!/^https:\/\//i.test(params.get('url')||'')){ $('edit').hidden=true;$('title').textContent='This resource is not available to share yet';$('emails').prepend(textEl('p','The selected asset has no published link. Return to the Content Library and select a published asset, or choose another email template below.','empty'));return;}if(params.get('source')&&params.get('title')&&params.get('url')){const u=params.get('url');if(/^https:\/\//i.test(u)){resourceContext={source:params.get('source'),title:params.get('title'),description:params.get('description')||'',url:u};$('resourceContext').style.display='block';$('resourceInfo').textContent=resourceContext.title+'\n'+resourceContext.description;$('resourceUrl').href=u;}}if(resourceContext&&!params.get('email')){const r=resourceContext;const type=r.source==='webinar'?'webinar':'content asset';const footer='\n\nHelpful partner links:\nPartner Portal ↗ https://partnerportal.hitachivantara.com/s/\nPartner Marketing Hub ↗ https://partnermarketing.hitachivantara.com/\nHitachi Vantara Partner Program ↗ https://www.hitachivantara.com/en-us/partners/partner-ecosystem';const draft={id:'resource-draft',title:'New partner email — '+r.title,category:'Resource-based draft',objective:'Campaign promotion',region:'Global',subject:'Resource to share with your customers: '+r.title,body:'Hi [First Name],\n\nI wanted to share a '+type+' that may be useful for your customer conversations: '+r.title+'.\n\n'+(r.description?r.description.split(/\\n/)[0].slice(0,420)+'\n\n':'')+'Explore the resource: '+r.url+'\n\nIf you have customers who would benefit from this, I would be happy to discuss how we can put it to work together.\n\nBest,\n[Your Name]\nPartner Account Manager | Hitachi Vantara'+footer};if(params.get('audience')==='Sales'){draft.audience='Sales';draft.title='New sales email — '+r.title;draft.subject='A resource worth sharing: '+r.title;draft.body=['Hi [First Name],','I wanted to share this '+type+' that may be useful for your team: '+r.title+'.',r.description,'Explore the resource: '+r.url,'Would it be useful to discuss how these ideas could apply to your priorities?','Best,','[Your Name]','Hitachi Vantara'].filter(Boolean).join('\n\n')}else{draft.audience='PAM'}const pmh=params.get('pmh');
 if(pmh&&/^https:\/\/(?:[a-z0-9.-]+)\//i.test(pmh)){
