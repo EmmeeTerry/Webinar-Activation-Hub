@@ -11,6 +11,24 @@ try{
  await page.goto(url,{waitUntil:'domcontentloaded'});
  await page.locator('#title').filter({hasText:'Hitachi at CES 2027'}).waitFor({timeout:25000});
  await page.waitForFunction(()=>document.querySelector('#eml')?.disabled===false,{timeout:25000});
+ // Keep the real email preview within a bounded area so Step 3 is discoverable.
+ const previewState=await page.evaluate(()=>({
+  height:document.getElementById('richEmail').getBoundingClientRect().height,
+  maxHeight:getComputedStyle(document.getElementById('richEmail')).maxHeight,
+  expectation:document.getElementById('translationExpectation')?.textContent,
+  next:document.getElementById('continueToSend')?.textContent,
+  order:[...document.querySelectorAll('#edit > *')].map(e=>e.id).filter(Boolean)
+ }));
+ assert(previewState.height<=622,'Preview must not create an excessively tall blank area: '+JSON.stringify(previewState));
+ assert(previewState.expectation?.includes('several minutes'),'Translation time expectations must be visible');
+ assert(previewState.next==='Continue to Step 3: Send email ↓','Clear continuation button must be below preview');
+ assert(previewState.order.indexOf('continueToSend')===-1,'Continue button lives in the compact bar, not as an unrelated section');
+ assert(previewState.order.indexOf('previewContinue')>previewState.order.indexOf('richEmail'),'Send action must follow the email preview');
+ assert(previewState.order.indexOf('previewContinue')<previewState.order.indexOf('sendStep'),'Send action must lead to Step 3');
+ await page.locator('#continueToSend').click();
+ assert.equal(await page.locator('#sendStep').count(),1,'Step 3 must exist as the button target');
+ console.log('PASS: bounded preview, translation time guidance, visible step 3 continuation');
+
  // A filtered To Partner view must be shareable without exposing a specific template.
  const filteredPage=await context.newPage();
  await filteredPage.goto('http://127.0.0.1:8765/pam-email-hub.html?audience=PAM',{waitUntil:'domcontentloaded'});
