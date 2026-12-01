@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T16:14:50.846407+00:00",
+  "generatedAt": "2026-12-01T07:19:44.466470+00:00",
   "images": [
     {
       "id": "451-research-market-hitachi-vantara-s-iq-increases-ai-storage-momentum-adds-ai-recovery-ca-14",
@@ -155,6 +155,11 @@
       "id": "everflex-managed-focus-on-itil-services-solution-profile-84",
       "path": "news-images/everflex-managed-focus-on-itil-services-solution-profile-84.webp",
       "type": "Solution Profile"
+    },
+    {
+      "id": "from-ai-pilots-to-production-why-your-storage-strategy-matters-webinar-5",
+      "path": "news-images/from-ai-pilots-to-production-why-your-storage-strategy-matters-webinar-5.webp",
+      "type": "Webinar"
     },
     {
       "id": "from-data-chaos-to-clarity-strategies-for-scalable-storage-webinar-webinar-91",
