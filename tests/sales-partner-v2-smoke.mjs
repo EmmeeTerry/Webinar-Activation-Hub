@@ -53,7 +53,7 @@ assert(v2.includes("a==='Both'&&(v==='Sales'||v==='PAM')"),'Both audience should
 assert(v2.includes("['Both','Both']"),'Importer must offer Both as a publishing audience');
 assert(v2.includes("const CES_ID='sales-ces-2027-invitation'"),'CES pilot should appear in the hub');
 assert(v2.includes('loadCesApprovedLayout()'),'CES exact-layout loader must exist');
-assert(v2.includes("emailEditor.append(editHeading,editIntro,subjectLabel,emailSubject,emailPreview,plainFields,sendHeading,compactHelp,actions,sendStatus,quickTools,secondaryActions,help,internalLinks)"),'Flow is review, then send with Outlook and contact-list options');
+assert(v2.includes("emailEditor.append(editHeading,editIntro,subjectLabel,emailSubject,...(translatePanel?[translatePanel]:[]),emailPreview,plainFields,sendHeading,compactHelp,actions,sendStatus,quickTools,secondaryActions,help,internalLinks)"),'Flow places translation between subject and email preview, followed by Outlook send and contact-list tools');
 assert(v2.includes("jumpToSend.textContent='Ready to send? Go to step 3 ↓'"),'Step 2 offers a shortcut to sending');
 assert(v2.includes("secondaryActions.appendChild(shareButton)"),'Copy link to this email sits with the send actions');
 assert(!v2.includes("guideLink.cloneNode"),'How to use email templates appears once, in the header');
@@ -62,7 +62,7 @@ assert(v2.includes("leadSummary.textContent='Personalize from contact list'"),'C
 assert(v2.includes("formattedCopyButton.textContent='Copy email & open Outlook'"),'Restore formatted copy UI');
 assert(v2.includes('browserSelectAndCopy'),'Copy must have a browser selection fallback');
 assert(!v2.includes("byId('copy').hidden=false"),'Do not expose blocked clipboard action');
-assert(!v2.includes("translateOptions"),'Translate was removed because it did not work inside SharePoint');
+assert(v2.includes("const translatePanel=byId('translatePanel')"),'Translation must remain inside Step 2 after editor reflow');
 assert(v2.includes("prepareButton.textContent='Prepare Outlook email for this contact'"),'Contact list must offer an addressed Outlook email');
 const hubCode=readFileSync(new URL('../pam-email-hub.html',import.meta.url),'utf8');
 assert(hubCode.includes("function selectedContactEmail()"),'Contact recipient helper must exist');
