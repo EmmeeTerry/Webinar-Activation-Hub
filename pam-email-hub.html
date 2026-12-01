@@ -19,8 +19,8 @@
 <option value="en">English (original)</option><option value="es">Spanish</option><option value="pt">Portuguese</option><option value="fr">French</option><option value="de">German</option><option value="ja">Japanese</option></select>
 <div id="translationFullTab" hidden style="flex:1 1 100%;margin-top:6px;padding:10px;background:#fff;border:1px solid #cfd8e2;border-radius:4px"><strong style="font-size:12px">Translate in a separate browser tab</strong><p style="font-size:12px;margin:5px 0">SharePoint can block opening new tabs. Select and copy the link below (Ctrl+C), then paste it into a new browser tab.</p><div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><input id="translationDirectUrl" type="text" readonly aria-label="Direct email translation link" style="flex:1 1 250px;min-width:0;font-size:12px;padding:8px"><button id="translationSelectUrl" class="btn" type="button">Select link to copy</button></div></div>
 <button type="button" id="translationReset" class="btn" hidden>Restore original</button>
-</div><p id="translationStatus" role="status" aria-live="polite" class="muted" style="font-size:12px;margin:8px 0 0">Choose a language to translate the subject and email automatically. Review the translation before sending.</p>
-</div><iframe id="richEmail" hidden title="Formatted email editor" sandbox="allow-same-origin allow-popups allow-popups-to-escape-sandbox" style="width:100%;min-height:500px;height:700px;border:1px solid #caccd0;background:#fff;margin:12px 0"></iframe><p id="richEmailNote" class="muted" style="font-size:12px">Click in the email below to edit. Check the result in Outlook before sending.</p><div id="plainEmailFields"><label for="body">Email body — edit freely</label><textarea id="body"></textarea></div>
+</div><p class="muted" id="translationExpectation" style="font-size:12px;margin:8px 0 0">Translation may take several minutes, especially the first time or for longer emails. Progress appears here while you can continue using the page.</p><p id="translationStatus" role="status" aria-live="polite" class="muted" style="font-size:12px;margin:5px 0 0" hidden></p>
+</div><iframe id="richEmail" hidden title="Formatted email editor" sandbox="allow-same-origin allow-popups allow-popups-to-escape-sandbox" style="width:100%;min-height:320px;height:620px;max-height:620px;border:1px solid #caccd0;background:#fff;margin:12px 0 5px;display:block"></iframe><p id="richEmailNote" class="muted" style="font-size:12px">Click in the email below to edit. Check the result in Outlook before sending.</p><div id="plainEmailFields"><label for="body">Email body — edit freely</label><textarea id="body"></textarea></div>
 <div id="leadPersonalization" class="panel" tabindex="-1" style="padding:14px;margin:12px 0;background:#fafafa;scroll-margin-top:22px"><strong>Personalize from a lead list</strong><p class="muted">Upload a CSV file with columns such as <strong>First Name, Partner Company, Event Name*, Your Name, and Email</strong>. Use the sample file below.<br><em>*Event Name is optional (for event emails only).</em></p><div style="margin:10px 0"><button class="btn" id="csvTemplate" type="button">Download sample CSV</button></div><input type="file" id="leadFile" accept=".csv,text/csv"><label for="leadSelect">Choose recipient</label><select id="leadSelect" style="width:100%;padding:10px;border:1px solid #ccc"><option value="">No list loaded</option></select><div id="leadStatus" class="muted" role="status"></div></div>
 
 <details id="internalTemplateLinks" class="email-secondary" style="margin-top:14px;padding:10px 12px;border-top:1px solid #dedee2"><summary>Internal template links</summary><p>Copy a link to this template for a colleague.</p><button id="shareLink" class="btn">Copy internal template link</button></details>
@@ -203,7 +203,11 @@ function loadRichEmail(html){
 }
 function resizeRichEmail(){
  const frame=$('richEmail');
- try{frame.style.height=Math.min(5000,Math.max(500,frame.contentDocument.documentElement.scrollHeight+35))+'px'}catch(e){}
+ try{
+  const doc=frame.contentDocument;
+  const contentHeight=Math.max(doc.body?.scrollHeight||0,doc.documentElement?.scrollHeight||0);
+  frame.style.height=Math.max(320,Math.min(620,contentHeight+25))+'px';
+ }catch(e){frame.style.height='620px'}
 }
 function currentRichHtml(){
  if(!selected?.htmlBody)return null;
