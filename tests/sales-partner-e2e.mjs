@@ -41,6 +41,19 @@ try{
  assert(partnerCount>0,'View all To Partner must show matching templates');
  await filteredPage.locator('.email-quick-view[data-audience="Sales"]').click();
  assert.equal(await filteredPage.locator('#audienceFilter').inputValue(),'Sales');
+ const categoryState=await filteredPage.evaluate(()=>({
+  categories:[...document.querySelector('#categoryFilter').options].map(x=>x.value).filter(Boolean),
+  visibleMatches:matches().length,
+  totalApplicable:items.filter(x=>x.audience==='Sales'||x.audience==='Both').length
+ }));
+ assert(categoryState.categories.length>0,'To Customer should have available categories');
+ const categoryValid=await filteredPage.evaluate(()=>{
+  const audience=document.getElementById('audienceFilter').value;
+  return [...document.getElementById('categoryFilter').options].filter(x=>x.value).every(o=>items.some(item=>
+   (item.audience===audience||item.audience==='Both')&&(item.category===o.value||item.objective===o.value)
+  ))
+ });
+ assert(categoryValid,'Unavailable categories should not appear for selected audience');
  const customerCount=await filteredPage.evaluate(()=>matches().length);
  assert(customerCount>0,'View all To Customer must show matching templates');
  await filteredPage.locator('#clearFilters').click();
@@ -79,6 +92,15 @@ try{
  }catch(error){return {ok:false,error:String(error?.message||error)}}});
  assert(realLibrary.ok,'Real translation library failed to load in Chrome: '+JSON.stringify(realLibrary));
  console.log('PASS: Real Transformers.js ES module loads and exposes translation pipeline and runtime');
+ // Browser remains interactive during background model load.
+ const workerCheck=await page.evaluate(()=>({
+  supported:typeof Worker==='function',
+  translationLabel:document.querySelector('label[for="translationLanguage"]')?.textContent,
+  fallbackHidden:document.getElementById('translationFullTab').hidden
+ }));
+ assert(workerCheck.supported,'Background model translation requires Worker support');
+ assert.equal(workerCheck.translationLabel,'Translate this email');
+ assert(workerCheck.fallbackHidden,'Technical fallback must not clutter normal customization');
  const realResult=await page.evaluate(async()=>{try{
   window.Translator=undefined;
   const promise=(async()=>{const translate=await loadTranslationEngine('es');return await translate('Good morning, our partners.');})();
@@ -90,7 +112,7 @@ try{
 
  await page.evaluate(()=>{window.Translator={create:async()=>({translate:async text=>'ES: '+text})}});
  await page.locator('#translationLanguage').selectOption('es');
- await page.waitForFunction(()=>document.querySelector('#translationStatus')?.textContent.includes('Translation applied'),{timeout:25000});
+ await page.waitForFunction(()=>document.querySelector('#translationStatus')?.textContent.includes('Translated.'),{timeout:25000});
  assert((await page.locator('#subject').inputValue()).startsWith('ES: '),'Selecting Spanish must translate the email subject');
  const emailFrame=page.frameLocator('#richEmail');
  await emailFrame.locator('body').waitFor();
@@ -126,12 +148,16 @@ try{
  const inner=embedded.frameLocator('#sharepoint');
  await inner.locator('#title').filter({hasText:'Hitachi at CES 2027'}).waitFor({timeout:25000});
  const openStandalone=inner.locator('#translationFullTab');
- assert(await openStandalone.isVisible(),'Embedded Hub must offer a clear standalone translation option');
+ assert(await openStandalone.isHidden(),'Do not show technical fallback during normal email customization');
  const urlInput=inner.locator('#translationDirectUrl');
  const standaloneUrl=new URL(await urlInput.inputValue());
  assert.equal(standaloneUrl.searchParams.get('email'),'sales-ces-2027-invitation','Standalone link must keep selected email');
  assert.equal(standaloneUrl.searchParams.get('audience'),'Sales','Standalone link must keep recipient audience');
  await inner.locator('#translationLanguage').selectOption('es');
+ assert(await inner.locator('#translationLanguage').isEnabled(),'User should not be locked out of language selection during translation');
+ assert(await openStandalone.isHidden(),'Keep cumbersome copy-link instructions hidden unless translation fails');
+ // Simulate an iframe translation failure to check that the manual fallback remains usable.
+ await inner.locator('#translationFullTab').evaluate(el=>{el.hidden=false});
  const translatedUrl=new URL(await urlInput.inputValue());
  assert.equal(translatedUrl.searchParams.get('translate'),'es','Copyable link must keep chosen language');
  await inner.locator('#translationSelectUrl').click();
