@@ -55,6 +55,12 @@ try{
  assert(order[0]>=0&&order[0]<order[1]&&order[1]<order[2],'Preview, then Outlook send actions, then contact-list sending');
  const inCustomize=await page.evaluate(()=>{const edit=document.getElementById('edit'),elements=[...edit.querySelectorAll('*')],subject=document.getElementById('subject'),panel=document.getElementById('translatePanel'),rich=document.getElementById('richEmail');return !!panel&&elements.indexOf(subject)>=0&&elements.indexOf(subject)<elements.indexOf(panel)&&elements.indexOf(panel)<elements.indexOf(rich)});
  assert(inCustomize,'Translate must be within Step 2 customization, between subject and email preview');
+ const realLibrary=await page.evaluate(async()=>{try{
+  const mod=await Promise.race([import('https://cdn.jsdelivr.net/npm/@xenova/transformers@2.17.2'),new Promise((_,reject)=>setTimeout(()=>reject(Error('Library download timed out')),20000))]);
+  return {ok:typeof mod.pipeline==='function'&&!!mod.env?.backends?.onnx?.wasm,keys:Object.keys(mod).slice(0,10)}
+ }catch(error){return {ok:false,error:String(error?.message||error)}}});
+ assert(realLibrary.ok,'Real translation library failed to load in Chrome: '+JSON.stringify(realLibrary));
+ console.log('PASS: Real Transformers.js ES module loads and exposes translation pipeline and runtime');
  await page.evaluate(()=>{window.Translator={create:async()=>({translate:async text=>'ES: '+text})}});
  await page.locator('#translationLanguage').selectOption('es');
  await page.waitForFunction(()=>document.querySelector('#translationStatus')?.textContent.includes('Translation applied'),{timeout:25000});
