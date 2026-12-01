@@ -11,6 +11,28 @@ try{
  await page.goto(url,{waitUntil:'domcontentloaded'});
  await page.locator('#title').filter({hasText:'Hitachi at CES 2027'}).waitFor({timeout:25000});
  await page.waitForFunction(()=>document.querySelector('#eml')?.disabled===false,{timeout:25000});
+ // A filtered To Partner view must be shareable without exposing a specific template.
+ const filteredPage=await context.newPage();
+ await filteredPage.goto('http://127.0.0.1:8765/pam-email-hub.html?audience=PAM',{waitUntil:'domcontentloaded'});
+ await filteredPage.waitForFunction(()=>document.querySelector('#categoryFilter')?.options.length>1&&document.querySelector('#audienceFilter'),{timeout:25000});
+ await filteredPage.locator('#audienceFilter').selectOption('PAM');
+ const partnerCategory=await filteredPage.evaluate(()=>items.find(x=>(x.audience||'PAM')==='PAM'&&x.category)?.category);
+ assert(partnerCategory,'At least one partner email category is expected');
+ await filteredPage.locator('#categoryFilter').selectOption(partnerCategory);
+ const sharedUrl=await filteredPage.evaluate(()=>filteredEmailViewUrl());
+ const sharing=new URL(sharedUrl);
+ assert.equal(sharing.searchParams.get('audience'),'PAM','Shared link preserves To Partner audience');
+ assert.equal(sharing.searchParams.get('category'),partnerCategory,'Shared link preserves category');
+ assert.equal(sharing.searchParams.get('view'),'filtered','Shared link opens the filtered gallery');
+ assert.equal(sharing.searchParams.has('email'),false,'Filtered share link must not lock to one email');
+ await filteredPage.goto(sharedUrl.replace('https://emmeeterry.github.io/Webinar-Activation-Hub','http://127.0.0.1:8765'),{waitUntil:'domcontentloaded'});
+ await filteredPage.waitForFunction(()=>document.querySelector('#categoryFilter')?.options.length>1&&document.querySelector('#count')?.textContent.includes('Showing'),{timeout:25000});
+ assert.equal(await filteredPage.locator('#audienceFilter').inputValue(),'PAM','To Partner audience should restore');
+ assert.equal(await filteredPage.locator('#categoryFilter').inputValue(),partnerCategory,'Category filter should restore');
+ assert((await filteredPage.locator('#count').innerText()).startsWith('Showing'),'Shared filtered view shows all matching partner templates');
+ await filteredPage.close();
+ console.log('PASS: Share To Partner + category filtered view and restore exact filters');
+
  await page.locator('#contactPersonalizeOptions summary').click();
  const csv='First Name,Partner Company,Email,Your Name\nAlex,Sample Partner,alex@example.com,Sales Representative\n';
  await page.locator('#leadFile').setInputFiles({name:'recipients.csv',mimeType:'text/csv',buffer:Buffer.from(csv)});
