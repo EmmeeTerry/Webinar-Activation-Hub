@@ -14,7 +14,7 @@
 <a href="#leadPersonalization" id="leadPersonalizationLink" style="font-size:12px;display:inline-block;margin:3px 0 8px">Personalize from a contact list</a>
 <label for="subject">Email subject</label><input id="subject"><div id="translatePanel" style="margin:14px 0;padding:12px 14px;border:1px solid #dedee2;border-radius:4px;background:#fafafa">
 <div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px">
-<label for="translationLanguage" style="font-size:13px;font-weight:700;margin:0">Translate email for partners</label>
+<label for="translationLanguage" style="font-size:13px;font-weight:700;margin:0">Translate this email</label>
 <select id="translationLanguage" aria-label="Translate email into language" style="width:auto;min-width:165px;padding:9px">
 <option value="en">English (original)</option><option value="es">Spanish</option><option value="pt">Portuguese</option><option value="fr">French</option><option value="de">German</option><option value="ja">Japanese</option></select>
 <div id="translationFullTab" hidden style="flex:1 1 100%;margin-top:6px;padding:10px;background:#fff;border:1px solid #cfd8e2;border-radius:4px"><strong style="font-size:12px">Translate in a separate browser tab</strong><p style="font-size:12px;margin:5px 0">SharePoint can block opening new tabs. Select and copy the link below (Ctrl+C), then paste it into a new browser tab.</p><div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><input id="translationDirectUrl" type="text" readonly aria-label="Direct email translation link" style="flex:1 1 250px;min-width:0;font-size:12px;padding:8px"><button id="translationSelectUrl" class="btn" type="button">Select link to copy</button></div></div>
@@ -110,9 +110,22 @@ function emailAddedTime(item){
 function newestFirst(a,b){return emailAddedTime(b)-emailAddedTime(a)||(b._libraryOrder||0)-(a._libraryOrder||0)}
 function featuredEmails(arr){return [...arr].sort(newestFirst).slice(0,6)}
 function render(){const filtered=matches();const limited=!showAllEmails&&!$('search').value.trim()&&!$('categoryFilter').value&&!$('regionFilter').value&&(!$('audienceFilter')||$('audienceFilter').value==='All');const shown=limited?featuredEmails(filtered):filtered;$('emails').replaceChildren();if(selected?.id==='resource-draft'){const b=document.createElement('button');b.className='email-item active';b.append(textEl('strong',selected.title),textEl('span','Custom draft from selected resource','pill'));b.onclick=()=>choose(selected);$('emails').append(b)}for(const item of shown){const b=document.createElement('button');b.className='email-item'+(selected?.id===item.id?' active':'');b.append(textEl('strong',item.title),textEl('span',item.category+(item.region?' · '+item.region:'')+' · '+(item.status||'Draft'),'pill'));b.onclick=()=>choose(item);$('emails').append(b)}$('count').textContent=(limited?'Featured templates: ':'Showing ')+shown.length+' of '+items.length+' email templates';$('toggleAllEmails').style.display=limited||showAllEmails?'block':'none';$('toggleAllEmails').textContent=showAllEmails?'Show featured templates':'Browse all '+items.length+' templates';if(!shown.length)$('emails').append(textEl('p','No matching templates. Try clearing filters.','empty'));}
-function applyFilters(){if(selected?.id==='resource-draft'){render();return}const found=matches();if(found.length&&(!selected||!found.some(x=>x.id===selected.id))){choose(found[0]);return}if(!found.length){$('edit').hidden=true;$('title').textContent='No matching email templates'}else if(selected){$('edit').hidden=false;$('title').textContent=selected.title}render()}
+function refreshAvailableCategories(){
+ const control=$('categoryFilter');if(!control||!items.length)return;
+ const old=control.value,audience=$('audienceFilter')?.value||'All',region=$('regionFilter').value;
+ const eligible=items.filter(item=>{
+  const a=item.audience||(item.id==='resource-draft'?'Both':'PAM');
+  return (audience==='All'||a===audience||(a==='Both'&&(audience==='PAM'||audience==='Sales')))
+   &&(!region||regionValues(item.region).includes(region))
+ });
+ const labels=[...new Set(eligible.flatMap(item=>[item.category,item.objective].filter(Boolean)))].sort((a,b)=>a.localeCompare(b));
+ control.replaceChildren(new Option('All categories',''));
+ for(const label of labels)control.add(new Option(label,label));
+ control.value=labels.includes(old)?old:'';
+}
+function applyFilters(){refreshAvailableCategories();if(selected?.id==='resource-draft'){render();return}const found=matches();if(found.length&&(!selected||!found.some(x=>x.id===selected.id))){choose(found[0]);return}if(!found.length){$('edit').hidden=true;$('title').textContent='No matching email templates'}else if(selected){$('edit').hidden=false;$('title').textContent=selected.title}render()}
 function choose(item){
- translationRequest++;translationOriginal=null;$('translationLanguage').value='en';$('translationLanguage').disabled=false;$('translationReset').hidden=true;translationStatus('Choose a language to translate the subject and email automatically. Review the translation before sending.');
+ translationRequest++;translationOriginal=null;$('translationLanguage').value='en';$('translationLanguage').disabled=false;$('translationReset').hidden=true;translationStatus('');$('translationFullTab').hidden=true;
  if(!item.htmlBody && item.body){
   const body=item.body.replace(/^Hi \[First Name\],?[ \t]*\r?\n+/i,'').replace(/\r?\n+Best,\s*\[Your Name\](?:\s*Partner Account Manager \| Hitachi Vantara)?(?:\s*Hitachi Vantara)?(?=\s|$)/gi,'');
   if(body!==item.body)item={...item,body};
@@ -363,7 +376,7 @@ let translationPipeline=null,translationModel='',translationRequest=0,translatio
 function updateTranslationFullTabLink(){
  const link=$('translationFullTab');
  const embedded=window.parent!==window;
- link.hidden=!embedded||!selected;
+ link.hidden=true;
  if(!embedded||!selected)return;
  const url=new URL(PAM_HUB_DIRECT);
  if(selected.id==='resource-draft'){
@@ -379,7 +392,7 @@ $('translationSelectUrl').onclick=()=>{
  const input=$('translationDirectUrl');input.focus();input.select();
  const status=$('translationStatus');status.textContent='Link selected. Press Ctrl+C, open a new browser tab, and press Ctrl+V to open this email for translation.';
 };
-function translationStatus(message){$('translationStatus').textContent=message}
+function translationStatus(message){$('translationStatus').textContent=message;$('translationStatus').hidden=!message}
 function captureOriginalForTranslation(){
  const html=selected?.htmlBody?currentRichHtml():null;
  return {id:selected?.id,subject:$('subject').value,body:$('body').value,html:html||selected?.htmlBody||null}
@@ -392,24 +405,53 @@ function restoreTranslationOriginal(){
   $('richEmail').addEventListener('load',()=>{$('richEmail').dataset.edited='yes';resizeRichEmail()},{once:true});
  }
 }
+
+let modelWorker=null,workerSeq=0,modelPending=new Map(),modelLoadPromise=null,workerLanguage='';
+function stopTranslationWorker(reason){
+ if(modelWorker){modelWorker.terminate();modelWorker=null}
+ for(const [,p] of modelPending){clearTimeout(p.timeout);p.reject(new Error(reason||'Translation stopped'))}
+ modelPending.clear();modelLoadPromise=null;workerLanguage='';
+}
+function startTranslationWorker(){
+ if(modelWorker)return;
+ const blob=new Blob(["\nconst modelNames={es:'opus-mt-en-es',pt:'opus-mt-en-ROMANCE',fr:'opus-mt-en-fr',de:'opus-mt-en-de',ja:'opus-mt-en-jap'};\nlet engine=null,loaded='';\nself.onmessage=async event=>{\n const {id,command,lang,text}=event.data;\n try{\n  if(command==='load'){\n   if(loaded!==lang){\n    const {pipeline,env}=await import('https://cdn.jsdelivr.net/npm/@xenova/transformers@2.17.2');\n    env.allowLocalModels=false;env.backends.onnx.wasm.numThreads=1;\n    if(engine?.dispose)await engine.dispose();\n    engine=await pipeline('translation','Xenova/'+modelNames[lang],{quantized:true,progress_callback:info=>{\n     if(info?.status==='progress'&&Number.isFinite(info.progress))self.postMessage({id,progress:Math.round(info.progress)})\n    }});\n    loaded=lang;\n   }\n   self.postMessage({id,ok:true});\n  }else if(command==='translate'){\n   if(!engine||loaded!==lang)throw new Error('Language model is not ready');\n   const output=await engine((lang==='pt'?'>>pt<< ':'')+text,{max_new_tokens:512});\n   self.postMessage({id,ok:true,text:output[0]?.translation_text||''});\n  }\n }catch(error){self.postMessage({id,ok:false,error:String(error?.message||error)})}\n};\n"],{type:'text/javascript'}),url=URL.createObjectURL(blob);
+ try{modelWorker=new Worker(url,{type:'module'})}finally{URL.revokeObjectURL(url)}
+ modelWorker.onmessage=event=>{
+  const {id,ok,error,text,progress}=event.data,p=modelPending.get(id);
+  if(!p)return;
+  if(typeof progress==='number'){
+   if(translationRequest===p.request)translationStatus('Preparing translation… '+progress+'%');
+   return;
+  }
+  clearTimeout(p.timeout);modelPending.delete(id);
+  if(ok)p.resolve(text);else p.reject(new Error(error||'Could not load language model'));
+ };
+ modelWorker.onerror=event=>stopTranslationWorker('Translation model could not start: '+(event.message||'worker error'));
+}
+function workerRequest(command,lang,text=''){
+ startTranslationWorker();
+ const id=++workerSeq,request=translationRequest;
+ return new Promise((resolve,reject)=>{
+  const timeout=setTimeout(()=>stopTranslationWorker('Translation took too long to load'),100000);
+  modelPending.set(id,{resolve,reject,timeout,request});
+  modelWorker.postMessage({id,command,lang,text});
+ })
+}
 async function loadTranslationEngine(lang){
  if(window.Translator?.create){
   try{
-   const translator=await window.Translator.create({sourceLanguage:'en',targetLanguage:lang,monitor(m){m.addEventListener('downloadprogress',event=>{translationStatus('Preparing translation: '+Math.round(event.loaded*100)+'%')})}});
+   const translator=await window.Translator.create({sourceLanguage:'en',targetLanguage:lang,monitor(m){m.addEventListener('downloadprogress',event=>{translationStatus('Preparing translation… '+Math.round(event.loaded*100)+'%')})}});
    return async text=>translator.translate(text)
-  }catch(error){}
+  }catch(error){console.info('Built-in translation unavailable; using background model')}
  }
- translationStatus('Preparing the '+$('translationLanguage').selectedOptions[0].textContent+' language model. First use may require a download.'+(window.parent!==window?' If it remains stuck, select the link below and copy it into a new browser tab.':''));
- const {pipeline,env}=await import('https://cdn.jsdelivr.net/npm/@xenova/transformers@2.17.2');
- if(typeof pipeline!=='function'||!env?.backends?.onnx?.wasm)throw Error('The translation library did not expose its expected browser API.');
- env.allowLocalModels=false;env.backends.onnx.wasm.numThreads=1;
- if(translationModel!==lang||!translationPipeline){
-  if(translationPipeline?.dispose)await translationPipeline.dispose();
-  translationPipeline=null;translationModel='';
-  translationPipeline=await pipeline('translation','Xenova/'+translatorModels[lang],{quantized:true});
-  translationModel=lang
+ if(!('Worker' in window))throw Error('Background translation is unavailable in this browser');
+ translationStatus('Preparing translation… First use may require a download. The page remains usable.');
+ if(workerLanguage!==lang){
+  if(workerLanguage)stopTranslationWorker('A different language was selected');
+  workerLanguage=lang;modelLoadPromise=workerRequest('load',lang);
  }
- return async text=>{const result=await translationPipeline((lang==='pt'?'>>pt<< ':'')+text,{max_new_tokens:512});return result[0]?.translation_text||''}
+ await modelLoadPromise;
+ return text=>workerRequest('translate',lang,text);
 }
 async function translateEmailPhrase(value,translate){
  const chunks=String(value).split(/(https?:\/\/[^\s<>"']+|\[[^\]]+\]|\n+)/gi),out=[];
@@ -435,7 +477,7 @@ function editableEmailTextNodes(doc){
 async function applyTranslationSelection(){
  if(!selected)return;
  const request=++translationRequest,lang=$('translationLanguage').value;
- updateTranslationFullTabLink();
+ $('translationFullTab').hidden=true;updateTranslationFullTabLink();
  if(lang==='en'){
   restoreTranslationOriginal();$('translationReset').hidden=true;
   translationStatus('English original restored.');return
@@ -443,12 +485,12 @@ async function applyTranslationSelection(){
  if(!translatorModels[lang]){translationStatus('This language is not yet supported.');return}
  if(!translationOriginal||translationOriginal.id!==selected.id)translationOriginal=captureOriginalForTranslation();
  const old=translationOriginal,langField=$('translationLanguage');
- langField.disabled=true;$('translationReset').disabled=true;
- translationStatus('Preparing translation…');
+ langField.disabled=false;$('translationReset').disabled=false;
+ translationStatus('Translating… Your original email remains available while the language loads.');
  try{
   const translate=await loadTranslationEngine(lang);
   if(request!==translationRequest||selected?.id!==old.id)return;
-  translationStatus('Translating subject and email. The original design and links will be kept.');
+  translationStatus('Translating subject and email…');
   const subject=await translateEmailPhrase(old.subject,translate);
   let body=old.body,html=null;
   if(old.html){
@@ -466,15 +508,16 @@ async function applyTranslationSelection(){
    $('richEmail').addEventListener('load',()=>{$('richEmail').dataset.edited='yes';resizeRichEmail()},{once:true})
   }else $('body').value=body;
   $('translationReset').hidden=false;
-  translationStatus('Translation applied. Review the wording, images and links before sending.')
+  translationStatus('Translated. Review your email before sending.')
  }catch(error){
   if(request!==translationRequest||selected?.id!==old.id)return;
   langField.value='en';restoreTranslationOriginal();$('translationReset').hidden=true;
+  if(window.parent!==window){$('translationFullTab').hidden=false;updateTranslationFullTabLink()}
   const detail=String(error?.message||error||'Unknown error');
   const networkIssue=/failed to fetch|fetch dynamically|network|cdn|load failed|model|403|404|cors|timeout/i.test(detail);
   translationStatus(networkIssue
-   ?'Translation could not load its language files. Your network or browser may block the model download. The original email is unchanged. Contact Marketing Operations for an approved translation service.'
-   :'Translation could not complete ('+detail.slice(0,140)+'). Your original email has been restored. Contact Marketing Operations if this continues.');
+   ?'Translation unavailable here. Your original email is unchanged.'+(window.parent!==window?' Use the direct link below in a separate tab.':' Try again later.')
+   :'Translation unavailable here. Your original email was restored.'+(window.parent!==window?' Use the direct link below in a separate tab.':' Please try again.'));
   console.warn('PAM email translation error:',error);
  }finally{
   if(request===translationRequest){langField.disabled=false;$('translationReset').disabled=false}
@@ -512,7 +555,7 @@ function restoreSharedEmailFilters(params){
 }
 
 $('search').oninput=applyFilters;$('categoryFilter').onchange=applyFilters;$('regionFilter').onchange=applyFilters;$('clearFilters').onclick=()=>{$('search').value='';$('categoryFilter').value='';$('regionFilter').value='';applyFilters()};
-fetch('./pam-email-repository.json?ts='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Failed to load email repository');return r.json()}).then(j=>{items=(j.emails||[]).filter(x=>!/^\s*(?:DPAE|HCPO|CMR|CRMR)\b/i.test(x.title||''));return fetch('./pam-partner-submissions.json?ts='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():{emails:[]}).catch(()=>({emails:[]})).then(extra=>{const ids=new Set(items.map(x=>x.id));for(const item of extra.emails||[]){if(item.id&&!ids.has(item.id)&&item.title&&item.subject&&item.body){items.push(item);ids.add(item.id)}}});}).then(async()=>{const uploaded=await fetch('./pam-uploaded-emails.json?ts='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():{emails:[]}).catch(()=>({emails:[]}));const existing=new Set(items.map(x=>x.id));for(const item of uploaded.emails||[]){if(item.id&&!existing.has(item.id)&&item.subject&&(item.body||item.htmlBody)){items.push(item);existing.add(item.id)}}const catalogue=await fetch('./sales-partner-email-catalog.json?ts='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():{emails:[]}).catch(()=>({emails:[]}));const knownIds=new Set(items.map(x=>x.id));for(const mail of catalogue.emails||[]){if(mail.id&&!knownIds.has(mail.id)&&mail.title&&mail.subject&&(mail.body||mail.htmlBody)&&mail.approvalStatus==='Approved'&&['Sales','PAM','Both'].includes(mail.audience)){items.push(mail);knownIds.add(mail.id)}}if(window.__CES_PILOT__&&!items.some(x=>x.id===window.__CES_PILOT__.id))items.unshift(window.__CES_PILOT__);items=items.filter(x=>!/^\s*(?:DPAE|HCPO|CMR|CRMR)\b/i.test(x.title||''));items.forEach((x,i)=>x._libraryOrder=i);items.sort(newestFirst);const categories=[...new Set([...items.map(x=>x.category),...items.map(x=>x.objective)].filter(Boolean))].sort();for(const c of categories)$('categoryFilter').add(new Option(c,c));const standardRegions=['Global','US & Canada','Latin America','EMEA','APAC'];const regions=[...new Set([...standardRegions,...items.flatMap(x=>regionValues(x.region))])];$('regionFilter').replaceChildren(new Option('All regions',''));for(const reg of regions)$('regionFilter').add(new Option(reg,reg));const params=new URLSearchParams(location.search);restoreSharedEmailFilters(params);render();if(params.get('source')&&params.get('title')&&!/^https:\/\//i.test(params.get('url')||'')){ $('edit').hidden=true;$('title').textContent='This resource is not available to share yet';$('emails').prepend(textEl('p','The selected asset has no published link. Return to the Content Library and select a published asset, or choose another email template below.','empty'));return;}if(params.get('source')&&params.get('title')&&params.get('url')){const u=params.get('url');if(/^https:\/\//i.test(u)){resourceContext={source:params.get('source'),title:params.get('title'),description:params.get('description')||'',url:u};$('resourceContext').style.display='block';$('resourceInfo').textContent=resourceContext.title+'\n'+resourceContext.description;$('resourceUrl').href=u;}}if(resourceContext&&!params.get('email')){const r=resourceContext;const type=r.source==='webinar'?'webinar':'content asset';const footer='\n\nHelpful partner links:\nPartner Portal ↗ https://partnerportal.hitachivantara.com/s/\nPartner Marketing Hub ↗ https://partnermarketing.hitachivantara.com/\nHitachi Vantara Partner Program ↗ https://www.hitachivantara.com/en-us/partners/partner-ecosystem';const draft={id:'resource-draft',title:'New partner email — '+r.title,category:'Resource-based draft',objective:'Campaign promotion',region:'Global',subject:'Resource to share with your customers: '+r.title,body:'Hi [First Name],\n\nI wanted to share a '+type+' that may be useful for your customer conversations: '+r.title+'.\n\n'+(r.description?r.description.split(/\\n/)[0].slice(0,420)+'\n\n':'')+'Explore the resource: '+r.url+'\n\nIf you have customers who would benefit from this, I would be happy to discuss how we can put it to work together.\n\nBest,\n[Your Name]\nPartner Account Manager | Hitachi Vantara'+footer};if(params.get('audience')==='Sales'){draft.audience='Sales';draft.title='New sales email — '+r.title;draft.subject='A resource worth sharing: '+r.title;draft.body=['Hi [First Name],','I wanted to share this '+type+' that may be useful for your team: '+r.title+'.',r.description,'Explore the resource: '+r.url,'Would it be useful to discuss how these ideas could apply to your priorities?','Best,','[Your Name]','Hitachi Vantara'].filter(Boolean).join('\n\n')}else{draft.audience='PAM'}const pmh=params.get('pmh');
+fetch('./pam-email-repository.json?ts='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Failed to load email repository');return r.json()}).then(j=>{items=(j.emails||[]).filter(x=>!/^\s*(?:DPAE|HCPO|CMR|CRMR)\b/i.test(x.title||''));return fetch('./pam-partner-submissions.json?ts='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():{emails:[]}).catch(()=>({emails:[]})).then(extra=>{const ids=new Set(items.map(x=>x.id));for(const item of extra.emails||[]){if(item.id&&!ids.has(item.id)&&item.title&&item.subject&&item.body){items.push(item);ids.add(item.id)}}});}).then(async()=>{const uploaded=await fetch('./pam-uploaded-emails.json?ts='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():{emails:[]}).catch(()=>({emails:[]}));const existing=new Set(items.map(x=>x.id));for(const item of uploaded.emails||[]){if(item.id&&!existing.has(item.id)&&item.subject&&(item.body||item.htmlBody)){items.push(item);existing.add(item.id)}}const catalogue=await fetch('./sales-partner-email-catalog.json?ts='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():{emails:[]}).catch(()=>({emails:[]}));const knownIds=new Set(items.map(x=>x.id));for(const mail of catalogue.emails||[]){if(mail.id&&!knownIds.has(mail.id)&&mail.title&&mail.subject&&(mail.body||mail.htmlBody)&&mail.approvalStatus==='Approved'&&['Sales','PAM','Both'].includes(mail.audience)){items.push(mail);knownIds.add(mail.id)}}if(window.__CES_PILOT__&&!items.some(x=>x.id===window.__CES_PILOT__.id))items.unshift(window.__CES_PILOT__);items=items.filter(x=>!/^\s*(?:DPAE|HCPO|CMR|CRMR)\b/i.test(x.title||''));items.forEach((x,i)=>x._libraryOrder=i);items.sort(newestFirst);const categories=[...new Set([...items.map(x=>x.category),...items.map(x=>x.objective)].filter(Boolean))].sort();for(const c of categories)$('categoryFilter').add(new Option(c,c));const standardRegions=['Global','US & Canada','Latin America','EMEA','APAC'];const regions=[...new Set([...standardRegions,...items.flatMap(x=>regionValues(x.region))])];$('regionFilter').replaceChildren(new Option('All regions',''));for(const reg of regions)$('regionFilter').add(new Option(reg,reg));const params=new URLSearchParams(location.search);restoreSharedEmailFilters(params);refreshAvailableCategories();render();if(params.get('source')&&params.get('title')&&!/^https:\/\//i.test(params.get('url')||'')){ $('edit').hidden=true;$('title').textContent='This resource is not available to share yet';$('emails').prepend(textEl('p','The selected asset has no published link. Return to the Content Library and select a published asset, or choose another email template below.','empty'));return;}if(params.get('source')&&params.get('title')&&params.get('url')){const u=params.get('url');if(/^https:\/\//i.test(u)){resourceContext={source:params.get('source'),title:params.get('title'),description:params.get('description')||'',url:u};$('resourceContext').style.display='block';$('resourceInfo').textContent=resourceContext.title+'\n'+resourceContext.description;$('resourceUrl').href=u;}}if(resourceContext&&!params.get('email')){const r=resourceContext;const type=r.source==='webinar'?'webinar':'content asset';const footer='\n\nHelpful partner links:\nPartner Portal ↗ https://partnerportal.hitachivantara.com/s/\nPartner Marketing Hub ↗ https://partnermarketing.hitachivantara.com/\nHitachi Vantara Partner Program ↗ https://www.hitachivantara.com/en-us/partners/partner-ecosystem';const draft={id:'resource-draft',title:'New partner email — '+r.title,category:'Resource-based draft',objective:'Campaign promotion',region:'Global',subject:'Resource to share with your customers: '+r.title,body:'Hi [First Name],\n\nI wanted to share a '+type+' that may be useful for your customer conversations: '+r.title+'.\n\n'+(r.description?r.description.split(/\\n/)[0].slice(0,420)+'\n\n':'')+'Explore the resource: '+r.url+'\n\nIf you have customers who would benefit from this, I would be happy to discuss how we can put it to work together.\n\nBest,\n[Your Name]\nPartner Account Manager | Hitachi Vantara'+footer};if(params.get('audience')==='Sales'){draft.audience='Sales';draft.title='New sales email — '+r.title;draft.subject='A resource worth sharing: '+r.title;draft.body=['Hi [First Name],','I wanted to share this '+type+' that may be useful for your team: '+r.title+'.',r.description,'Explore the resource: '+r.url,'Would it be useful to discuss how these ideas could apply to your priorities?','Best,','[Your Name]','Hitachi Vantara'].filter(Boolean).join('\n\n')}else{draft.audience='PAM'}const pmh=params.get('pmh');
 if(pmh&&/^https:\/\/(?:[a-z0-9.-]+)\//i.test(pmh)){
  const campaign=new URL(pmh);
  if(!campaign.username&&!campaign.password&&/^(?:www\.)?partnermarketing\.hitachivantara\.com$|^hitachivantara\.atworkweb\.com$|^(?:app\.)?structured\.ai$|^stwb\.co$/i.test(campaign.hostname)&&campaign.pathname!=='/'){
