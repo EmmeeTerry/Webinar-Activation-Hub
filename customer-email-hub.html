@@ -25,7 +25,7 @@ let localPipeline=null,localLanguage='';
 async function getTranslator(lang){
  if(window.Translator?.create){try{const t=await window.Translator.create({sourceLanguage:'en',targetLanguage:lang,monitor(m){m.addEventListener('downloadprogress',e=>{$('translationStatus').textContent='Preparing translation: '+Math.round(e.loaded*100)+'%';});}});return text=>t.translate(text);}catch(_){}}
  $('translationStatus').textContent='Loading on-device language model. First use may take longer.';
- const {pipeline,env}=await import('https://cdn.jsdelivr.net/npm/@xenova/transformers@2.17.2/dist/transformers.min.js');
+ const {pipeline,env}=await import('https://cdn.jsdelivr.net/npm/@xenova/transformers@2.17.2');
  env.allowLocalModels=false;env.backends.onnx.wasm.numThreads=1;
  if(localLanguage!==lang||!localPipeline){if(localPipeline?.dispose)await localPipeline.dispose();localPipeline=null;localLanguage='';localPipeline=await pipeline('translation','Xenova/'+models[lang],{quantized:true});localLanguage=lang;}
  return async text=>{const result=await localPipeline((lang==='pt'?'>>pt<< ':'')+text,{max_new_tokens:512});return result[0].translation_text;};
