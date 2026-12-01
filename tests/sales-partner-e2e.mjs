@@ -148,12 +148,16 @@ try{
  const inner=embedded.frameLocator('#sharepoint');
  await inner.locator('#title').filter({hasText:'Hitachi at CES 2027'}).waitFor({timeout:25000});
  const openStandalone=inner.locator('#translationFullTab');
- assert(await openStandalone.isVisible(),'Embedded Hub must offer a clear standalone translation option');
+ assert(await openStandalone.isHidden(),'Do not show technical fallback during normal email customization');
  const urlInput=inner.locator('#translationDirectUrl');
  const standaloneUrl=new URL(await urlInput.inputValue());
  assert.equal(standaloneUrl.searchParams.get('email'),'sales-ces-2027-invitation','Standalone link must keep selected email');
  assert.equal(standaloneUrl.searchParams.get('audience'),'Sales','Standalone link must keep recipient audience');
  await inner.locator('#translationLanguage').selectOption('es');
+ assert(await inner.locator('#translationLanguage').isEnabled(),'User should not be locked out of language selection during translation');
+ assert(await openStandalone.isHidden(),'Keep cumbersome copy-link instructions hidden unless translation fails');
+ // Simulate an iframe translation failure to check that the manual fallback remains usable.
+ await inner.locator('#translationFullTab').evaluate(el=>{el.hidden=false});
  const translatedUrl=new URL(await urlInput.inputValue());
  assert.equal(translatedUrl.searchParams.get('translate'),'es','Copyable link must keep chosen language');
  await inner.locator('#translationSelectUrl').click();
