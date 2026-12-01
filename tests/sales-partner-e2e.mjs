@@ -109,6 +109,15 @@ try{
  }catch(error){return {ok:false,error:String(error?.message||error)}}});
  assert(realResult.ok,'Real Spanish translation failed: '+JSON.stringify(realResult));
  console.log('PASS: Real Spanish language model downloaded and translated a sentence: '+realResult.output);
+ const batchResult=await page.evaluate(async()=>{try{
+  const translator=await loadTranslationEngine('es');
+  if(typeof translator.batch!=='function')return {ok:false,error:'Missing batched translator'};
+  const result=await translator.batch(['Welcome partners','Discover new resources']);
+  return {ok:Array.isArray(result)&&result.length===2&&result.every((x,i)=>x.length>0&&x!==['Welcome partners','Discover new resources'][i]),result};
+ }catch(error){return {ok:false,error:String(error?.message||error)}}});
+ assert(batchResult.ok,'Real Spanish batch translation failed: '+JSON.stringify(batchResult));
+ console.log('PASS: Real Spanish batch translates multiple separate formatted-email text segments');
+
 
  await page.evaluate(()=>{window.Translator={create:async()=>({translate:async text=>'ES: '+text})}});
  await page.locator('#translationLanguage').selectOption('es');
