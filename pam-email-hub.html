@@ -414,7 +414,7 @@ function stopTranslationWorker(reason){
 }
 function startTranslationWorker(){
  if(modelWorker)return;
- const blob=new Blob(["\nconst modelNames={es:'opus-mt-en-es',pt:'opus-mt-en-ROMANCE',fr:'opus-mt-en-fr',de:'opus-mt-en-de',ja:'opus-mt-en-jap'};\nlet engine=null,loaded='';\nself.onmessage=async event=>{\n const {id,command,lang,text}=event.data;\n try{\n  if(command==='load'){\n   if(loaded!==lang){\n    const {pipeline,env}=await import('https://cdn.jsdelivr.net/npm/@xenova/transformers@2.17.2');\n    env.allowLocalModels=false;env.backends.onnx.wasm.numThreads=1;\n    if(engine?.dispose)await engine.dispose();\n    engine=await pipeline('translation','Xenova/'+modelNames[lang],{quantized:true,progress_callback:info=>{\n     if(info?.status==='progress'&&Number.isFinite(info.progress))self.postMessage({id,progress:Math.round(info.progress)})\n    }});\n    loaded=lang;\n   }\n   self.postMessage({id,ok:true});\n  }else if(command==='translate'){\n   if(!engine||loaded!==lang)throw new Error('Language model is not ready');\n   const output=await engine((lang==='pt'?'>>pt<< ':'')+text,{max_new_tokens:512});\n   self.postMessage({id,ok:true,text:output[0]?.translation_text||''});\n  }\n }catch(error){self.postMessage({id,ok:false,error:String(error?.message||error)})}\n};\n"],{type:'text/javascript'}),url=URL.createObjectURL(blob);
+ const blob=new Blob(["\nconst modelNames={es:'opus-mt-en-es',pt:'opus-mt-en-ROMANCE',fr:'opus-mt-en-fr',de:'opus-mt-en-de',ja:'opus-mt-en-jap'};\nlet engine=null,loaded='';\nself.onmessage=async event=>{\n const {id,command,lang,text,texts}=event.data;\n try{\n  if(command==='load'){\n   if(loaded!==lang){\n    const {pipeline,env}=await import('https://cdn.jsdelivr.net/npm/@xenova/transformers@2.17.2');\n    env.allowLocalModels=false;env.backends.onnx.wasm.numThreads=1;\n    if(engine?.dispose)await engine.dispose();\n    engine=await pipeline('translation','Xenova/'+modelNames[lang],{quantized:true,progress_callback:info=>{\n     if(info?.status==='progress'&&Number.isFinite(info.progress))self.postMessage({id,progress:Math.round(info.progress)})\n    }});\n    loaded=lang;\n   }\n   self.postMessage({id,ok:true});\n  }else if(command==='translate'){\n   if(!engine||loaded!==lang)throw new Error('Language model is not ready');\n   const output=await engine((lang==='pt'?'>>pt<< ':'')+text,{max_new_tokens:512});\n   self.postMessage({id,ok:true,text:output[0]?.translation_text||''});\n  }else if(command==='translateBatch'){\n   if(!engine||loaded!==lang)throw new Error('Language model is not ready');\n   if(!Array.isArray(texts)||!texts.length||texts.length>5)throw new Error('Invalid translation batch');\n   const input=texts.map(value=>(lang==='pt'?'>>pt<< ':'')+value);\n   const output=await engine(input,{max_new_tokens:512});\n   const translations=output.map(item=>item.translation_text||'');\n   if(translations.length!==texts.length||translations.some(value=>!value.trim()))throw new Error('Could not translate all batch segments');\n   self.postMessage({id,ok:true,text:translations});\n  }\n }catch(error){self.postMessage({id,ok:false,error:String(error?.message||error)})}\n};\n"],{type:'text/javascript'}),url=URL.createObjectURL(blob);
  try{modelWorker=new Worker(url,{type:'module'})}finally{URL.revokeObjectURL(url)}
  modelWorker.onmessage=event=>{
   const {id,ok,error,text,progress}=event.data,p=modelPending.get(id);
@@ -428,13 +428,13 @@ function startTranslationWorker(){
  };
  modelWorker.onerror=event=>stopTranslationWorker('Translation model could not start: '+(event.message||'worker error'));
 }
-function workerRequest(command,lang,text=''){
+function workerRequest(command,lang,text='',texts=null){
  startTranslationWorker();
  const id=++workerSeq,request=translationRequest;
  return new Promise((resolve,reject)=>{
   const timeout=setTimeout(()=>stopTranslationWorker('Translation took too long to load'),100000);
   modelPending.set(id,{resolve,reject,timeout,request});
-  modelWorker.postMessage({id,command,lang,text});
+  modelWorker.postMessage({id,command,lang,text,texts});
  })
 }
 async function loadTranslationEngine(lang){
@@ -451,7 +451,34 @@ async function loadTranslationEngine(lang){
   workerLanguage=lang;modelLoadPromise=workerRequest('load',lang).catch(error=>{stopTranslationWorker(error.message);throw error});
  }
  await modelLoadPromise;
- return text=>workerRequest('translate',lang,text);
+ const translate=text=>workerRequest('translate',lang,text);
+ translate.batch=texts=>workerRequest('translateBatch',lang,'',texts);
+ return translate;
+}
+async function translateEmailNodes(nodes,translate,isCurrent){
+ const eligible=nodes.filter(node=>/[A-Za-z]/.test(node.nodeValue.trim())&&!/^https?:\/\//i.test(node.nodeValue.trim()));
+ const total=eligible.length;
+ if(!total)return;
+ const batchSize=typeof translate.batch==='function'?4:1;
+ let done=0;
+ for(let i=0;i<eligible.length;i+=batchSize){
+  if(!isCurrent())return;
+  const group=eligible.slice(i,i+batchSize),originals=group.map(node=>node.nodeValue.trim());
+  let results;
+  if(group.length>1&&translate.batch){
+   try{results=await translate.batch(originals)}catch(error){console.warn('Batch translation fallback:',error);results=await Promise.all(originals.map(text=>translate(text)))}
+  }else results=await Promise.all(originals.map(text=>translate(text)));
+  if(!isCurrent())return;
+  results.forEach((result,index)=>{
+   if(!result?.trim())throw Error('Missing translated text for email section');
+   const node=group[index],value=node.nodeValue,old=originals[index];
+   node.nodeValue=value.replace(old,result.trim())
+  });
+  done+=group.length;
+  translationStatus('Translating email… '+done+' of '+total+' sections complete');
+  // Yield to the browser so SharePoint stays interactive and the status remains readable.
+  await new Promise(resolve=>setTimeout(resolve,0));
+ }
 }
 async function translateEmailPhrase(value,translate){
  const chunks=String(value).split(/(https?:\/\/[^\s<>"']+|\[[^\]]+\]|\n+)/gi),out=[];
@@ -490,19 +517,19 @@ async function applyTranslationSelection(){
  try{
   const translate=await loadTranslationEngine(lang);
   if(request!==translationRequest||selected?.id!==old.id)return;
-  translationStatus('Translating subject and email…');
+  translationStatus('Translating subject…');
   const subject=await translateEmailPhrase(old.subject,translate);
+  if(request!==translationRequest||selected?.id!==old.id)return;
+  $('subject').value=subject;
+  translationStatus('Subject translated. Translating email content…');
   let body=old.body,html=null;
   if(old.html){
    const doc=new DOMParser().parseFromString(old.html,'text/html'),nodes=editableEmailTextNodes(doc);
-   for(const node of nodes){
-    if(request!==translationRequest||selected?.id!==old.id)return;
-    node.nodeValue=await translateEmailPhrase(node.nodeValue,translate)
-   }
+   await translateEmailNodes(nodes,translate,()=>request===translationRequest&&selected?.id===old.id);
+   if(request!==translationRequest||selected?.id!==old.id)return;
    html='<!doctype html><html><head>'+doc.head.innerHTML+'</head>'+doc.body.outerHTML+'</html>'
   }else body=await translateEmailPhrase(old.body,translate);
   if(request!==translationRequest||selected?.id!==old.id)return;
-  $('subject').value=subject;
   if(html){
    loadRichEmail(html);
    $('richEmail').addEventListener('load',()=>{$('richEmail').dataset.edited='yes';resizeRichEmail()},{once:true})
