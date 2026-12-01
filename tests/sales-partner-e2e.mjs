@@ -109,12 +109,18 @@ try{
  await inner.locator('#title').filter({hasText:'Hitachi at CES 2027'}).waitFor({timeout:25000});
  const openStandalone=inner.locator('#translationFullTab');
  assert(await openStandalone.isVisible(),'Embedded Hub must offer a clear standalone translation option');
- const standaloneUrl=new URL(await openStandalone.getAttribute('href'));
+ const urlInput=inner.locator('#translationDirectUrl');
+ const standaloneUrl=new URL(await urlInput.inputValue());
  assert.equal(standaloneUrl.searchParams.get('email'),'sales-ces-2027-invitation','Standalone link must keep selected email');
  assert.equal(standaloneUrl.searchParams.get('audience'),'Sales','Standalone link must keep recipient audience');
- assert.equal(await openStandalone.getAttribute('target'),'_blank','Translation fallback must open a new tab');
- assert(await page.locator('#translationFullTab').isHidden(),'Standalone Hub must not show an unnecessary fallback button');
- console.log('PASS: embedded translation fallback opens same email in a new tab');
+ await inner.locator('#translationLanguage').selectOption('es');
+ const translatedUrl=new URL(await urlInput.inputValue());
+ assert.equal(translatedUrl.searchParams.get('translate'),'es','Copyable link must keep chosen language');
+ await inner.locator('#translationSelectUrl').click();
+ assert.equal(await urlInput.evaluate(n=>n.selectionStart),0,'Select link button selects URL for manual copying');
+ assert.equal(await urlInput.evaluate(n=>n.selectionEnd),translatedUrl.href.length,'Entire URL should be selected for Ctrl+C');
+ assert(await page.locator('#translationFullTab').isHidden(),'Standalone Hub must not show unnecessary SharePoint fallback');
+ console.log('PASS: sandboxed embedded translation provides directly selectable URL with template, audience and language');
 
  await inner.locator('#copy').click();
  const sandboxResult=await inner.locator('#outlookStatus').innerText();
