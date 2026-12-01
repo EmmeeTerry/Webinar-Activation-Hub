@@ -458,7 +458,8 @@ if(shareButton){shareButton.textContent='Copy link to this email';shareButton.ti
 const internalLinks=byId('internalTemplateLinks');
 internalLinks?.querySelector(':scope > p')?.remove();
 if(internalLinks&&!internalLinks.querySelector('details,form,button'))internalLinks.hidden=true;
-emailEditor.append(editHeading,editIntro,subjectLabel,emailSubject,emailPreview,plainFields,sendHeading,compactHelp,actions,sendStatus,quickTools,secondaryActions,help,internalLinks);
+const translatePanel=byId('translatePanel');
+emailEditor.append(editHeading,editIntro,subjectLabel,emailSubject,...(translatePanel?[translatePanel]:[]),emailPreview,plainFields,sendHeading,compactHelp,actions,sendStatus,quickTools,secondaryActions,help,internalLinks);
 const editorStyle=document.createElement('style');
 editorStyle.textContent=[
  '.email-edit-instructions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:0 0 12px}',
