@@ -31,7 +31,20 @@ try{
  // Flow: review the email (step 2), then send it (step 3).
  const order=await page.evaluate(()=>{const e=document.getElementById('edit');return [document.getElementById('richEmail'),e.querySelector('#eml'),document.getElementById('contactPersonalizeOptions')].map(n=>[...e.querySelectorAll('*')].indexOf(n))});
  assert(order[0]>=0&&order[0]<order[1]&&order[1]<order[2],'Preview, then Outlook send actions, then contact-list sending');
- assert.equal(await page.locator('#translateOptions').count(),0,'Translate controls were removed');
+ const inCustomize=await page.evaluate(()=>{const edit=document.getElementById('edit'),elements=[...edit.querySelectorAll('*')],subject=document.getElementById('subject'),panel=document.getElementById('translatePanel'),rich=document.getElementById('richEmail');return !!panel&&elements.indexOf(subject)>=0&&elements.indexOf(subject)<elements.indexOf(panel)&&elements.indexOf(panel)<elements.indexOf(rich)});
+ assert(inCustomize,'Translate must be within Step 2 customization, between subject and email preview');
+ await page.evaluate(()=>{window.Translator={create:async()=>({translate:async text=>'ES: '+text})}});
+ await page.locator('#translationLanguage').selectOption('es');
+ await page.waitForFunction(()=>document.querySelector('#translationStatus')?.textContent.includes('Translation applied'),{timeout:25000});
+ assert((await page.locator('#subject').inputValue()).startsWith('ES: '),'Selecting Spanish must translate the email subject');
+ const emailFrame=page.frameLocator('#richEmail');
+ await emailFrame.locator('body').waitFor();
+ assert((await emailFrame.locator('body').innerText()).includes('ES: '),'Formatted email text must be translated in place');
+ assert.equal(await emailFrame.locator('img').count(),4,'Translation must preserve all four CES images');
+ await page.locator('#translationLanguage').selectOption('en');
+ await page.waitForFunction(()=>document.querySelector('#translationStatus')?.textContent.includes('English original restored'),{timeout:25000});
+ assert(!(await page.locator('#subject').inputValue()).startsWith('ES: '),'English original must be restored');
+ console.log('PASS: Translate within customize, direct language selection, preserve image layout, restore original');
  assert.equal(await page.getByText('How to use email templates',{exact:true}).count(),1,'Guide link should appear once');
  console.log('PASS: send actions first, Translate removed, guide link shown once');
 
