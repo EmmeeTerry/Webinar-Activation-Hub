@@ -107,6 +107,15 @@ try{
  await embedded.setContent('<iframe id="sharepoint" sandbox="allow-scripts allow-same-origin allow-forms" src="'+url+'" style="width:1200px;height:1000px"></iframe>');
  const inner=embedded.frameLocator('#sharepoint');
  await inner.locator('#title').filter({hasText:'Hitachi at CES 2027'}).waitFor({timeout:25000});
+ const openStandalone=inner.locator('#translationFullTab');
+ assert(await openStandalone.isVisible(),'Embedded Hub must offer a clear standalone translation option');
+ const standaloneUrl=new URL(await openStandalone.getAttribute('href'));
+ assert.equal(standaloneUrl.searchParams.get('email'),'sales-ces-2027-invitation','Standalone link must keep selected email');
+ assert.equal(standaloneUrl.searchParams.get('audience'),'Sales','Standalone link must keep recipient audience');
+ assert.equal(await openStandalone.getAttribute('target'),'_blank','Translation fallback must open a new tab');
+ assert(await page.locator('#translationFullTab').isHidden(),'Standalone Hub must not show an unnecessary fallback button');
+ console.log('PASS: embedded translation fallback opens same email in a new tab');
+
  await inner.locator('#copy').click();
  const sandboxResult=await inner.locator('#outlookStatus').innerText();
  assert(/copied|selected|Opened a (?:full )?browser tab/i.test(sandboxResult),'Sandboxed copy should offer usable copy instructions: '+sandboxResult);
