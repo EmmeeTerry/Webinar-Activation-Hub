@@ -380,7 +380,8 @@ async function loadTranslationEngine(lang){
   }catch(error){}
  }
  translationStatus('Preparing the '+$('translationLanguage').selectedOptions[0].textContent+' language model. First use may require a download.');
- const {pipeline,env}=await import('https://cdn.jsdelivr.net/npm/@xenova/transformers@2.17.2/dist/transformers.min.js');
+ const {pipeline,env}=await import('https://cdn.jsdelivr.net/npm/@xenova/transformers@2.17.2');
+ if(typeof pipeline!=='function'||!env?.backends?.onnx?.wasm)throw Error('The translation library did not expose its expected browser API.');
  env.allowLocalModels=false;env.backends.onnx.wasm.numThreads=1;
  if(translationModel!==lang||!translationPipeline){
   if(translationPipeline?.dispose)await translationPipeline.dispose();
@@ -448,7 +449,12 @@ async function applyTranslationSelection(){
  }catch(error){
   if(request!==translationRequest||selected?.id!==old.id)return;
   langField.value='en';restoreTranslationOriginal();$('translationReset').hidden=true;
-  translationStatus('Automatic translation is unavailable in this browser right now. The original email was restored. Try a supported desktop browser.')
+  const detail=String(error?.message||error||'Unknown error');
+  const networkIssue=/failed to fetch|fetch dynamically|network|cdn|load failed|model|403|404|cors|timeout/i.test(detail);
+  translationStatus(networkIssue
+   ?'Translation could not load its language files. Your network or browser may block the model download. The original email is unchanged. Contact Marketing Operations for an approved translation service.'
+   :'Translation could not complete ('+detail.slice(0,140)+'). Your original email has been restored. Contact Marketing Operations if this continues.');
+  console.warn('PAM email translation error:',error);
  }finally{
   if(request===translationRequest){langField.disabled=false;$('translationReset').disabled=false}
  }
