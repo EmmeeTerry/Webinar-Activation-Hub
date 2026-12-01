@@ -53,7 +53,7 @@ assert(v2.includes("a==='Both'&&(v==='Sales'||v==='PAM')"),'Both audience should
 assert(v2.includes("['Both','Both']"),'Importer must offer Both as a publishing audience');
 assert(v2.includes("const CES_ID='sales-ces-2027-invitation'"),'CES pilot should appear in the hub');
 assert(v2.includes('loadCesApprovedLayout()'),'CES exact-layout loader must exist');
-assert(v2.includes("emailEditor.append(editHeading,editIntro,subjectLabel,emailSubject,...(translatePanel?[translatePanel]:[]),emailPreview,plainFields,sendHeading,compactHelp,actions,sendStatus,quickTools,secondaryActions,help,internalLinks)"),'Flow places translation between subject and email preview, followed by Outlook send and contact-list tools');
+assert(v2.includes("emailEditor.append(editHeading,editIntro,subjectLabel,emailSubject,...(translatePanel?[translatePanel]:[]),emailPreview,plainFields,continueBar,sendHeading,compactHelp,actions,sendStatus,quickTools,secondaryActions,help,internalLinks)"),'Flow places translation between subject and email preview, followed by Outlook send and contact-list tools');
 assert(v2.includes("jumpToSend.textContent='Ready to send? Go to step 3 ↓'"),'Step 2 offers a shortcut to sending');
 assert(v2.includes("secondaryActions.appendChild(shareButton)"),'Copy link to this email sits with the send actions');
 assert(!v2.includes("guideLink.cloneNode"),'How to use email templates appears once, in the header');
