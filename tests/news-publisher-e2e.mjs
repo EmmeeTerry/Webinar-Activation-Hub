@@ -22,6 +22,16 @@ try{
  console.log('PREVIEW DIAGNOSTIC:',JSON.stringify({length:previewText.length,preview:previewText.slice(0,500),errors}));
  assert(previewText.length>90,'Preview must generate for selected asset: '+JSON.stringify({preview:previewText.slice(0,300),errors}));
  assert(await page.locator('#batchAdd').isDisabled(),'Added asset cannot be added twice');
+ assert((await page.locator('#pageTitle').inputValue()).startsWith('New Sharable Content: '),'Default announcement title must start with New Sharable Content');
+ assert.equal(await page.locator('#copyRich').innerText(),'Copy for SharePoint News','SharePoint News action label must remain concise');
+ assert((await page.locator('#batchPreview').innerText()).includes('Global Campaigns Promotional Resources'),'Preview must still render full brand header');
+ await page.locator('#pageTitle').fill('VMware renewal article');
+ await page.locator('#pageTitle').blur();
+ assert.equal(await page.locator('#pageTitle').inputValue(),'New Sharable Content: VMware renewal article','Edited title must retain standard prefix');
+ await page.locator('#pageTitle').fill('New Sharable Content: VMware renewal article');
+ await page.locator('#pageTitle').blur();
+ assert.equal(await page.locator('#pageTitle').inputValue(),'New Sharable Content: VMware renewal article','Prefix should not duplicate');
+ console.log('PASS: New Sharable Content title, custom title and concise SharePoint News label');
  console.log('PASS: Selecting and adding an asset creates selected chip and announcement preview');
  await page.locator('#asset').selectOption(second.id);
  assert(await page.locator('#batchAdd').isEnabled(),'Selecting different asset re-enables Add');
