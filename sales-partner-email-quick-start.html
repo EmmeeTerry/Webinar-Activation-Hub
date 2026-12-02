@@ -1,40 +1,76 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Sales & PAM Email Template Hub | Quick Start</title><style>
-:root{--red:#ce0000;--ink:#202124;--gray:#666;--line:#e2e2e5}*{box-sizing:border-box}
-body{margin:0;background:#f7f7f8;font:15px/1.6 Arial,Helvetica,sans-serif;color:var(--ink)}
-header{background:linear-gradient(115deg,#d60000,#a00000);color:white;padding:35px max(22px,calc((100% - 990px)/2))}
-header small{font-weight:bold;letter-spacing:.14em}header h1{font-size:34px;line-height:1.18;font-weight:500;margin:8px 0 4px}
-main{max-width:990px;margin:auto;padding:25px 20px 48px}h2{font-size:20px;margin:0 0 14px}
-.card{background:white;border:1px solid var(--line);padding:21px;margin:15px 0;border-radius:8px}
-.cta{display:inline-block;background:var(--red);color:white;padding:11px 17px;text-decoration:none;font-weight:bold;border-radius:4px;margin:6px 9px 6px 0}
-.cta.secondary{background:white;color:#aa0000;border:1px solid #aa0000}
-ol{padding-left:23px}li{margin:13px 0}li strong{display:block}p{margin:7px 0}
-small,.muted{color:var(--gray)}aside{border-left:4px solid var(--red);padding:8px 14px;background:#fff}
-</style></head><body>
-<header><small>HITACHI VANTARA / SALES &amp; PAM ENABLEMENT</small><h1>Sales &amp; PAM Email Template Hub</h1><p>Approved emails to customers and partners | Quick Start Guide</p></header>
-<main>
-<section class="card"><h2>Who is receiving your email?</h2><p>Sales and PAM teams can use approved email templates to communicate with customers and partners. Choose by <strong>recipient</strong>, not your own job title.</p>
-<a class="cta" target="_blank" rel="noopener" href="https://emmeeterry.github.io/Webinar-Activation-Hub/pam-email-hub.html?audience=Sales">To Customer</a>
-<a class="cta secondary" target="_blank" rel="noopener" href="https://emmeeterry.github.io/Webinar-Activation-Hub/pam-email-hub.html?audience=PAM">To Partner</a>
-<p class="muted">Templates marked <strong>Both</strong> appear under To Customer, To Partner, and Both. Sales and PAM team members can use the appropriate approved template regardless of their own role.</p></section>
-<section class="card"><h2>Prepare and send an approved email</h2>
-<ol>
-<li><strong>Choose the recipient.</strong> Filter by To Customer, To Partner, or Both, then select an approved email template.</li>
-<li><strong>Personalize your email.</strong> Edit directly, or select <strong>Personalize from contact list</strong>. Upload a CSV with First Name and Email columns, choose one contact, then click <strong>Prepare Outlook email for this contact</strong>. The download includes that contact's email address in the To field and the formatted invitation. Open it in Outlook, review, and click Send. The Hub does not bulk-send messages.</li>
-<li><strong>Download formatted Outlook email.</strong> This retains the branded HTML layout and embedded images in a downloadable EML draft. Open it in Outlook for Mac or Windows.</li>
-<li><strong>Review before sending.</strong> Check recipient, greeting, dates, event details, meeting request, links, and image alignment. Send yourself a test first.</li>
-</ol></section>
-
-<section class="card"><h2>Translate while preserving the design</h2>
-<p>Open <strong>Translate</strong> above the subject. Try <strong>Translate in browser</strong>. For an outside translation, expand <strong>Use a translator or translation tool instead</strong>. Download the CSV translation worksheet, have the <strong>Translation</strong> column completed using an approved service, then upload the worksheet. The Hub applies the translated wording to the existing email layout, leaving its images and links in place.</p>
-<p class="muted">Do not upload confidential customer information to an unapproved external translation service. Always review the translated draft before sending.</p></section>
-<section class="card"><h2>Import an existing email</h2>
-<p>Have an approved email already designed? Open <strong>Import an email (.eml)</strong> in the Hub, choose your file, and select <strong>To Customer</strong>, <strong>To Partner</strong>, or <strong>Both</strong>.</p>
-<p><strong>Best format: .eml</strong>, with embedded images included. Some <strong>.emltpl</strong> files may also work if they contain standard email content. <strong>.oft, .msg, Word, PDF, and standalone HTML are not supported.</strong> If your email app cannot save an .eml file, ask the email owner for one.</p>
-<p class="muted">After importing, preview and test your formatted email in Outlook. Importing prepares a local draft for this session; it does not publish a template for everyone.</p></section>
-<section class="card"><h2>If your Outlook version handles EML differently</h2>
-<p><strong>Option A, best for branded designs:</strong> Click <strong>Download formatted Outlook email</strong>, then open the downloaded .EML in Outlook. If Outlook opens it read-only, use Option B.</p><p><strong>Option B, copy and paste:</strong> Click <strong>Copy email body for Outlook</strong>, then <strong>Open Outlook (web)</strong> or <strong>Open desktop email app</strong>. Click in the new message above your signature, paste with Ctrl+V (Windows) or Command+V (Mac), and review the layout before sending.</p><p>If SharePoint blocks copying, the Hub opens a separate browser tab with the formatted email and another <strong>Open Outlook</strong> link. If the tab is blocked too, manually copy the selected email or use the .EML download.</p>
-<p class="muted">For a selected CSV contact, the downloaded Outlook draft includes their email address in the To field. You review and send it from Outlook. For the original template, no recipient is prefilled.</p></section>
-<aside><strong>Need campaign materials?</strong><p><a href="./content-hub.html">Browse the Content Library</a> for approved resources and existing outreach links.</p></aside>
-</main></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sales & PAM Email Template Hub | Quick Start</title>
+<style>
+:root{--red:#ce0000;--ink:#172033;--muted:#435065;--line:#e0e4e9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:#f7f7f8;color:var(--ink);font:15px/1.55 Arial,Helvetica,sans-serif}
+header{background:#c90000;color:#fff;padding:25px max(20px,calc((100% - 920px)/2))}
+header small{display:block;color:#fff;font-size:12px;font-weight:800;letter-spacing:.1em}
+header h1{font-size:28px;line-height:1.2;font-weight:700;margin:7px 0 6px}
+header p{font-size:15px;margin:0;color:#fff}
+main{max-width:950px;margin:auto;padding:18px 16px 45px}
+h2{font-size:19px;line-height:1.3;margin:0 0 9px}
+h3{font-size:15px;margin:0 0 5px}
+p{margin:7px 0}a{color:#bd0019}
+.card{background:#fff;border:1px solid var(--line);padding:18px 21px;border-radius:7px;margin:12px 0}
+.steps{display:grid;gap:12px}.step-label{color:#b50018;font-weight:800;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.note{color:var(--muted);font-size:13px}
+.link-row{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin-top:10px}
+.cta{display:inline-block;border-radius:4px;background:var(--red);color:#fff;text-decoration:none;font-weight:700;font-size:13px;padding:9px 12px}
+.cta.secondary{background:#fff;color:#aa0017;border:1px solid #c9011b}
+.inline-tools{background:#f7f9fc;border-left:3px solid #c60017;padding:11px 13px;margin-top:13px}
+.inline-tools p{font-size:13px}
+.inline-tools a{font-weight:700}
+details{border:1px solid var(--line);border-radius:6px;background:#fff;margin:11px 0}
+summary{cursor:pointer;padding:12px 16px;font-weight:700}
+details>div{padding:0 16px 15px}
+ol{padding-left:21px;margin:8px 0}li{margin:6px 0}
+@media(max-width:650px){header h1{font-size:24px}.card{padding:15px}}
+</style>
+</head>
+<body>
+<header>
+<small>HITACHI VANTARA / SALES &amp; PAM ENABLEMENT</small>
+<h1>Sales &amp; PAM Email Template Hub</h1>
+<p>Find the right email, make it yours, and share it with customers or partners.</p>
+</header>
+<main class="steps">
+<section class="card" id="choose">
+<div class="step-label">Step 1</div>
+<h2>Choose an email</h2>
+<p>Start with <strong>who you're emailing</strong>, not your job title. Select <strong>To Customer</strong> or <strong>To Partner</strong>, then search or filter for the template you need. Templates available to both audiences appear in both views.</p>
+<div class="link-row">
+<a class="cta" target="_blank" rel="noopener noreferrer" href="./pam-email-hub.html?audience=Sales&amp;view=filtered">View To Customer emails</a>
+<a class="cta secondary" target="_blank" rel="noopener noreferrer" href="./pam-email-hub.html?audience=PAM&amp;view=filtered">View To Partner emails</a>
+</div>
+<div class="inline-tools"><strong>Need an email for a specific piece of content?</strong><p>The reusable templates here are only part of what's available. Open any asset in the <a target="_blank" rel="noopener noreferrer" href="./content-hub.html">Content Library</a> to create a customer or partner email and access available slides, content links, and promotional resources.</p></div>
+</section>
+<section class="card" id="customize">
+<div class="step-label">Step 2</div>
+<h2>Customize and translate</h2>
+<p>Review the subject and email preview. Edit the wording to suit your audience. To translate, choose a language under <strong>Translate this email</strong>. The subject updates first, then the email content.</p>
+<p class="note">Translation may take several minutes the first time or for longer emails. You'll see progress while it works. Review translated wording, links, and formatting before sending.</p>
+<div class="inline-tools">
+<h3>Optional: Personalize for one contact</h3>
+<p>Open <strong>Personalize from contact list</strong>, <a href="./pam-lead-list-template.csv" download>download the sample CSV</a>, add your contacts, then upload it. Select one contact and choose <strong>Prepare Outlook email for this contact</strong>. The draft includes that person's email address. This does <strong>not</strong> send to the full list.</p>
+</div>
+</section>
+<section class="card" id="send">
+<div class="step-label">Step 3</div>
+<h2>Prepare and send from Outlook</h2>
+<p>Select <strong>Continue to Step 3: Send email</strong> below the preview. Use <strong>Copy email &amp; open Outlook</strong> to start a draft, then paste the formatted email. Alternatively, use <strong>Download formatted Outlook email</strong> and open the downloaded draft in Outlook.</p>
+<p>Check recipients, subject, links, images, and any event details. Send yourself a test before distributing.</p>
+<details><summary>Having trouble with Outlook?</summary><div>
+<p>If the downloaded email opens read-only or the layout doesn't copy correctly, try <strong>Copy email &amp; open Outlook</strong>, then paste into a new message above your signature. Review it before sending.</p>
+<p class="note">If SharePoint blocks copying, use the Hub's available alternative copy/open options. Outlook behavior can vary by version. The Hub prepares drafts; you send them from your own Outlook account.</p>
+</div></details>
+</section>
+<details><summary>Optional: Import an email you already have</summary><div>
+<p>Use <strong>Import an email (.eml)</strong> beneath the template list if you've already received a formatted email you want to work with. Choose an <strong>.eml</strong> file, preview it, and select its intended audience.</p>
+<p class="note">Importing creates a draft in your current session. It does not publish a new reusable template for everyone. Other file formats may not work.</p>
+</div></details>
+</main>
+</body></html>
