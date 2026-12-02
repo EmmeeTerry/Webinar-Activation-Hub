@@ -94,7 +94,15 @@ assert(hub.includes('Sales & PAM Email Template Hub'),'Hub title must be consist
 assert(v2.includes("pageTitle.textContent='Sales & PAM Email Template Hub'"),'Interactive title must match static title');
 const guide=readFileSync(new URL('../sales-partner-email-quick-start.html',import.meta.url),'utf8');
 assert(guide.includes('Sales &amp; PAM Email Template Hub'),'Quick Start title must match the Hub');
-assert(guide.includes('recipient')&&guide.includes('Sales and PAM teams'),'Guide should clarify sender versus recipient');
+assert(guide.includes("who you're emailing")&&guide.includes('To Customer')&&guide.includes('To Partner'),'Step 1 must explain recipient, not sender role');
+assert(guide.indexOf('Step 1')<guide.indexOf('Step 2')&&guide.indexOf('Step 2')<guide.indexOf('Step 3'),'Guide must follow choose, customize/translate, send sequence');
+assert(guide.includes('Translate this email')&&!guide.includes('translation worksheet'),'Translation guidance must reflect the live selector');
+assert(guide.includes('pam-lead-list-template.csv')&&guide.includes('Prepare Outlook email for this contact'),'Optional CSV guidance should link to working sample and per-contact flow');
+assert(guide.includes('Copy email &amp; open Outlook')&&guide.includes('Download formatted Outlook email'),'Step 3 must use live Outlook action labels');
+assert(!guide.includes('Approved emails to customers')&&!guide.includes('Option A, best for branded designs'),'Guide should avoid obsolete wording and technical workarounds');
+assert(guide.includes('header small{display:block;color:#fff'),'Eyebrow label must have readable contrast on red background');
+const sample=readFileSync(new URL('../pam-lead-list-template.csv',import.meta.url),'utf8');
+assert.equal(sample.trim().split(/\r?\n/)[0],'First Name,Partner Company,Event Name,Your Name,Email','Linked sample CSV must match actual import column names');
 const library=readFileSync(new URL('../content-hub.html',import.meta.url),'utf8');
 assert(library.includes('Create Customer Email')&&library.includes('Create PAM-to-Partner Email'),'Content Library must offer customer and partner email actions');
 assert(library.includes('./customer-email-hub.html?v=20261125-batch01&source=content')&&library.includes('pam-email-hub.html?audience=PAM'),'Content Library email actions must link to their respective template builders');
