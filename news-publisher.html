@@ -27,7 +27,7 @@
 <strong style="font-size:17px">SharePoint Post with Email Option</strong>
 <p class="hint"><b>ONE workflow, TWO results:</b> Create a SharePoint News post and use <b>Send as email</b> from SharePoint. No separate Outlook email. Uses native Text and Image web parts.</p>
 <div class="actions" style="display:flex;gap:8px;flex-wrap:wrap">
-<button id="copyRich">Copy announcement for SharePoint News and email</button>
+<button id="copyRich">Copy for SharePoint News</button>
 <button id="saveImage" class="secondary">Download images for SharePoint</button>
 <button id="sharepoint" class="secondary">Open SharePoint template</button>
 </div>
@@ -197,10 +197,12 @@ function assetAnnouncementHTML(x,includeImages=true,editable=false){
  +'</div>';
 }
 function announcementPageTitle(records){
- if(announcementTitleEdit)return announcementTitleEdit;
+ const prefix='New Sharable Content';
  const titles=records.filter(Boolean).map(x=>title(x.title));
- if(!titles.length)return 'Content Announcement';
- return titles.join(' | ');
+ const raw=(announcementTitleEdit||titles.join(' | ')).trim();
+ if(!raw)return prefix;
+ // Keep the prefix on custom titles without accidentally repeating it.
+ return /^New Sharable Content(?:\s*[:|–-]\s*|$)/i.test(raw)?raw:prefix+': '+raw;
 }
 function announcementEmailSubject(records){return 'Content to Share with Customers and Partners | '+announcementPageTitle(records)}
 function articlePackage(records,includeImages=true,editable=false){
@@ -553,7 +555,7 @@ function renderBatch(){
  entries.forEach(x=>{const chip=document.createElement('span');chip.className='batch-chip';const name=document.createElement('span');name.textContent=title(x.title);const b=document.createElement('button');b.type='button';b.textContent='×';b.setAttribute('aria-label','Remove '+title(x.title));b.onclick=()=>{batchIds=batchIds.filter(id=>id!==x.id);renderBatch();updateAddButton()};chip.append(name);const art=assetImage(x);if(art){const download=document.createElement('button');download.type='button';download.textContent='Download cover image ↓';download.title='Save approved cover for '+title(x.title);download.style.cssText='font-size:12px;color:#b20617;font-weight:bold;white-space:nowrap';download.onclick=()=>downloadAssetImage(x);chip.append(download)}chip.append(b);el.append(chip)});
  $('batchClear').disabled=!entries.length;set('selectedCount','('+entries.length+')');for(const id of ['downloadOutlookDraft','copyRich','saveImage','copyEmbed','view','sharePreview'])$(id).disabled=!entries.length;
 
- $('copyRich').textContent=entries.length?'Copy announcement for SharePoint News and email ('+entries.length+' assets)':'Copy announcement for SharePoint News and email';
+ $('copyRich').textContent='Copy for SharePoint News';
  $('saveImage').textContent=entries.length?'Download '+entries.length+' image(s) for SharePoint':'Download images for SharePoint';
  $('copyTitle').textContent='Copy SharePoint page title';
  $('pageTitle').value=announcementPageTitle(entries.length?entries:[editRecord(current)]);
@@ -891,7 +893,7 @@ $('saveView').onclick=async()=>{
  catch(e){window.prompt('Copy this view link:',url);set('status','Use this link to share your saved filtered view.')}
 };
 function copy(v){navigator.clipboard.writeText(v).then(()=>set('status','Copied to clipboard.')).catch(()=>prompt('Copy this value:',v))}
-$('pageTitle').addEventListener('input',()=>{announcementTitleEdit=$('pageTitle').value.trim()});$('image').value=params.get('image')||'';$('asset').onchange=()=>{$('image').value='';updateAddButton();if($('asset').value)render();else set('selectionFeedback','')};$('image').oninput=render;$('copyTitle').onclick=()=>copy($('pageTitle').value);$('saveImage').onclick=saveImageToFolder;$('copyRich').onclick=copyRich;$('copyEmbed').onclick=()=>{const ids=batchIds.length?batchIds:(current?[current.id]:[]);if(!ids.length){set('status','Select at least one asset first.');return}const count=ids.length,height=Math.max(1100,610+count*570),label=announcementPageTitle(ids.map(id=>items.find(x=>x.id===id)).filter(Boolean));copy('<iframe src="'+articleURL(current)+'" width="100%" height="'+height+'" style="border:none;" loading="lazy" title="'+htmlEsc(label)+'"></iframe>');set('status','Embed copied for '+count+' asset'+(count===1?'':'s')+', each title listed in its heading. Replace the existing iframe in SharePoint. Separately copy the SharePoint Page Title for the SharePoint page itself.')};$('view').onclick=()=>window.open(articleURL(current),'_blank');$('copyCard').onclick=()=>copy(cardURL(current));$('copyPacket').onclick=()=>copy(reviewPacket());$('sharepoint').onclick=()=>window.open('https://hitachivantara.sharepoint.com/sites/To-PartnerCommunicationsFY23/SitePages/Content-Sharing-Template.aspx','_blank','noopener');
+$('pageTitle').addEventListener('input',()=>{announcementTitleEdit=$('pageTitle').value.trim()});$('pageTitle').addEventListener('blur',()=>{$('pageTitle').value=announcementPageTitle(batchEntries())});$('image').value=params.get('image')||'';$('asset').onchange=()=>{$('image').value='';updateAddButton();if($('asset').value)render();else set('selectionFeedback','')};$('image').oninput=render;$('copyTitle').onclick=()=>copy(announcementPageTitle(batchEntries()));$('saveImage').onclick=saveImageToFolder;$('copyRich').onclick=copyRich;$('copyEmbed').onclick=()=>{const ids=batchIds.length?batchIds:(current?[current.id]:[]);if(!ids.length){set('status','Select at least one asset first.');return}const count=ids.length,height=Math.max(1100,610+count*570),label=announcementPageTitle(ids.map(id=>items.find(x=>x.id===id)).filter(Boolean));copy('<iframe src="'+articleURL(current)+'" width="100%" height="'+height+'" style="border:none;" loading="lazy" title="'+htmlEsc(label)+'"></iframe>');set('status','Embed copied for '+count+' asset'+(count===1?'':'s')+', each title listed in its heading. Replace the existing iframe in SharePoint. Separately copy the SharePoint Page Title for the SharePoint page itself.')};$('view').onclick=()=>window.open(articleURL(current),'_blank');$('copyCard').onclick=()=>copy(cardURL(current));$('copyPacket').onclick=()=>copy(reviewPacket());$('sharepoint').onclick=()=>window.open('https://hitachivantara.sharepoint.com/sites/To-PartnerCommunicationsFY23/SitePages/Content-Sharing-Template.aspx','_blank','noopener');
 document.querySelectorAll('input[name="shareMethod"]').forEach(r=>r.addEventListener('change',()=>{const m=document.querySelector('input[name="shareMethod"]:checked').value;$('shareNews').hidden=m!=='news';$('shareBranded').hidden=m==='news';$('brandedSteps').hidden=m!=='branded';$('brandedMethodTitle').textContent=m==='branded'?'SharePoint Iframe/embed + Separate Outlook Email':'Email only: Create an Outlook announcement';$('brandedMethodDesc').textContent=m==='branded'?'First create and publish the SharePoint page, then send a matching Outlook email. Both actions are required.':'Customize your announcement, create an Outlook email, review recipients, and send. No SharePoint page required.';}));$('brandedSteps').prepend($('copyTitle'));$('copyTitle').hidden=false;
 $('hasImageOnly').onchange=()=>{$('filterArtwork').value=$('hasImageOnly').checked?'available':'all';fillAssets()};$('clearSearch').onclick=()=>{$('search').value='';$('filterType').value='';$('datePreset').value='all';$('sortAssets').value='newest';$('hasImageOnly').checked=false;$('filterArtwork').value='all';$('descriptionFilter').value='all';$('filterOwner').value='';$('availabilityFilter').value='live';$('hasDescriptionOnly').checked=false;$('dateFrom').value='';$('dateTo').value='';$('customDates').hidden=true;fillAssets();$('search').focus();set('selectionFeedback','')};$('search').oninput=fillAssets;$('filterType').onchange=fillAssets;$('filterNews').onchange=fillAssets;$('filterArtwork').onchange=fillAssets;
 $('sortAssets').onchange=fillAssets;$('availabilityFilter').onchange=fillAssets;$('hasDescriptionOnly').onchange=()=>{$('descriptionFilter').value=$('hasDescriptionOnly').checked?'available':'all';fillAssets()};$('descriptionFilter').onchange=fillAssets;$('filterOwner').onchange=fillAssets;
