@@ -1,5 +1,5 @@
 {
-  "lastRefreshed": "2026-12-01T08:26:45.381615+00:00",
+  "lastRefreshed": "2026-12-02T07:27:47.390945+00:00",
   "webinars": [
     {
       "id": "the-economics-of-modern-storage-infrastructure-lower-risk-faster-ai-value-better-roi",
@@ -829,11 +829,11 @@
           "score": 6
         },
         {
-          "title": "2026 GigaOm Rader for High-Performance Storage Optimized for AI Workloads | Analyst Report",
+          "title": "2026 GigaOm Radar for High-Performance Storage Optimized for AI Workloads | Analyst Report",
           "type": "Analyst Report",
           "campaign": "AI Data Foundation",
           "useCase": "High Performance AI-Ready Infrastructure",
-          "url": "2026 GigaOm Rader for High-Performance Storage Optimized for AI Workloads",
+          "url": "2026 GigaOm Radar for High-Performance Storage Optimized for AI Workloads",
           "score": 6
         },
         {
@@ -1016,11 +1016,11 @@
           "score": 6
         },
         {
-          "title": "IDC Cyber Resilience Webinar | Webinar",
+          "title": "HV / IDC / Equinix Sovereign Cyber Resilience Launch Webinar | Webinar",
           "type": "Webinar",
           "campaign": "AI Data Foundation",
           "useCase": "Cyber Risk Mitigation & Recovery",
-          "url": "IDC Cyber Resilience Webinar",
+          "url": "HV / IDC / Equinix Sovereign Cyber Resilience Launch Webinar",
           "score": 6
         },
         {
@@ -1089,11 +1089,11 @@
           "score": 6
         },
         {
-          "title": "2026 GigaOm Rader for High-Performance Storage Optimized for AI Workloads | Analyst Report",
+          "title": "2026 GigaOm Radar for High-Performance Storage Optimized for AI Workloads | Analyst Report",
           "type": "Analyst Report",
           "campaign": "AI Data Foundation",
           "useCase": "High Performance AI-Ready Infrastructure",
-          "url": "2026 GigaOm Rader for High-Performance Storage Optimized for AI Workloads",
+          "url": "2026 GigaOm Radar for High-Performance Storage Optimized for AI Workloads",
           "score": 6
         },
         {
@@ -1107,10 +1107,10 @@
       ]
     },
     {
-      "id": "idc-cyber-resilience-webinar",
-      "title": "IDC Cyber Resilience Webinar",
-      "date": "2027-02-25",
-      "dateDisplay": "Feb 25, 2027",
+      "id": "hv-idc-equinix-sovereign-cyber-resilience-launch-webinar",
+      "title": "HV / IDC / Equinix Sovereign Cyber Resilience Launch Webinar",
+      "date": "2027-03-04",
+      "dateDisplay": "Mar 04, 2027",
       "status": "Planned",
       "campaign": "AI Data Foundation",
       "useCase": "Cyber Risk Mitigation & Recovery",
@@ -1146,11 +1146,11 @@
           "score": 6
         },
         {
-          "title": "IDC Cyber Resilience Webinar | Webinar",
+          "title": "HV / IDC / Equinix Sovereign Cyber Resilience Launch Webinar | Webinar",
           "type": "Webinar",
           "campaign": "AI Data Foundation",
           "useCase": "Cyber Risk Mitigation & Recovery",
-          "url": "IDC Cyber Resilience Webinar",
+          "url": "HV / IDC / Equinix Sovereign Cyber Resilience Launch Webinar",
           "score": 6
         },
         {
