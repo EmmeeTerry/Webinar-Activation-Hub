@@ -27,11 +27,11 @@
 <strong style="font-size:17px">SharePoint Post with Email Option</strong>
 <p class="hint"><b>ONE workflow, TWO results:</b> Create a SharePoint News post and use <b>Send as email</b> from SharePoint. No separate Outlook email. Uses native Text and Image web parts.</p>
 <div class="actions" style="display:flex;gap:8px;flex-wrap:wrap">
-<button id="copyRich">Copy for SharePoint News</button>
+<button id="copyRich">Copy text + images for SharePoint</button>
 <button id="saveImage" class="secondary">Download images for SharePoint</button>
 <button id="sharepoint" class="secondary">Open SharePoint template</button>
 </div>
-<p class="hint">Create a <b>Made for email</b> SharePoint News post. Click <b>Copy for SharePoint News</b>, then paste into a <b>Text</b> web part with Ctrl+V. Add covers using separate <b>Image</b> web parts, preview, and use <b>Send as email</b>. Do not use an Embed web part for this option.</p>
+<p class="hint">Create a <b>Made for email</b> SharePoint News post. Click <b>Copy text + images for SharePoint</b>, paste into a <b>Text</b> web part with Ctrl+V, and check the result. If SharePoint removes a cover, use <b>Download images for SharePoint</b> and add it as a native <b>Image</b> web part. Preview before publishing and using <b>Send as email</b>. Do not use an Embed web part for this option.</p>
 </section>
 <section class="publish-method" id="shareBranded" style="border:1px solid #cbd7e2;background:#fff;padding:18px">
 <strong id="brandedMethodTitle" style="font-size:17px">Email only: Create an Outlook announcement</strong>
@@ -465,27 +465,51 @@ $('downloadWordEmail').onclick=downloadWordEmail;
 
 function richHtml(){return current?articlePackage([current]):''}
 
-function sharePointNewsHTML(records){
+function sharePointNewsHTML(records,imageSources={}){
+ // Avoid SharePoint heading presets that expand to full-width headline styling.
  const link=(label,url)=>'<a href="'+htmlEsc(url)+'" style="color:#b60019;text-decoration:underline">'+htmlEsc(label)+'</a>';
  const sections=records.map(x=>{
   const description=clean(x.abstract||x.notes||''),seen=new Set();
   const resources=[...availableResourceLinks(x),...shareActionLinks(x)].filter(([label,url])=>{
-   const value=String(url||'');
-   if(!value.startsWith('https://')&&!value.startsWith('http://'))return false;
-   if(seen.has(value))return false;seen.add(value);return true;
+   const value=String(url||'');if(!/^https?:\/\//i.test(value)||seen.has(value))return false;
+   seen.add(value);return true;
   });
-  const details=[x.campaign&&'Campaign: '+clean(x.campaign),x.ownerIndividual&&'Content owner: '+clean(x.ownerIndividual)].filter(Boolean);
-  return '<h3 style="font-size:19px;font-weight:700;color:#16243a;margin:18px 0 8px">'+htmlEsc(title(x.title))+'</h3>'
-  +(description?'<p style="margin:0 0 12px">'+htmlEsc(description)+'</p>':'<p><em>Description has not been added to the Content Library.</em></p>')
-  +'<p style="margin:8px 0"><strong>'+link('View content and activation resources',cardURL(x))+'</strong></p>'
-  +(resources.length?'<p style="margin:12px 0 5px"><strong>Available resources</strong></p><ul style="padding-left:22px;margin:5px 0 12px">'+resources.map(([label,url])=>'<li style="margin:4px 0">'+link(label,url)+'</li>').join('')+'</ul>':'')
-  +(details.length?'<p style="color:#526176;font-size:12px;margin:10px 0">'+htmlEsc(details.join(' | '))+'</p>':'')
+  const src=imageSources[x.id]||'';
+  const image=src?'<p style="margin:8px 0 12px"><img src="'+htmlEsc(src)+'" alt="'+htmlEsc(title(x.title))+' cover" width="160" style="display:block;width:160px;max-width:100%;height:auto;border:1px solid #e5e9ef"></p>':'';
+  return '<p style="margin:17px 0 6px;font-size:16px;line-height:1.4;color:#16243a"><strong>'+htmlEsc(title(x.title))+'</strong></p>'
+  +(x.campaign||x.type?'<p style="font-size:12px;color:#526176;margin:0 0 10px">'+htmlEsc([clean(x.campaign),clean(x.type)].filter(Boolean).join(' / '))+'</p>':'')
+  +image
+  +(description?'<p style="margin:0 0 12px;font-size:14px;line-height:1.55">'+htmlEsc(description)+'</p>':'')
+  +'<p style="margin:8px 0;font-size:14px"><strong>'+link('Explore asset & activation resources',cardURL(x))+'</strong></p>'
+  +(resources.length?'<p style="margin:12px 0 5px;font-size:13px"><strong>Available activation resources</strong></p><ul style="padding-left:20px;margin:5px 0 12px;font-size:13px;line-height:1.55">'+resources.map(([label,url])=>'<li style="margin:5px 0">'+link(label,url)+'</li>').join('')+'</ul>':'');
  });
- return '<div style="font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.5;color:#172437">'
- +'<h2 style="font-size:24px;margin:0 0 12px;font-weight:700;color:#16243a">'+htmlEsc(announcementPageTitle(records))+'</h2>'
+ return '<div style="font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.55;color:#172437">'
+ +'<p style="font-size:18px;line-height:1.35;margin:0 0 8px"><strong>'+htmlEsc(announcementPageTitle(records))+'</strong></p>'
  +'<p style="margin:0 0 14px">'+htmlEsc(editAnnouncementIntro())+'</p>'
- +sections.join('<hr style="border:0;border-top:1px solid #dce2e8;margin:14px 0">')
- +'<p style="margin:18px 0 0">'+link('Explore the Content Library','https://hitachivantara.sharepoint.com/sites/To-PartnerCommunicationsFY23/SitePages/Content-Library.aspx')+'</p></div>';
+ +sections.join('<hr style="border:0;border-top:1px solid #dce2e8;margin:16px 0">')
+ +'<p style="margin:18px 0 0;font-size:13px">'+link('Explore the Content Library','https://hitachivantara.sharepoint.com/sites/To-PartnerCommunicationsFY23/SitePages/Content-Library.aspx')+'</p></div>';
+}
+async function sharePointInlineImages(records){
+ // Inline image bytes rather than external references when CORS permits it.
+ // SharePoint may still reject pasted image data; the native Image web part
+ // download remains the supported fallback.
+ const sources={};
+ await Promise.all(records.map(async x=>{
+  const url=assetImage(x);
+  if(!url||!/^https:\/\//i.test(url))return;
+  try{
+   const response=await fetch(url,{mode:'cors'});
+   if(!response.ok)throw Error('image unavailable');
+   const blob=await response.blob();
+   if(!blob.type.startsWith('image/')||blob.size>4000000)throw Error('image too large');
+   const data=await new Promise((resolve,reject)=>{
+    const reader=new FileReader();reader.onload=()=>resolve(reader.result);
+    reader.onerror=()=>reject(reader.error);reader.readAsDataURL(blob);
+   });
+   sources[x.id]=data;
+  }catch(e){/* Keep copy usable; separate image download is available. */}
+ }));
+ return sources;
 }
 function selectRichContent(el){
  el.focus();const range=document.createRange();range.selectNodeContents(el);
@@ -515,23 +539,25 @@ function showRichCopyFallback(html){
 }
 async function copyRich(){
  const records=batchEntries();if(!records.length){set('status','Select content first.');return}
- const html=sharePointNewsHTML(records);
- const plain=announcementPageTitle(records)+'\n\n'+records.map(x=>title(x.title)+'\n'+clean(x.abstract||x.notes||'')+'\n'+cardURL(x)).join('\n\n');
- const confirmation='Formatted announcement copied. Paste into a SharePoint Text web part with Ctrl+V. Add cover images separately using Image web parts.';
- const existing=document.getElementById('richCopyFallback');if(existing)existing.hidden=true;
+ const button=$('copyRich');button.disabled=true;button.textContent='Preparing images and text...';
  try{
-  if(!navigator.clipboard?.write||!window.ClipboardItem)throw Error('Rich clipboard unavailable');
-  await navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([html],{type:'text/html'}),'text/plain':new Blob([plain],{type:'text/plain'})})]);
-  set('status',confirmation);return;
- }catch(error){
-  // SharePoint iframe may deny the ClipboardItem permission. Never silently
-  // fall back to plain text with raw URLs: that is not the requested output.
-  if(tryLegacyFormattedCopy(html)){set('status',confirmation);return}
-  showRichCopyFallback(html);
-  set('status','SharePoint blocked formatted copying. Select the formatted content below and press Ctrl+C, or open the builder in a separate tab.');
- }
+  const sources=await sharePointInlineImages(records);
+  const html=sharePointNewsHTML(records,sources);
+  const plain=announcementPageTitle(records)+'\n\n'+records.map(x=>title(x.title)+'\n'+clean(x.abstract||x.notes||'')+'\n'+cardURL(x)).join('\n\n');
+  const count=Object.keys(sources).length;
+  const confirmation='Announcement copied with '+count+' cover image(s). Paste into the SharePoint Text web part. Check the images in SharePoint preview before publishing or sending; if SharePoint removes them, use Download images and native Image web parts.';
+  const existing=document.getElementById('richCopyFallback');if(existing)existing.hidden=true;
+  try{
+   if(!navigator.clipboard?.write||!window.ClipboardItem)throw Error('Rich clipboard unavailable');
+   await navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([html],{type:'text/html'}),'text/plain':new Blob([plain],{type:'text/plain'})})]);
+   set('status',confirmation);return;
+  }catch(error){
+   if(tryLegacyFormattedCopy(html)){set('status',confirmation);return}
+   showRichCopyFallback(html);
+   set('status','Formatted clipboard access was blocked. Select the formatted announcement below and press Ctrl+C. Check that SharePoint kept images after pasting.');
+  }
+ }finally{button.disabled=false;button.textContent='Copy text + images for SharePoint';}
 }
-
 let batchIds=[];
 let announcementTitleEdit='';
 let announcementIntroEdit='';
