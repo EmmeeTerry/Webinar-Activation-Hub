@@ -1,5 +1,5 @@
 {
-  "lastRefreshed": "2026-12-01T22:55:21.087182+00:00",
+  "lastRefreshed": "2026-12-02T21:47:40.658573+00:00",
   "items": [
     {
       "id": "10-reasons-to-buy-build-or-borrow-ai-implementation-ebook-1",
@@ -1102,7 +1102,7 @@
       "ownerIndividual": "Sulochna Khokhrai",
       "publishedByVendor": "",
       "notes": "\u26a0\ufe0f POTENTIAL DUPLICATE \u2014 Review with \"Ai Data Foundation Roadmap Guide\" (Use Case: Data Readiness and Activation for AI). @stephanie.thompson@hitachivantara.com @sulochna.khokhrai@hitachivantara.com \u2014 Flagged by Smart Assist 10/1/2026.",
-      "actionRequired": "",
+      "actionRequired": "Update status or revise publish date",
       "abstract": "",
       "webinarImage": null,
       "approvedNewsImageUrl": null,
@@ -1113,7 +1113,7 @@
       "partnerCampaignLink": null,
       "fiscalYear": "FY27",
       "fiscalQuarter": "Q3",
-      "issueType": ""
+      "issueType": "Overdue"
     },
     {
       "id": "ai-discovery-service-booking-form-assessment-26",
@@ -3008,7 +3008,7 @@
       "ownerIndividual": "Macey Jones, Steven Garbrecht",
       "publishedByVendor": "Hitachi Vantara",
       "notes": "",
-      "actionRequired": "",
+      "actionRequired": "Update status or revise publish date",
       "abstract": "",
       "webinarImage": null,
       "approvedNewsImageUrl": null,
@@ -3019,7 +3019,7 @@
       "partnerCampaignLink": null,
       "fiscalYear": "FY27",
       "fiscalQuarter": "Q3",
-      "issueType": ""
+      "issueType": "Overdue"
     },
     {
       "id": "data-resilience-as-a-service-solution-profile-solution-profile-68",
@@ -3052,7 +3052,7 @@
       "ownerIndividual": "Macey Jones, Steven Garbrecht",
       "publishedByVendor": "Hitachi Vantara",
       "notes": "",
-      "actionRequired": "",
+      "actionRequired": "Update status or revise publish date",
       "abstract": "",
       "webinarImage": null,
       "approvedNewsImageUrl": null,
@@ -3063,7 +3063,7 @@
       "partnerCampaignLink": null,
       "fiscalYear": "FY27",
       "fiscalQuarter": "Q3",
-      "issueType": ""
+      "issueType": "Overdue"
     },
     {
       "id": "data-resilience-assessment-emea-pilot-only-assessment-69",
@@ -12439,6 +12439,59 @@
       "newsPublishedUrl": null,
       "newsPublishedDate": null,
       "marketoOutboundImage": "https://community.hitachivantara.com/blogs/andre-gremett/2026/11/23/count-your-cores-before-you-count-your-vmware-renewal",
+      "partnerCampaignLink": null,
+      "fiscalYear": "FY27",
+      "fiscalQuarter": "Q3",
+      "issueType": "; No Promo"
+    },
+    {
+      "id": "idc-spotlight-paper-insights-on-flexible-acquisition-and-operating-models-to-support-enter-513",
+      "title": "IDC Spotlight Paper: Insights on Flexible Acquisition and Operating Models to Support Enterprise Innovation",
+      "url": "https://stage.hitachivantara.com/en-us/gated-forms/insights-on-flexible-acquisition-and-operating-models-to-support-enterprise-innovation",
+      "type": "Analyst Report",
+      "campaign": "Data Modernization & Resilience",
+      "useCase": "Data Platform Architectures & Economics, Hybrid Cloud Platform & Operations",
+      "funnelStage": "TOFU",
+      "ownerTeam": "PMM",
+      "audience": "Enterprise, Midmarket",
+      "status": "Live",
+      "region": "Global",
+      "publishDate": "2026-12-03",
+      "publishDateDisplay": "Dec 03, 2026",
+      "partnerUse": true,
+      "paidMediaDate": null,
+      "paidMediaDateDisplay": "",
+      "primaryActivation": "",
+      "marketingEmail": null,
+      "outboundEmailEnterprise": null,
+      "outboundBannerEnterprise": null,
+      "marketoPreviewEnterprise": null,
+      "paidSocialAds": null,
+      "salesEmail": null,
+      "sdrEmail": null,
+      "usedInCampaign": "No",
+      "promotionDates": [
+        {
+          "channel": "Field activation",
+          "date": "Dec 04, 2026"
+        },
+        {
+          "channel": "Organic social",
+          "date": "Dec 07, 2026"
+        }
+      ],
+      "promotionPeriod": "",
+      "ownerIndividual": "Steven Garbrecht",
+      "publishedByVendor": "IDC",
+      "notes": "Per Sulchi- Please add this on the content hub and create resources for the broader teams to use to promote this content.",
+      "actionRequired": "Create promotion plan",
+      "abstract": "Organizations are balancing growing AI and modernization demands with infrastructure costs, technical debt, skills gaps, and operational risk. Explore how flexible acquisition and operating models can help address these challenges.",
+      "webinarImage": null,
+      "approvedNewsImageUrl": null,
+      "newsAnnouncement": "Not Requested",
+      "newsPublishedUrl": null,
+      "newsPublishedDate": null,
+      "marketoOutboundImage": null,
       "partnerCampaignLink": null,
       "fiscalYear": "FY27",
       "fiscalQuarter": "Q3",
