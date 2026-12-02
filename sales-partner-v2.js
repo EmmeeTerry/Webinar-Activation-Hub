@@ -534,7 +534,12 @@ const contribution=document.querySelector('.submission-section');
 const jump=document.querySelector('.contribute-jump');
 if(contribution&&jump)contribution.before(jump);
 const sidebarPanel=document.querySelector('.layout > aside');
-if(sidebarPanel)sidebarPanel.appendChild(hint);
+if(sidebarPanel){
+ sidebarPanel.appendChild(hint);
+ // Content Library discovery belongs after all sidebar actions, including optional import.
+ const libraryMore=byId('contentLibraryInvite');
+ if(libraryMore)sidebarPanel.appendChild(libraryMore);
+}
 
 // For SharePoint: a compact, customer-only view, with locked recipient filter.
 const embedCustomer=new URLSearchParams(location.search).get('embed')==='customer';

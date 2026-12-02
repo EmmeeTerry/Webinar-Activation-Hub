@@ -20,6 +20,7 @@ try{
    topBanner:!!document.querySelector('main > #contentLibraryInvite')}
  });
  assert(libraryDiscovery.insideSidebar&&libraryDiscovery.afterResults,'Content Library discovery should sit beneath the email template list');
+ assert(await page.evaluate(()=>{const side=document.querySelector('aside.side');return side.lastElementChild?.id==='contentLibraryInvite'&&document.querySelector('#importEmailDisclosure')?.compareDocumentPosition(document.querySelector('#contentLibraryInvite'))&Node.DOCUMENT_POSITION_FOLLOWING}),'Content Library discovery must be below Import an email at end of sidebar');
  assert(!libraryDiscovery.topBanner,'Remove large banner above email editor');
  assert(libraryDiscovery.copy.includes('To Customer')&&libraryDiscovery.copy.includes('To Partner'),'Explain customer and partner emails');
  assert(libraryDiscovery.link.includes('Content-Library.aspx'),'Link to Content Library SharePoint page');
