@@ -18,7 +18,9 @@ try{
  await page.locator('#batchAdd').click();
  await page.waitForFunction(()=>document.querySelector('#selectedCount')?.textContent==='(1)',{timeout:8000});
  assert((await page.locator('#batchList').innerText()).includes(first.label.split(' · ').slice(1).join(' · ')||first.label),'Added asset must appear in selected list');
- assert((await page.locator('#batchPreview').innerText()).length>90,'Preview must generate for selected asset');
+ const previewText=await page.locator('#batchPreview').innerText();
+ console.log('PREVIEW DIAGNOSTIC:',JSON.stringify({length:previewText.length,preview:previewText.slice(0,500),errors}));
+ assert(previewText.length>90,'Preview must generate for selected asset: '+JSON.stringify({preview:previewText.slice(0,300),errors}));
  assert(await page.locator('#batchAdd').isDisabled(),'Added asset cannot be added twice');
  console.log('PASS: Selecting and adding an asset creates selected chip and announcement preview');
  await page.locator('#asset').selectOption(second.id);
