@@ -32,6 +32,29 @@ try{
  await page.locator('#pageTitle').blur();
  assert.equal(await page.locator('#pageTitle').inputValue(),'New Sharable Content: VMware renewal article','Prefix should not duplicate');
  console.log('PASS: New Sharable Content title, custom title and concise SharePoint News label');
+
+ // Test the actual HTML copied by the SharePoint News action, not only its label.
+ await page.locator('input[name="shareMethod"][value="news"]').check();
+ const structured=await page.evaluate(()=>({
+  html:sharePointNewsHTML(batchEntries()),
+  title:announcementPageTitle(batchEntries())
+ }));
+ assert(structured.html.includes('<h2')&&structured.html.includes('<h3')&&structured.html.includes('<a href='),'SharePoint copy must include formatted heading and clickable links');
+ assert(!structured.html.includes('News and Updates: https://'),'No raw URL dump');
+ assert(!structured.html.includes('Global Campaigns Promotional Resources</h1>'),'Do not copy full email layout into native SharePoint Text web part');
+ assert(structured.html.includes('New Sharable Content:'),'Heading should use the agreed prefix');
+ // Simulate permissions policy denying rich clipboard, as can happen in SharePoint iframe.
+ await page.evaluate(()=>{
+  Object.defineProperty(navigator,'clipboard',{value:{write:async()=>{throw Error('Permission denied')},writeText:async()=>{throw Error('Permission denied')}},configurable:true});
+  document.execCommand=()=>false;
+ });
+ await page.locator('#copyRich').click();
+ assert(await page.locator('#richCopyFallback').isVisible(),'Blocked clipboard must expose a formatted fallback instead of silently copying plain URLs');
+ assert((await page.locator('#richCopyBody h2').count())===1,'Fallback must preserve formatted announcement headings');
+ assert((await page.locator('#richCopyBody a').count())>=1,'Fallback must preserve clickable links');
+ await page.locator('#selectRichCopy').click();
+ assert(await page.evaluate(()=>window.getSelection().toString().includes('New Sharable Content:')),'Fallback should select the formatted content for Ctrl+C');
+ console.log('PASS: Formatted SharePoint News HTML and honest fallback when iframe denies clipboard access');
  console.log('PASS: Selecting and adding an asset creates selected chip and announcement preview');
  await page.locator('#asset').selectOption(second.id);
  assert(await page.locator('#batchAdd').isEnabled(),'Selecting different asset re-enables Add');
