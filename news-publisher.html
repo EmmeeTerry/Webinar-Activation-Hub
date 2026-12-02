@@ -477,6 +477,22 @@ async function copyRich(){
 
 let batchIds=[];
 const announcementEdits={};
+// Single source of truth for the selected announcement records. The previous
+// release accidentally removed these helpers, breaking every Add action.
+function editRecord(record){
+ if(!record)return null;
+ const edits=announcementEdits[record.id];
+ if(!edits)return record;
+ const copy={...record};
+ for(const field of ['title','abstract','announcementImageUrl']){
+  if(typeof edits[field]==='string')copy[field]=edits[field];
+ }
+ if(edits._links&&typeof edits._links==='object')copy._links={...(record._links||{}),...edits._links};
+ return copy;
+}
+function batchEntries(){
+ return batchIds.map(id=>editRecord(items.find(record=>record.id===id))).filter(Boolean);
+}
 const defaultImageHelp='Changes here affect only this announcement, not Smartsheet or the Content Library.';
 function renderImageControls(entries){$('announcementImages').hidden=true;$('imageEditDetails').hidden=true;}
 
