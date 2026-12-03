@@ -19,9 +19,11 @@
 <section class="batch-panel"><div class="batch-top"><div><strong>Selected Content Library assets <span id="selectedCount" style="font-weight:normal;color:#657585">(0)</span></strong><p class="hint">Everything listed here will appear in the same announcement. Search again above to add more content, or remove an item.</p></div></div><div id="batchList" class="batch-items" aria-live="polite"><span class="hint">No assets selected yet.</span></div><div class="actions"><button class="secondary" id="batchClear" disabled>Clear selection</button></div></section></section>
 
 <section class="batch-panel" style="margin-top:16px"><div class="batch-preview-heading"><strong>2. Customize, preview and share your announcement</strong><p class="hint" style="margin:5px 0">Click the title, description or introduction to customize your announcement, then optionally share a preview for feedback.</p></div><div class="actions" style="margin:9px 0 12px"><button id="sharePreview" class="secondary" type="button">Share this preview</button><span class="hint">Opens a read-only announcement preview in a new tab and copies its link. Nothing is published or emailed.</span></div><div class="grid" style="margin:10px 0"><div><label for="pageTitle">Announcement title</label><input id="pageTitle"></div><div style="align-self:end"><button id="copyTitle" class="secondary" hidden>Copy SharePoint page title</button></div></div><div id="batchPreview" class="batch-preview" aria-label="Live combined announcement preview"><p class="hint">Add an asset to see the combined announcement preview here.</p></div><div id="announcementImages" hidden></div><details id="imageEditDetails" hidden></details><details id="relatedResourceDetails" style="margin:12px 0 0" hidden><summary style="cursor:pointer;font-size:13px;font-weight:bold;color:#4b5968">Related campaign resources (optional)</summary><div id="relatedSuggestions" style="margin-top:12px" hidden></div></details></section>
+<div class="actions"><button id="quickOutlookDraft" type="button" disabled>Download Outlook draft</button><span class="hint">Open the downloaded email in Outlook to review and add recipients.</span></div>
+<div class="status" id="status" role="status" aria-live="polite"></div>
 <div class="publish-actions news-primary" id="publish">
 <div class="publish-heading"><strong>3. Publish your announcement</strong><span class="hint">Choose the publishing method you need. Standard SharePoint News and iframe/Outlook remain available alongside the new HTML page option.</span></div><div style="display:flex;gap:18px;flex-wrap:wrap;margin-top:14px"><label style="margin:0"><input type="radio" name="shareMethod" value="email" style="width:auto"> Email only</label><label style="margin:0"><input type="radio" name="shareMethod" value="news" checked style="width:auto"> SharePoint HTML page (new)</label><label style="margin:0"><input type="radio" name="shareMethod" value="native" style="width:auto"> Standard SharePoint News post</label><label style="margin:0"><input type="radio" name="shareMethod" value="branded" style="width:auto"> SharePoint Iframe/embed + Separate Outlook Email</label></div>
-<div class="status" id="status" role="status" aria-live="polite"></div>
+
 <div class="publish-methods" style="display:block;margin-top:14px">
 <section class="publish-method" id="shareNews" style="border:1px solid #cbd7e2;background:#fff;padding:18px">
 <strong style="font-size:17px">SharePoint HTML page (new)</strong>
@@ -445,10 +447,15 @@ async function openOutlookEmail(){
   set('status','Formatting could not be copied: '+err.message);
  }
 }
+let preparingOutlookDraft=false;
 async function downloadOutlookDraft(){
+ if(preparingOutlookDraft)return;
  const records=emailSelectedAssets();
  if(!records.length){set('status','Select at least one asset first.');return}
- const button=$('downloadOutlookDraft');button.disabled=true;button.textContent='Preparing embedded images...';
+ preparingOutlookDraft=true;
+ const buttons=[$('quickOutlookDraft'),$('downloadOutlookDraft')];
+ const labels=buttons.map(button=>button.textContent);
+ buttons.forEach(button=>{button.disabled=true;button.textContent='Preparing embedded images...'});
  const enc=new TextEncoder();
  const b64=bytes=>{let parts=[];for(let i=0;i<bytes.length;i+=8192)parts.push(String.fromCharCode(...bytes.subarray(i,i+8192)));return btoa(parts.join(''))};
  const lines76=bytes=>(b64(bytes).match(/.{1,76}/g)||[]).join('\r\n');
@@ -506,10 +513,14 @@ async function downloadOutlookDraft(){
   setTimeout(()=>URL.revokeObjectURL(url),60000);
   set('status','Saved '+announcementDownloadName(records,'eml')+' with '+images.length+' cover image(s) embedded directly (PNG/JPEG/GIF).'+(unavailable.length?' Not embedded: '+unavailable.join(' | ')+'.':'')+' Open .eml in Classic Outlook and check its editable status, formatting and images before sending.');
  }catch(err){set('status','Could not prepare the Outlook draft: '+err.message)}
- finally{button.disabled=false;button.textContent='Create Outlook email'}
+ finally{
+  preparingOutlookDraft=false;
+  buttons.forEach((button,index)=>{button.disabled=!batchEntries().length;button.textContent=labels[index]});
+ }
 }
 $('openOutlookEmail').onclick=openOutlookEmail;
 $('downloadOutlookDraft').onclick=downloadOutlookDraft;
+$('quickOutlookDraft').onclick=downloadOutlookDraft;
 
 $('copyEmailHTML').onclick=copyEmailHTML;
 $('downloadEmailHTML').onclick=downloadEmailHTML;$('downloadSharePointHTML').onclick=downloadSharePointHTML;
@@ -660,7 +671,8 @@ function renderBatch(){
  const el=$('batchList'),entries=batchEntries();el.replaceChildren();
  if(!entries.length){const empty=document.createElement('span');empty.className='hint';empty.textContent='No assets selected yet.';el.append(empty)}
  entries.forEach(x=>{const chip=document.createElement('span');chip.className='batch-chip';const name=document.createElement('span');name.textContent=title(x.title);const b=document.createElement('button');b.type='button';b.textContent='×';b.setAttribute('aria-label','Remove '+title(x.title));b.onclick=()=>{batchIds=batchIds.filter(id=>id!==x.id);renderBatch();updateAddButton()};chip.append(name);const art=assetImage(x);if(art){const download=document.createElement('button');download.type='button';download.textContent='Download cover image ↓';download.title='Save approved cover for '+title(x.title);download.style.cssText='font-size:12px;color:#b20617;font-weight:bold;white-space:nowrap';download.onclick=()=>downloadAssetImage(x);chip.append(download)}chip.append(b);el.append(chip)});
- $('batchClear').disabled=!entries.length;set('selectedCount','('+entries.length+')');for(const id of ['downloadOutlookDraft','copyRich','saveImage','copyEmbed','view','sharePreview'])$(id).disabled=!entries.length;
+ $('batchClear').disabled=!entries.length;set('selectedCount','('+entries.length+')');for(const id of ['copyRich','saveImage','copyEmbed','view','sharePreview'])$(id).disabled=!entries.length;
+ for(const id of ['quickOutlookDraft','downloadOutlookDraft'])$(id).disabled=!entries.length||preparingOutlookDraft;
 
  $('copyRich').textContent='Copy for SharePoint News';
  $('saveImage').textContent=entries.length?'Download '+entries.length+' image(s) for SharePoint':'Download images for SharePoint';
