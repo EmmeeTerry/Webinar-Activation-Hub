@@ -629,40 +629,48 @@ function batchEntries(){
 const uploadedCovers=new Map();
 function renderImageControls(entries){
  const area=$('announcementImages');
- area.hidden=!entries.length;
+ const needsCover=entries.filter(asset=>uploadedCovers.has(asset.id)||!assetImage(asset));
+ area.hidden=!needsCover.length;
  area.className='announcement-images';
  area.replaceChildren();
- if(!entries.length)return;
+ if(!needsCover.length)return;
  const heading=document.createElement('h3');
- heading.textContent='Announcement images';
+ heading.textContent='Add a cover (optional)';
  const help=document.createElement('p');
  help.className='hint';
- help.textContent='Upload a cover for this announcement. It appears in the preview and Outlook draft. If SharePoint drops it when you paste, download the cover here and add it to an Image web part. Uploads are kept in this tab.';
+ help.textContent='These assets are missing a cover from the Content Library. Add one for this announcement or continue without it.';
  area.append(heading,help);
- for(const asset of entries){
+ for(const asset of needsCover){
+  const hasUpload=uploadedCovers.has(asset.id);
   const row=document.createElement('div');
   row.className='image-edit-row';
   const label=document.createElement('label');
-  label.textContent='Upload cover for '+title(asset.title);
+  label.textContent=title(asset.title);
   const input=document.createElement('input');
   input.type='file';
   input.accept='image/png,image/jpeg,image/gif,image/webp';
-  label.append(input);
+  if(hasUpload){
+   const added=document.createElement('span');
+   added.className='hint';
+   added.textContent='Cover added for this announcement';
+   label.append(document.createElement('br'),added);
+  }else{
+   input.setAttribute('aria-label','Add optional cover for '+title(asset.title));
+   label.append(input);
+  }
   const actions=document.createElement('div');
   actions.className='actions';
-  if(assetImage(asset)){
+  if(hasUpload){
    const download=document.createElement('button');
    download.type='button';
    download.className='secondary';
    download.textContent='Download cover';
    download.onclick=()=>downloadAssetImage(asset);
    actions.append(download);
-  }
-  if(uploadedCovers.has(asset.id)){
    const reset=document.createElement('button');
    reset.type='button';
    reset.className='secondary';
-   reset.textContent='Use original image';
+   reset.textContent='Remove upload';
    reset.onclick=()=>{uploadedCovers.delete(asset.id);renderBatch();};
    actions.append(reset);
   }
