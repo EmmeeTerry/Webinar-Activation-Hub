@@ -41,12 +41,11 @@
 <h3 id="news-share-heading">Copy for SharePoint News</h3>
 <div class="actions">
 <button id="copyRich" type="button" disabled>Copy for SharePoint News</button>
-<button id="copyTitle" type="button" class="secondary" disabled>Copy SharePoint page title</button>
 </div>
 <p class="news-template-link"><a href="https://hitachivantara.sharepoint.com/sites/To-PartnerCommunicationsFY23/SitePages/Article-Submission-Template.aspx" target="_blank" rel="noopener noreferrer">Open SharePoint template ↗</a></p>
 <ol class="hint">
 <li>On the template, select <strong>+ New → Copy of this news post</strong>.</li>
-<li>Replace the sample title, text, and images in your copy with the content from the Builder.</li>
+<li>Paste into the Text web part. Move the first heading into the SharePoint page title field, then replace any sample images.</li>
 <li>Preview and select <strong>Publish news</strong>. On the published page, select <strong>Share → Send as email</strong> to email the post.</li>
 </ol>
 </section>
@@ -591,8 +590,8 @@ async function copyRich(){
  const html=sharePointNewsHTML(records);
  const plain=announcementPageTitle(records)+'\n\n'+records.map(x=>title(x.title)+'\n'+clean(x.abstract||x.notes||'')+'\n'+cardURL(x)).join('\n\n');
  const confirmation=records.some(x=>uploadedCovers.has(x.id))
-  ?'Announcement copied with uploaded covers. Paste into SharePoint. If an image is missing after paste, download it from the edit step and add it in an Image web part.'
-  :'Formatted announcement copied. Paste into a SharePoint Text web part with Ctrl+V. Add cover images separately using Image web parts.';
+  ?'Announcement copied with title and uploaded covers. Paste into the SharePoint Text web part and move the first heading into the page title field. If an image is missing after paste, download it from the edit step and add it in an Image web part.'
+  :'Announcement and title copied. Paste into the SharePoint Text web part and move the first heading into the page title field. Add cover images separately using Image web parts.';
  const existing=document.getElementById('richCopyFallback');if(existing)existing.hidden=true;
  try{
   if(!navigator.clipboard?.write||!window.ClipboardItem)throw Error('Rich clipboard unavailable');
@@ -754,11 +753,10 @@ function renderBatch(){
  const el=$('batchList'),entries=batchEntries();el.replaceChildren();
  if(!entries.length){const empty=document.createElement('span');empty.className='hint';empty.textContent='No assets selected yet.';el.append(empty)}
  entries.forEach(x=>{const chip=document.createElement('span');chip.className='batch-chip';const name=document.createElement('span');name.textContent=title(x.title);const b=document.createElement('button');b.type='button';b.textContent='×';b.setAttribute('aria-label','Remove '+title(x.title));b.onclick=()=>{batchIds=batchIds.filter(id=>id!==x.id);renderBatch();updateAddButton()};chip.append(name);const art=assetImage(x);if(art){const download=document.createElement('button');download.type='button';download.textContent='Download cover image ↓';download.title='Save approved cover for '+title(x.title);download.style.cssText='font-size:12px;color:#b20617;font-weight:bold;white-space:nowrap';download.onclick=()=>downloadAssetImage(x);chip.append(download)}chip.append(b);el.append(chip)});
- $('batchClear').disabled=!entries.length;set('selectedCount','('+entries.length+')');for(const id of ['copyRich','copyTitle','copyEmbed','view','sharePreview'])$(id).disabled=!entries.length;
+ $('batchClear').disabled=!entries.length;set('selectedCount','('+entries.length+')');for(const id of ['copyRich','copyEmbed','view','sharePreview'])$(id).disabled=!entries.length;
  $('downloadOutlookDraft').disabled=!entries.length||preparingOutlookDraft;
 
  $('copyRich').textContent='Copy for SharePoint News';
- $('copyTitle').textContent='Copy SharePoint page title';
  $('pageTitle').value=announcementPageTitle(entries.length?entries:[editRecord(current)]);
  updateEmailPreview();
  renderImageControls(entries);renderRelatedSuggestions();$('relatedResourceDetails').hidden=$('relatedSuggestions').hidden;
@@ -1068,7 +1066,7 @@ $('saveView').onclick=async()=>{
  catch(e){window.prompt('Copy this view link:',url);set('status','Use this link to share your saved filtered view.')}
 };
 function copy(v){navigator.clipboard.writeText(v).then(()=>set('status','Copied to clipboard.')).catch(()=>prompt('Copy this value:',v))}
-$('pageTitle').addEventListener('input',()=>{announcementTitleEdit=$('pageTitle').value.trim()});$('pageTitle').addEventListener('blur',()=>{$('pageTitle').value=announcementPageTitle(batchEntries())});$('image').value=params.get('image')||'';$('asset').onchange=()=>{$('image').value='';updateAddButton();if($('asset').value)render();else set('selectionFeedback','')};$('image').oninput=render;$('copyTitle').onclick=()=>copy(announcementPageTitle(batchEntries()));$('copyRich').onclick=copyRich;$('copyEmbed').onclick=()=>{const ids=batchIds.length?batchIds:(current?[current.id]:[]);if(!ids.length){set('status','Select at least one asset first.');return}const count=ids.length,height=Math.max(1100,610+count*570),label=announcementPageTitle(ids.map(id=>items.find(x=>x.id===id)).filter(Boolean));copy('<iframe src="'+articleURL(current)+'" width="100%" height="'+height+'" style="border:none;" loading="lazy" title="'+htmlEsc(label)+'"></iframe>');set('status','Embed copied for '+count+' asset'+(count===1?'':'s')+', each title listed in its heading. Replace the existing iframe in SharePoint. Separately copy the SharePoint Page Title for the SharePoint page itself.')};$('view').onclick=()=>window.open(articleURL(current),'_blank');$('copyCard').onclick=()=>copy(cardURL(current));$('copyPacket').onclick=()=>copy(reviewPacket());
+$('pageTitle').addEventListener('input',()=>{announcementTitleEdit=$('pageTitle').value.trim()});$('pageTitle').addEventListener('blur',()=>{$('pageTitle').value=announcementPageTitle(batchEntries())});$('image').value=params.get('image')||'';$('asset').onchange=()=>{$('image').value='';updateAddButton();if($('asset').value)render();else set('selectionFeedback','')};$('image').oninput=render;$('copyRich').onclick=copyRich;$('copyEmbed').onclick=()=>{const ids=batchIds.length?batchIds:(current?[current.id]:[]);if(!ids.length){set('status','Select at least one asset first.');return}const count=ids.length,height=Math.max(1100,610+count*570),label=announcementPageTitle(ids.map(id=>items.find(x=>x.id===id)).filter(Boolean));copy('<iframe src="'+articleURL(current)+'" width="100%" height="'+height+'" style="border:none;" loading="lazy" title="'+htmlEsc(label)+'"></iframe>');set('status','Embed copied for '+count+' asset'+(count===1?'':'s')+', each title listed in its heading. Replace the existing iframe in SharePoint. Separately copy the SharePoint Page Title for the SharePoint page itself.')};$('view').onclick=()=>window.open(articleURL(current),'_blank');$('copyCard').onclick=()=>copy(cardURL(current));$('copyPacket').onclick=()=>copy(reviewPacket());
 
 $('hasImageOnly').onchange=()=>{$('filterArtwork').value=$('hasImageOnly').checked?'available':'all';fillAssets()};$('clearSearch').onclick=()=>{$('search').value='';$('filterType').value='';$('datePreset').value='all';$('sortAssets').value='newest';$('hasImageOnly').checked=false;$('filterArtwork').value='all';$('descriptionFilter').value='all';$('filterOwner').value='';$('availabilityFilter').value='live';$('hasDescriptionOnly').checked=false;$('dateFrom').value='';$('dateTo').value='';$('customDates').hidden=true;fillAssets();$('search').focus();set('selectionFeedback','')};$('search').oninput=fillAssets;$('filterType').onchange=fillAssets;$('filterNews').onchange=fillAssets;$('filterArtwork').onchange=fillAssets;
 $('sortAssets').onchange=fillAssets;$('availabilityFilter').onchange=fillAssets;$('hasDescriptionOnly').onchange=()=>{$('descriptionFilter').value=$('hasDescriptionOnly').checked?'available':'all';fillAssets()};$('descriptionFilter').onchange=fillAssets;$('filterOwner').onchange=fillAssets;
