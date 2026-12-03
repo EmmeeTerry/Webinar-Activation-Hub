@@ -25,10 +25,10 @@
 <div class="publish-methods" style="display:block;margin-top:14px">
 <section class="publish-method" id="shareNews" style="border:1px solid #cbd7e2;background:#fff;padding:18px">
 <strong style="font-size:17px">SharePoint HTML + News feed</strong>
-<p class="hint"><b>NEW HTML page option:</b> Download the complete HTML file with images, upload to SharePoint Site Pages, and create a News link to its clean page URL. Check that the image displays in SharePoint before sharing. This is a test option until confirmed on your site.</p>
-<p class="hint">Download one complete HTML file and upload it into SharePoint Site Pages. Create a News link using the clean page URL (without sharing parameters). Email the page using your tested Copilot workflow. Preview all artwork before distribution.</p>
+<p class="hint"><b>NEW HTML page option:</b> Download one HTML file (with approved images where available), upload to SharePoint Site Pages, and create a News link to its clean page URL. Check that the image displays in SharePoint before sharing. This is a test option until confirmed on your site.</p>
+<p class="hint">Download one HTML file, including available approved artwork, and upload it into SharePoint Site Pages. Missing artwork is identified after download. Create a News link using the clean page URL (without sharing parameters). Email the page using your tested Copilot workflow. Preview all artwork before distribution.</p>
 <div class="actions" style="display:flex;gap:8px;flex-wrap:wrap">
-<button id="downloadSharePointHTML" style="background:#b60019;color:white">Download SharePoint HTML (images included)</button>
+<button id="downloadSharePointHTML" style="background:#b60019;color:white">Download SharePoint HTML</button>
 <button id="copyRich" class="secondary">Copy for SharePoint News (text only)</button>
 <button id="saveImage" class="secondary">Download images for SharePoint</button>
 <button id="sharepoint" class="secondary">Open SharePoint template</button>
@@ -346,12 +346,15 @@ function downloadWordEmail(){
 // downloaded file, rather than relying on GitHub Pages URLs.
 async function downloadSharePointHTML(){
  const records=emailSelectedAssets();if(!records.length){set('status','Select at least one asset first.');return}
- const button=$('downloadSharePointHTML');button.disabled=true;button.textContent='Packaging images...';
- const images={},errors=[];
+ const button=$('downloadSharePointHTML');button.disabled=true;button.textContent='Preparing HTML...';
+ const images={},warnings=[];
  try{
+  // Always create an HTML file. Missing/blocked artwork should never silently
+  // prevent download or leave broken GitHub image references in the HTML.
   for(const x of records){
    const src=emailCoverURL(x);
-   if(!src){errors.push(title(x.title)+': no approved downloadable artwork');continue}
+   images[x.id]='';
+   if(!src){warnings.push(title(x.title)+': no approved artwork available');continue}
    try{
     const u=new URL(src,location.href);
     const response=await fetch(u.href,{mode:'cors',credentials:u.origin===location.origin?'same-origin':'omit'});
@@ -369,19 +372,17 @@ async function downloadSharePointHTML(){
      const reader=new FileReader();reader.onload=()=>resolve(reader.result);
      reader.onerror=()=>reject(reader.error);reader.readAsDataURL(blob);
     });
-   }catch(e){errors.push(title(x.title)+': '+e.message)}
-  }
-  if(errors.length){
-   set('status','Cannot export a complete standalone HTML page. '+errors.join(' | ')+'. Use an approved accessible image source for each asset and try again.');
-   return;
+   }catch(e){warnings.push(title(x.title)+': image could not be packaged ('+e.message+')')}
   }
   const html=emailDocument(records,images);
+  const filename=announcementDownloadName(records,'html');
   const url=URL.createObjectURL(new Blob([html],{type:'text/html;charset=utf-8'})),a=document.createElement('a');
-  a.href=url;a.download=announcementDownloadName(records,'html');document.body.appendChild(a);a.click();a.remove();
+  a.href=url;a.download=filename;document.body.appendChild(a);a.click();a.remove();
   setTimeout(()=>URL.revokeObjectURL(url),60000);
-  set('status','Downloaded HTML with '+records.length+' embedded approved image(s). Open the downloaded file locally to confirm images, then upload to SharePoint and confirm it renders correctly BEFORE publishing or emailing. SharePoint may restrict embedded image formats.');
+  const count=Object.values(images).filter(Boolean).length;
+  set('status','Download started: '+filename+'. Embedded images: '+count+'/'+records.length+'. '+(warnings.length?'Artwork needs attention: '+warnings.join(' | ')+'. The file does not contain broken GitHub image references.':'Open the file locally, then test in SharePoint before publishing.'));
  }catch(e){set('status','Could not generate SharePoint HTML: '+e.message)}
- finally{button.disabled=false;button.textContent='Download SharePoint HTML (images included)'}
+ finally{button.disabled=false;button.textContent='Download SharePoint HTML'}
 }
 function downloadEmailHTML(){
  const records=emailSelectedAssets();if(!records.length){set('status','Select an asset first.');return}
