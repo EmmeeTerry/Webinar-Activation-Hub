@@ -25,9 +25,11 @@
 <div class="publish-methods" style="display:block;margin-top:14px">
 <section class="publish-method" id="shareNews" hidden style="border:1px solid #cbd7e2;background:#fff;padding:18px">
 <strong style="font-size:17px">SharePoint Post with Email Option</strong>
+<p class="hint"><b>NEW HTML page option:</b> Download the complete HTML file with images, upload to SharePoint Site Pages, and create a News link to its clean page URL. Check that the image displays in SharePoint before sharing. This is a test option until confirmed on your site.</p>
 <p class="hint"><b>ONE workflow, TWO results:</b> Create a SharePoint News post and use <b>Send as email</b> from SharePoint. No separate Outlook email. Uses native Text and Image web parts.</p>
 <div class="actions" style="display:flex;gap:8px;flex-wrap:wrap">
-<button id="copyRich">Copy for SharePoint News</button>
+<button id="downloadSharePointHTML" class="secondary" style="border:1px solid #b60019">Download SharePoint HTML (images included)</button>
+<button id="copyRich" class="secondary">Copy for SharePoint News (text only)</button>
 <button id="saveImage" class="secondary">Download images for SharePoint</button>
 <button id="sharepoint" class="secondary">Open SharePoint template</button>
 </div>
@@ -54,7 +56,7 @@
 <button id="copyEmailHTML" class="secondary">Copy Outlook-friendly formatted email</button>
 <button id="openOutlookWithBody" class="secondary">Open text-only Outlook email</button>
 <button id="downloadEmailHTML" class="secondary">Download HTML file</button>
-<button id="downloadSharePointHTML" class="secondary" style="border:1px solid #b60019">Download SharePoint HTML (images included)</button>
+
 </div><p id="outlookActionHelp" class="hint" role="status" aria-live="polite"></p></details>
 </section>
 </div>
