@@ -18,7 +18,7 @@
 <p id="selectionFeedback" class="hint" role="status" style="margin:8px 0 0;color:#b60019;font-weight:bold"></p></div>
 <section class="batch-panel"><div class="batch-top"><div><strong>Selected Content Library assets <span id="selectedCount" style="font-weight:normal;color:#657585">(0)</span></strong><p class="hint">Everything listed here will appear in the same announcement. Search again above to add more content, or remove an item.</p></div></div><div id="batchList" class="batch-items" aria-live="polite"><span class="hint">No assets selected yet.</span></div><div class="actions"><button class="secondary" id="batchClear" disabled>Clear selection</button></div></section></section>
 
-<section class="batch-panel" style="margin-top:16px"><div class="batch-preview-heading"><strong>2. Customize, preview and share your announcement</strong><p class="hint" style="margin:5px 0">Click the title, description or introduction to customize your announcement, then optionally share a preview for feedback.</p></div><div class="actions" style="margin:9px 0 12px"><button id="sharePreview" class="secondary" type="button">Share this preview</button><span class="hint">Opens a read-only announcement preview in a new tab and copies its link. Nothing is published or emailed.</span></div><div class="grid" style="margin:10px 0"><div><label for="pageTitle">Announcement title</label><input id="pageTitle"></div></div><div id="batchPreview" class="batch-preview" aria-label="Live combined announcement preview"><p class="hint">Add an asset to see the combined announcement preview here.</p></div><div id="announcementImages" hidden></div><details id="imageEditDetails" hidden></details><details id="relatedResourceDetails" style="margin:12px 0 0" hidden><summary style="cursor:pointer;font-size:13px;font-weight:bold;color:#4b5968">Related campaign resources (optional)</summary><div id="relatedSuggestions" style="margin-top:12px" hidden></div></details></section>
+<section class="batch-panel" style="margin-top:16px"><div class="batch-preview-heading"><strong>2. Customize, preview and share your announcement</strong><p class="hint" style="margin:5px 0">Click the title, description or introduction to customize your announcement, then optionally share a preview for feedback.</p></div><div class="actions" style="margin:9px 0 12px"><button id="sharePreview" class="secondary" type="button">Share this preview</button><span class="hint">Opens a read-only announcement preview in a new tab and copies its link. Nothing is published or emailed.</span></div><div class="grid" style="margin:10px 0"><div><label for="pageTitle">Announcement title</label><input id="pageTitle"></div></div><div id="batchPreview" class="batch-preview" aria-label="Live combined announcement preview"><p class="hint">Add an asset to see the combined announcement preview here.</p></div><div id="announcementImages" hidden></div><details id="relatedResourceDetails" style="margin:12px 0 0" hidden><summary style="cursor:pointer;font-size:13px;font-weight:bold;color:#4b5968">Related campaign resources (optional)</summary><div id="relatedSuggestions" style="margin-top:12px" hidden></div></details></section>
 <section class="publish-actions news-primary" id="publish" aria-labelledby="share-heading">
 <h2 id="share-heading" style="font-size:18px;margin:0 0 12px">3. Share your announcement</h2>
 <div class="announcement-share-options">
@@ -42,7 +42,6 @@
 <div class="actions">
 <button id="copyRich" type="button" disabled>Copy for SharePoint News</button>
 <button id="copyTitle" type="button" class="secondary" disabled>Copy SharePoint page title</button>
-<button id="saveImage" type="button" class="secondary" disabled>Download images for SharePoint</button>
 </div>
 <p class="news-template-link"><a href="https://hitachivantara.sharepoint.com/sites/To-PartnerCommunicationsFY23/SitePages/Content-Sharing-Template.aspx" target="_blank" rel="noopener noreferrer">Open SharePoint template ↗</a></p>
 <ol class="hint">
@@ -181,6 +180,7 @@ function render(){
 }
 function htmlEsc(v){return String(v||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
 function assetImage(x){
+ if(uploadedCovers.has(x.id))return uploadedCovers.get(x.id);
   if(x.announcementImageUrl&&/^https:\/\//i.test(x.announcementImageUrl))return x.announcementImageUrl;
   if(x.id==='trust-continuity-and-competitive-advantage-in-the-ai-era-ebook-73')return trustArt;
   if(x.id==='sovereign-ai-starts-with-resilient-data-267')return sovereignArt;
@@ -248,6 +248,7 @@ function announcementDownloadName(records,extension){
 }
 
 function emailCoverURL(x){
+ if(uploadedCovers.has(x.id))return uploadedCovers.get(x.id);
   if(x.announcementImageUrl&&/^https:\/\//i.test(x.announcementImageUrl))return x.announcementImageUrl;
  if(imageIds.has(x.id))return generatedImage(x);
  const u=x.approvedNewsImageUrl;
@@ -545,7 +546,9 @@ function sharePointNewsHTML(records){
    if(seen.has(value))return false;seen.add(value);return true;
   });
   const details=[x.campaign&&'Campaign: '+clean(x.campaign),x.ownerIndividual&&'Content owner: '+clean(x.ownerIndividual)].filter(Boolean);
+  const upload=uploadedCovers.get(x.id);
   return '<h3 style="font-size:19px;font-weight:700;color:#16243a;margin:18px 0 8px">'+htmlEsc(title(x.title))+'</h3>'
+  +(upload?'<p><img src="'+htmlEsc(upload)+'" alt="'+htmlEsc(title(x.title))+'" width="320" style="max-width:100%;height:auto"></p>':'')
   +(description?'<p style="margin:0 0 12px">'+htmlEsc(description)+'</p>':'<p><em>Description has not been added to the Content Library.</em></p>')
   +'<p style="margin:8px 0"><strong>'+link('View content and activation resources',cardURL(x))+'</strong></p>'
   +(resources.length?'<p style="margin:12px 0 5px"><strong>Available resources</strong></p><ul style="padding-left:22px;margin:5px 0 12px">'+resources.map(([label,url])=>'<li style="margin:4px 0">'+link(label,url)+'</li>').join('')+'</ul>':'')
@@ -577,7 +580,7 @@ function showRichCopyFallback(html){
   panel=document.createElement('div');panel.id='richCopyFallback';
   panel.style.cssText='margin:12px 0;padding:14px;border:1px solid #d4dce6;border-left:4px solid #bb0017;background:#fff;border-radius:5px';
   panel.innerHTML='<strong>Formatted copying was blocked by SharePoint</strong><p class="hint">Select the formatted announcement below, press Ctrl+C, then paste it into your SharePoint Text web part. Do not copy the plain URL list.</p><button type="button" id="selectRichCopy">Select formatted announcement</button> <a id="openRichCopyStandalone" target="_blank" rel="noopener noreferrer" style="font-size:12px;color:#aa0018;text-decoration:underline">Open builder in a separate tab ↗</a><div id="richCopyBody" contenteditable="true" role="textbox" aria-label="Formatted announcement ready to copy" style="background:#fff;border:1px solid #cbd5e1;padding:14px;margin-top:10px;max-height:310px;overflow:auto"></div>';
-  document.getElementById('shareNews').append(panel);
+  document.getElementById('shareNative').append(panel);
   panel.querySelector('#selectRichCopy').onclick=()=>selectRichContent(panel.querySelector('#richCopyBody'));
  }
  panel.hidden=false;panel.querySelector('#richCopyBody').innerHTML=html;
@@ -587,7 +590,9 @@ async function copyRich(){
  const records=batchEntries();if(!records.length){set('status','Select content first.');return}
  const html=sharePointNewsHTML(records);
  const plain=announcementPageTitle(records)+'\n\n'+records.map(x=>title(x.title)+'\n'+clean(x.abstract||x.notes||'')+'\n'+cardURL(x)).join('\n\n');
- const confirmation='Formatted announcement copied. Paste into a SharePoint Text web part with Ctrl+V. Add cover images separately using Image web parts.';
+ const confirmation=records.some(x=>uploadedCovers.has(x.id))
+  ?'Announcement copied with uploaded covers. Paste into SharePoint. If an image is missing after paste, download it from the edit step and add it in an Image web part.'
+  :'Formatted announcement copied. Paste into a SharePoint Text web part with Ctrl+V. Add cover images separately using Image web parts.';
  const existing=document.getElementById('richCopyFallback');if(existing)existing.hidden=true;
  try{
   if(!navigator.clipboard?.write||!window.ClipboardItem)throw Error('Rich clipboard unavailable');
@@ -622,8 +627,79 @@ function editRecord(record){
 function batchEntries(){
  return batchIds.map(id=>editRecord(items.find(record=>record.id===id))).filter(Boolean);
 }
-const defaultImageHelp='Changes here affect only this announcement, not Smartsheet or the Content Library.';
-function renderImageControls(entries){$('announcementImages').hidden=true;$('imageEditDetails').hidden=true;}
+const uploadedCovers=new Map();
+function renderImageControls(entries){
+ const area=$('announcementImages');
+ area.hidden=!entries.length;
+ area.className='announcement-images';
+ area.replaceChildren();
+ if(!entries.length)return;
+ const heading=document.createElement('h3');
+ heading.textContent='Announcement images';
+ const help=document.createElement('p');
+ help.className='hint';
+ help.textContent='Upload a cover for this announcement. It appears in the preview and Outlook draft. If SharePoint drops it when you paste, download the cover here and add it to an Image web part. Uploads are kept in this tab.';
+ area.append(heading,help);
+ for(const asset of entries){
+  const row=document.createElement('div');
+  row.className='image-edit-row';
+  const label=document.createElement('label');
+  label.textContent='Upload cover for '+title(asset.title);
+  const input=document.createElement('input');
+  input.type='file';
+  input.accept='image/png,image/jpeg,image/gif,image/webp';
+  label.append(input);
+  const actions=document.createElement('div');
+  actions.className='actions';
+  if(assetImage(asset)){
+   const download=document.createElement('button');
+   download.type='button';
+   download.className='secondary';
+   download.textContent='Download cover';
+   download.onclick=()=>downloadAssetImage(asset);
+   actions.append(download);
+  }
+  if(uploadedCovers.has(asset.id)){
+   const reset=document.createElement('button');
+   reset.type='button';
+   reset.className='secondary';
+   reset.textContent='Use original image';
+   reset.onclick=()=>{uploadedCovers.delete(asset.id);renderBatch();};
+   actions.append(reset);
+  }
+  input.onchange=async()=>{
+   const file=input.files[0];
+   if(!file)return;
+   if(!['image/png','image/jpeg','image/gif','image/webp'].includes(file.type)||file.size>5*1024*1024){
+    set('status','Choose a PNG, JPEG, GIF, or WebP image up to 5 MB.');
+    input.value='';
+    return;
+   }
+   input.disabled=true;
+   try{
+    const source=await new Promise((resolve,reject)=>{
+     const reader=new FileReader();
+     reader.onload=()=>resolve(reader.result);
+     reader.onerror=()=>reject(reader.error);
+     reader.readAsDataURL(file);
+    });
+    const image=new Image();
+    image.src=source;
+    await image.decode();
+    uploadedCovers.set(asset.id,source);
+    renderBatch();
+    set('status','Uploaded cover added for '+title(asset.title)+'.');
+   }catch{
+    set('status','Could not open that image. Choose another image file.');
+   }finally{
+    input.disabled=false;
+    input.value='';
+   }
+  };
+  row.append(label,actions);
+  area.append(row);
+ }
+}
 
 function suggestedResources(seed,chosen=new Set()){if(!seed)return [];return items.filter(x=>x.id!==seed.id&&!chosen.has(x.id)&&isLiveContent(x)&&/^https?:\/\//i.test(x.url||'')).map(x=>({x,score:(clean(x.useCase)&&clean(x.useCase)===clean(seed.useCase)?8:0)+(clean(x.campaign)&&clean(x.campaign)===clean(seed.campaign)?5:0)+(x.type!==seed.type?2:0)+(clean(x.audience)&&clean(x.audience)===clean(seed.audience)?1:0)})).filter(a=>a.score>=5).sort((a,b)=>b.score-a.score||(contentDate(b.x)||'').localeCompare(contentDate(a.x)||'')).slice(0,4).map(a=>a.x)}
 function renderRelatedSuggestions(){const area=$('relatedSuggestions');area.replaceChildren();const selected=batchEntries();area.hidden=!selected.length;if(!selected.length)return;const recs=suggestedResources(selected[selected.length-1],new Set(batchIds));if(!recs.length){area.hidden=true;return}const hd=document.createElement('strong');hd.textContent='Related campaign resources';area.append(hd);const hint=document.createElement('p');hint.className='hint';hint.textContent='Explore other live Content Library assets in the same campaign or use case. Add only what you want to announce.';area.append(hint);for(const x of recs){const row=document.createElement('div');row.style.cssText='display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e1e6eb;flex-wrap:wrap';const link=document.createElement('a');link.textContent=title(x.title)+' ↗';link.href=cardURL(x);link.target='_blank';link.rel='noopener noreferrer';link.style.cssText='color:#b20617;font-size:12px;flex:1';const add=document.createElement('button');add.type='button';add.className='secondary';add.textContent='+ Add to announcement';add.disabled=batchIds.length>=20;add.onclick=()=>{if(batchIds.includes(x.id)||batchIds.length>=20)return;batchIds.push(x.id);renderBatch();updateAddButton();set('selectionFeedback','✓ '+title(x.title)+' added to your announcement.')};row.append(link,add);area.append(row)}}
@@ -678,15 +754,14 @@ function renderBatch(){
  const el=$('batchList'),entries=batchEntries();el.replaceChildren();
  if(!entries.length){const empty=document.createElement('span');empty.className='hint';empty.textContent='No assets selected yet.';el.append(empty)}
  entries.forEach(x=>{const chip=document.createElement('span');chip.className='batch-chip';const name=document.createElement('span');name.textContent=title(x.title);const b=document.createElement('button');b.type='button';b.textContent='×';b.setAttribute('aria-label','Remove '+title(x.title));b.onclick=()=>{batchIds=batchIds.filter(id=>id!==x.id);renderBatch();updateAddButton()};chip.append(name);const art=assetImage(x);if(art){const download=document.createElement('button');download.type='button';download.textContent='Download cover image ↓';download.title='Save approved cover for '+title(x.title);download.style.cssText='font-size:12px;color:#b20617;font-weight:bold;white-space:nowrap';download.onclick=()=>downloadAssetImage(x);chip.append(download)}chip.append(b);el.append(chip)});
- $('batchClear').disabled=!entries.length;set('selectedCount','('+entries.length+')');for(const id of ['copyRich','copyTitle','saveImage','copyEmbed','view','sharePreview'])$(id).disabled=!entries.length;
+ $('batchClear').disabled=!entries.length;set('selectedCount','('+entries.length+')');for(const id of ['copyRich','copyTitle','copyEmbed','view','sharePreview'])$(id).disabled=!entries.length;
  $('downloadOutlookDraft').disabled=!entries.length||preparingOutlookDraft;
 
  $('copyRich').textContent='Copy for SharePoint News';
- $('saveImage').textContent=entries.length?'Download '+entries.length+' image(s) for SharePoint':'Download images for SharePoint';
  $('copyTitle').textContent='Copy SharePoint page title';
  $('pageTitle').value=announcementPageTitle(entries.length?entries:[editRecord(current)]);
  updateEmailPreview();
- $('imageEditDetails').hidden=!entries.length;renderImageControls(entries);renderRelatedSuggestions();$('relatedResourceDetails').hidden=$('relatedSuggestions').hidden;
+ renderImageControls(entries);renderRelatedSuggestions();$('relatedResourceDetails').hidden=$('relatedSuggestions').hidden;
  $('batchPreview').innerHTML=entries.length?batchHTML()+`<div style="margin:20px 0 0;padding:22px 24px;background:#f6f7f9;border:1px solid #e3e7eb;border-radius:7px"><strong style="display:block;font-size:17px;color:#111b2b">Everything you need to activate, in one place.</strong><p style="color:#53626e;font-size:13px;line-height:1.6">Find content and promotional resources, share content with customers or partners, and create overview slides in the Content Library.</p><a href="https://hitachivantara.sharepoint.com/sites/To-PartnerCommunicationsFY23/SitePages/Content-Library.aspx" target="_blank" rel="noopener noreferrer" style="font-size:13px;font-weight:bold;color:#b20617">Explore the Content Library ↗</a></div>`:'<p class="hint">Add an asset to see the combined announcement preview here.</p>';
 }
 $('batchAdd').onclick=()=>{const id=$('asset').value;if(!id||batchIds.includes(id)){set('status','Select new content to add to your announcement.');return}if(batchIds.length>=20){set('status','Maximum 20 assets per announcement.');return}batchIds.push(id);renderBatch();updateAddButton();set('status',batchIds.length+' assets in the combined announcement.');set('selectionFeedback','✓ '+title(items.find(x=>x.id===id)?.title||'Asset')+' added to your announcement. Select another asset or clear search to add more content.')};
@@ -894,33 +969,7 @@ async function prepareNativeDraft(){
 }
 $('prepareNativeDraft').onclick=prepareNativeDraft;
 
-async function saveImageToFolder(){
- const entries=batchIds.length?batchEntries():(current?[current]:[]);
- if(!entries.length){set('status','Select an asset before saving covers.');return}
- // This must run inside the click event before fetching images, or Chrome rejects the folder picker.
- let folder=null;
- if(window.showDirectoryPicker){
-  try{folder=await window.showDirectoryPicker({id:'content-announcement-covers',mode:'readwrite',startIn:'downloads'})}
-  catch(err){if(err.name==='AbortError'){set('status','Folder selection cancelled; nothing saved.');return}}
- }
- set('status','Preparing '+entries.length+' approved cover image'+(entries.length===1?'':'s')+'…');
- const files=[],failed=[];
- for(const x of entries){
-  try{files.push(await collectCoverFile(x))}
-  catch(err){failed.push(title(x.title)+': '+err.message)}
- }
- if(!files.length){set('status','No covers could be saved. '+failed.join(' | '));return}
- try{
-  if(folder){
-   for(const f of files){const h=await folder.getFileHandle(f.filename,{create:true}),stream=await h.createWritable();await stream.write(f.blob);await stream.close()}
-   set('status','Saved '+files.length+' of '+entries.length+' cover(s) to folder "'+folder.name+'".'+(failed.length?' Not saved: '+failed.join(' | '):'')+' A local folder is not automatically a SharePoint folder unless synced.');
-  }else{
-   const zip=await zipCoverFiles(files),url=URL.createObjectURL(zip),a=document.createElement('a');
-   a.href=url;a.download=announcementDownloadName(entries,'zip').replace(/\.zip$/,'-cover-images.zip');document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);
-   set('status','Downloaded ZIP with '+files.length+' of '+entries.length+' cover(s).'+(failed.length?' Not included: '+failed.join(' | '):'')+' Unzip and upload images to SharePoint.');
-  }
- }catch(err){set('status','Could not save images: '+err.message)}
-}
+
 async function downloadImage(){await downloadAssetImage(current)}
 function reviewPacket(){const a=current;if(!a)return '';const art=$('art').hidden?'Image not available':($('art').src.startsWith('data:')?'Artwork embedded in preview':$('art').src);return ['NEWS REVIEW PACKET','Asset: '+title(a.title),'Campaign: '+(a.campaign||''),'Type: '+(a.type||''),'Smartsheet News Announcement: '+(a.newsAnnouncement||'Not Requested'),'Asset status: '+(a.status||''),'SharePoint page title: '+$('pageTitle').value,'', 'Description:',clean(a.abstract||'MISSING APPROVED DESCRIPTION'),'', 'Artwork:',art,'','Content Library resource card:',cardURL(a),'','Before publishing: confirm approved copy and image, create native SharePoint News using a Made for email template, set the page thumbnail, preview email, obtain approval, and update the Smartsheet News Published URL and News Published Date.'].join('\n')}
 function hasArtwork(x){return imageIds.has(x.id)||x.id==='trust-continuity-and-competitive-advantage-in-the-ai-era-ebook-73'||x.id==='sovereign-ai-starts-with-resilient-data-267'||(!!x.approvedNewsImageUrl&&!isSharePointImage(x.approvedNewsImageUrl))||!!x.webinarImage&&!isSharePointImage(x.webinarImage)}
@@ -1019,7 +1068,7 @@ $('saveView').onclick=async()=>{
  catch(e){window.prompt('Copy this view link:',url);set('status','Use this link to share your saved filtered view.')}
 };
 function copy(v){navigator.clipboard.writeText(v).then(()=>set('status','Copied to clipboard.')).catch(()=>prompt('Copy this value:',v))}
-$('pageTitle').addEventListener('input',()=>{announcementTitleEdit=$('pageTitle').value.trim()});$('pageTitle').addEventListener('blur',()=>{$('pageTitle').value=announcementPageTitle(batchEntries())});$('image').value=params.get('image')||'';$('asset').onchange=()=>{$('image').value='';updateAddButton();if($('asset').value)render();else set('selectionFeedback','')};$('image').oninput=render;$('copyTitle').onclick=()=>copy(announcementPageTitle(batchEntries()));$('saveImage').onclick=saveImageToFolder;$('copyRich').onclick=copyRich;$('copyEmbed').onclick=()=>{const ids=batchIds.length?batchIds:(current?[current.id]:[]);if(!ids.length){set('status','Select at least one asset first.');return}const count=ids.length,height=Math.max(1100,610+count*570),label=announcementPageTitle(ids.map(id=>items.find(x=>x.id===id)).filter(Boolean));copy('<iframe src="'+articleURL(current)+'" width="100%" height="'+height+'" style="border:none;" loading="lazy" title="'+htmlEsc(label)+'"></iframe>');set('status','Embed copied for '+count+' asset'+(count===1?'':'s')+', each title listed in its heading. Replace the existing iframe in SharePoint. Separately copy the SharePoint Page Title for the SharePoint page itself.')};$('view').onclick=()=>window.open(articleURL(current),'_blank');$('copyCard').onclick=()=>copy(cardURL(current));$('copyPacket').onclick=()=>copy(reviewPacket());
+$('pageTitle').addEventListener('input',()=>{announcementTitleEdit=$('pageTitle').value.trim()});$('pageTitle').addEventListener('blur',()=>{$('pageTitle').value=announcementPageTitle(batchEntries())});$('image').value=params.get('image')||'';$('asset').onchange=()=>{$('image').value='';updateAddButton();if($('asset').value)render();else set('selectionFeedback','')};$('image').oninput=render;$('copyTitle').onclick=()=>copy(announcementPageTitle(batchEntries()));$('copyRich').onclick=copyRich;$('copyEmbed').onclick=()=>{const ids=batchIds.length?batchIds:(current?[current.id]:[]);if(!ids.length){set('status','Select at least one asset first.');return}const count=ids.length,height=Math.max(1100,610+count*570),label=announcementPageTitle(ids.map(id=>items.find(x=>x.id===id)).filter(Boolean));copy('<iframe src="'+articleURL(current)+'" width="100%" height="'+height+'" style="border:none;" loading="lazy" title="'+htmlEsc(label)+'"></iframe>');set('status','Embed copied for '+count+' asset'+(count===1?'':'s')+', each title listed in its heading. Replace the existing iframe in SharePoint. Separately copy the SharePoint Page Title for the SharePoint page itself.')};$('view').onclick=()=>window.open(articleURL(current),'_blank');$('copyCard').onclick=()=>copy(cardURL(current));$('copyPacket').onclick=()=>copy(reviewPacket());
 
 $('hasImageOnly').onchange=()=>{$('filterArtwork').value=$('hasImageOnly').checked?'available':'all';fillAssets()};$('clearSearch').onclick=()=>{$('search').value='';$('filterType').value='';$('datePreset').value='all';$('sortAssets').value='newest';$('hasImageOnly').checked=false;$('filterArtwork').value='all';$('descriptionFilter').value='all';$('filterOwner').value='';$('availabilityFilter').value='live';$('hasDescriptionOnly').checked=false;$('dateFrom').value='';$('dateTo').value='';$('customDates').hidden=true;fillAssets();$('search').focus();set('selectionFeedback','')};$('search').oninput=fillAssets;$('filterType').onchange=fillAssets;$('filterNews').onchange=fillAssets;$('filterArtwork').onchange=fillAssets;
 $('sortAssets').onchange=fillAssets;$('availabilityFilter').onchange=fillAssets;$('hasDescriptionOnly').onchange=()=>{$('descriptionFilter').value=$('hasDescriptionOnly').checked?'available':'all';fillAssets()};$('descriptionFilter').onchange=fillAssets;$('filterOwner').onchange=fillAssets;
