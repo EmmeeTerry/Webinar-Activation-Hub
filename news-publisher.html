@@ -54,6 +54,7 @@
 <button id="copyEmailHTML" class="secondary">Copy Outlook-friendly formatted email</button>
 <button id="openOutlookWithBody" class="secondary">Open text-only Outlook email</button>
 <button id="downloadEmailHTML" class="secondary">Download HTML file</button>
+<button id="downloadSharePointHTML" class="secondary" style="border:1px solid #b60019">Download SharePoint HTML (images included)</button>
 </div><p id="outlookActionHelp" class="hint" role="status" aria-live="polite"></p></details>
 </section>
 </div>
@@ -339,6 +340,47 @@ function downloadWordEmail(){
  setTimeout(()=>URL.revokeObjectURL(url),60000);
  set('status','Downloaded '+announcementDownloadName(records,'doc')+'. Open in Microsoft Word, verify images and formatting, copy the email content into Outlook and send a test. Browser copy/paste may alter the design.');
 }
+// Experimental standalone HTML page export: inline image bytes inside the
+// downloaded file, rather than relying on GitHub Pages URLs.
+async function downloadSharePointHTML(){
+ const records=emailSelectedAssets();if(!records.length){set('status','Select at least one asset first.');return}
+ const button=$('downloadSharePointHTML');button.disabled=true;button.textContent='Packaging images...';
+ const images={},errors=[];
+ try{
+  for(const x of records){
+   const src=emailCoverURL(x);
+   if(!src){errors.push(title(x.title)+': no approved downloadable artwork');continue}
+   try{
+    const u=new URL(src,location.href);
+    const response=await fetch(u.href,{mode:'cors',credentials:u.origin===location.origin?'same-origin':'omit'});
+    if(!response.ok)throw Error('HTTP '+response.status);
+    let blob=await response.blob();
+    if(!blob.type.startsWith('image/'))throw Error('URL did not return an image');
+    if(blob.size>5000000)throw Error('image exceeds 5 MB');
+    if(!/^image\/(png|jpeg|gif)$/i.test(blob.type)){
+     const bitmap=await createImageBitmap(blob);
+     const canvas=document.createElement('canvas');canvas.width=bitmap.width;canvas.height=bitmap.height;
+     canvas.getContext('2d').drawImage(bitmap,0,0);bitmap.close?.();
+     blob=await new Promise((resolve,reject)=>canvas.toBlob(b=>b?resolve(b):reject(Error('PNG conversion failed')),'image/png'));
+    }
+    images[x.id]=await new Promise((resolve,reject)=>{
+     const reader=new FileReader();reader.onload=()=>resolve(reader.result);
+     reader.onerror=()=>reject(reader.error);reader.readAsDataURL(blob);
+    });
+   }catch(e){errors.push(title(x.title)+': '+e.message)}
+  }
+  if(errors.length){
+   set('status','Cannot export a complete standalone HTML page. '+errors.join(' | ')+'. Use an approved accessible image source for each asset and try again.');
+   return;
+  }
+  const html=emailDocument(records,images);
+  const url=URL.createObjectURL(new Blob([html],{type:'text/html;charset=utf-8'})),a=document.createElement('a');
+  a.href=url;a.download=announcementDownloadName(records,'html');document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),60000);
+  set('status','Downloaded HTML with '+records.length+' embedded approved image(s). Open the downloaded file locally to confirm images, then upload to SharePoint and confirm it renders correctly BEFORE publishing or emailing. SharePoint may restrict embedded image formats.');
+ }catch(e){set('status','Could not generate SharePoint HTML: '+e.message)}
+ finally{button.disabled=false;button.textContent='Download SharePoint HTML (images included)'}
+}
 function downloadEmailHTML(){
  const records=emailSelectedAssets();if(!records.length){set('status','Select an asset first.');return}
  const url=URL.createObjectURL(new Blob([emailDocument()],{type:'text/html;charset=utf-8'})),a=document.createElement('a');
@@ -460,7 +502,7 @@ $('openOutlookEmail').onclick=openOutlookEmail;
 $('downloadOutlookDraft').onclick=downloadOutlookDraft;
 
 $('copyEmailHTML').onclick=copyEmailHTML;
-$('downloadEmailHTML').onclick=downloadEmailHTML;
+$('downloadEmailHTML').onclick=downloadEmailHTML;$('downloadSharePointHTML').onclick=downloadSharePointHTML;
 $('downloadWordEmail').onclick=downloadWordEmail;
 
 function richHtml(){return current?articlePackage([current]):''}
