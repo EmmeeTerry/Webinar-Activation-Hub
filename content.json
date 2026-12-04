@@ -1,5 +1,5 @@
 {
-  "lastRefreshed": "2026-12-04T11:07:57.482427+00:00",
+  "lastRefreshed": "2026-12-04T21:03:13.699686+00:00",
   "items": [
     {
       "id": "10-reasons-to-buy-build-or-borrow-ai-implementation-ebook-1",
@@ -3560,19 +3560,19 @@
       "issueType": ""
     },
     {
-      "id": "esteyco-customer-story-video-80",
-      "title": "Esteyco Customer Story | Video",
-      "url": null,
+      "id": "keeping-esteyco-s-longest-simulations-running-video-80",
+      "title": "Keeping Esteyco's Longest Simulations Running | Video",
+      "url": "https://www.hitachivantara.com/en-us/video/keeping-esteycos-longest-simulations-running",
       "type": "Video",
       "campaign": "Data Modernization & Resilience",
       "useCase": "Data Platform Architectures & Economics",
       "funnelStage": "MOFU",
-      "ownerTeam": "Brand",
+      "ownerTeam": "Customer Marketing",
       "audience": "Midmarket",
-      "status": "In Production",
+      "status": "Live",
       "region": "Global",
-      "publishDate": "2026-11-30",
-      "publishDateDisplay": "Nov 30, 2026",
+      "publishDate": "2026-11-18",
+      "publishDateDisplay": "Nov 18, 2026",
       "partnerUse": true,
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
@@ -3589,9 +3589,9 @@
       "promotionPeriod": "2H",
       "ownerIndividual": "Angela Romberg, Jennifer Schmitz",
       "publishedByVendor": "Hitachi Vantara",
-      "notes": "planned",
-      "actionRequired": "Update status or revise publish date",
-      "abstract": "",
+      "notes": "",
+      "actionRequired": "",
+      "abstract": "Esteyco had outgrown its old system, and the downtime kept getting longer. Every interruption put days of simulation work at risk. See why the engineering firm moved to Hitachi Vantara storage to keep that work on track.",
       "webinarImage": null,
       "approvedNewsImageUrl": null,
       "newsAnnouncement": "Not Requested",
@@ -3601,10 +3601,98 @@
       "partnerCampaignLink": null,
       "fiscalYear": "FY27",
       "fiscalQuarter": "Q3",
-      "issueType": "Overdue"
+      "issueType": ""
     },
     {
-      "id": "european-financial-services-company-resilience-compliance-and-cost-savings-with-dpaas-cust-81",
+      "id": "esteyco-how-data-builds-a-sustainable-energy-future-video-81",
+      "title": "Esteyco: How data builds a sustainable energy future | Video",
+      "url": "https://www.hitachivantara.com/en-us/video/how-data-builds-sustainable-energy-future",
+      "type": "Video",
+      "campaign": "Data Modernization & Resilience",
+      "useCase": "Data Platform Architectures & Economics",
+      "funnelStage": "MOFU",
+      "ownerTeam": "Customer Marketing",
+      "audience": "Midmarket",
+      "status": "Live",
+      "region": "Global",
+      "publishDate": "2026-11-18",
+      "publishDateDisplay": "Nov 18, 2026",
+      "partnerUse": false,
+      "paidMediaDate": null,
+      "paidMediaDateDisplay": "",
+      "primaryActivation": "Sales Enablement",
+      "marketingEmail": null,
+      "outboundEmailEnterprise": null,
+      "outboundBannerEnterprise": null,
+      "marketoPreviewEnterprise": null,
+      "paidSocialAds": null,
+      "salesEmail": null,
+      "sdrEmail": null,
+      "usedInCampaign": "No",
+      "promotionDates": [],
+      "promotionPeriod": "2H",
+      "ownerIndividual": "Angela Romberg, Jennifer Schmitz",
+      "publishedByVendor": "Hitachi Vantara",
+      "notes": "",
+      "actionRequired": "",
+      "abstract": "As energy demands grow, organizations need resilient infrastructure and faster insights. Learn how Esteyco uses Hitachi Vantara's data infrastructure to support critical engineering projects that shape the future of energy.",
+      "webinarImage": null,
+      "approvedNewsImageUrl": null,
+      "newsAnnouncement": "Not Requested",
+      "newsPublishedUrl": null,
+      "newsPublishedDate": null,
+      "marketoOutboundImage": null,
+      "partnerCampaignLink": null,
+      "fiscalYear": "FY27",
+      "fiscalQuarter": "Q3",
+      "issueType": ""
+    },
+    {
+      "id": "esteyco-engineering-a-brighter-future-customer-story-82",
+      "title": "Esteyco: Engineering a brighter future | Customer Story",
+      "url": "https://stage.hitachivantara.com/en-us/company/customer-stories/esteyco-case-study",
+      "type": "Customer Story",
+      "campaign": "Data Modernization & Resilience",
+      "useCase": "Data Platform Architectures & Economics",
+      "funnelStage": "BOFU",
+      "ownerTeam": "Customer Marketing",
+      "audience": "Midmarket",
+      "status": "Live",
+      "region": "Global",
+      "publishDate": "2026-11-18",
+      "publishDateDisplay": "Nov 18, 2026",
+      "partnerUse": false,
+      "paidMediaDate": null,
+      "paidMediaDateDisplay": "",
+      "primaryActivation": "Sales Enablement",
+      "marketingEmail": null,
+      "outboundEmailEnterprise": null,
+      "outboundBannerEnterprise": null,
+      "marketoPreviewEnterprise": null,
+      "paidSocialAds": null,
+      "salesEmail": null,
+      "sdrEmail": null,
+      "usedInCampaign": "No",
+      "promotionDates": [],
+      "promotionPeriod": "2H",
+      "ownerIndividual": "Angela Romberg, Jennifer Schmitz",
+      "publishedByVendor": "Hitachi Vantara",
+      "notes": "",
+      "actionRequired": "",
+      "abstract": "Shows how Esteyco, a leading Spanish engineering consultancy supporting projects including the ITER nuclear fusion initiative, modernized its high-performance computing storage with Hitachi VSP One Block to overcome reliability and performance issues affecting complex, long-running simulations. The new platform delivers 100% data availability, stronger cyber resilience and long-term data retention, while saving an estimated 4\u20136 weeks of simulation time per year.",
+      "webinarImage": null,
+      "approvedNewsImageUrl": null,
+      "newsAnnouncement": "Not Requested",
+      "newsPublishedUrl": null,
+      "newsPublishedDate": null,
+      "marketoOutboundImage": null,
+      "partnerCampaignLink": null,
+      "fiscalYear": "FY27",
+      "fiscalQuarter": "Q3",
+      "issueType": ""
+    },
+    {
+      "id": "european-financial-services-company-resilience-compliance-and-cost-savings-with-dpaas-cust-83",
       "title": "European Financial Services Company: Resilience, Compliance and Cost Savings with DPaaS | Customer Story",
       "url": "https://www.hitachivantara.com/en-us/company/customer-stories/european-financial-services-dpaas-customer-story",
       "type": "Customer Story",
@@ -3635,7 +3723,7 @@
       "publishedByVendor": "Hitachi Vantara",
       "notes": "\u00a0",
       "actionRequired": "",
-      "abstract": "",
+      "abstract": "Explains how a large European financial services company transformed its complex backup environment with Hitachi Vantara\u2019s Data Protection as a Service, combining Hitachi EverFlex with Cisco infrastructure and Commvault data protection to create a scalable, centralized managed service. The solution reduced backup incidents by 80%, strengthened protection for business-critical data, simplified DORA compliance and lowered costs by freeing internal IT teams to focus on more strategic work.",
       "webinarImage": null,
       "approvedNewsImageUrl": null,
       "newsAnnouncement": "Not Requested",
@@ -3648,7 +3736,7 @@
       "issueType": ""
     },
     {
-      "id": "everflex-capacity-on-demand-top-10-82",
+      "id": "everflex-capacity-on-demand-top-10-84",
       "title": "EverFlex Capacity on Demand | Top 10",
       "url": null,
       "type": "Top 10",
@@ -3692,7 +3780,7 @@
       "issueType": ""
     },
     {
-      "id": "everflex-data-protection-as-a-service-video-83",
+      "id": "everflex-data-protection-as-a-service-video-85",
       "title": "EverFlex Data Protection as a Service | Video",
       "url": "https://www.hitachivantara.com/en-us/resources.html#vid=6361187882112",
       "type": "Video",
@@ -3736,7 +3824,7 @@
       "issueType": ""
     },
     {
-      "id": "everflex-managed-focus-on-itil-services-solution-profile-84",
+      "id": "everflex-managed-focus-on-itil-services-solution-profile-86",
       "title": "EverFlex Managed focus on ITIL Services | Solution Profile",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/solution-profile/mission-critical-it-service-management-guaranteed-outcomes.pdf",
       "type": "Solution Profile",
@@ -3780,7 +3868,7 @@
       "issueType": ""
     },
     {
-      "id": "everflex-tco-calculator-calculator-85",
+      "id": "everflex-tco-calculator-calculator-87",
       "title": "EverFlex TCO Calculator | Calculator",
       "url": "https://www.hitachivantara.com/en-us/services/infrastructure-as-a-service/iaas-tco-assessment",
       "type": "Calculator",
@@ -3824,7 +3912,7 @@
       "issueType": ""
     },
     {
-      "id": "explore-and-build-ai-solutions-with-iq-studio-demo-86",
+      "id": "explore-and-build-ai-solutions-with-iq-studio-demo-88",
       "title": "Explore and Build AI Solutions with iQ Studio | Demo",
       "url": "https://www.hitachivantara.com/en-us/featured/experience-ai-iq-studio",
       "type": "Demo",
@@ -3873,7 +3961,7 @@
       "issueType": ""
     },
     {
-      "id": "farma-mondo-delivering-vital-medicines-24-7-with-a-highly-available-infrastructure-custome-87",
+      "id": "farma-mondo-delivering-vital-medicines-24-7-with-a-highly-available-infrastructure-custome-89",
       "title": "Farma Mondo: Delivering Vital Medicines 24/7 with a Highly Available Infrastructure | Customer Story",
       "url": "https://www.hitachivantara.com/en-us/company/customer-stories/farmamondo-case-study",
       "type": "Customer Story",
@@ -3922,7 +4010,7 @@
       "issueType": ""
     },
     {
-      "id": "five-habits-that-cut-it-energy-waste-without-spending-more-blog-88",
+      "id": "five-habits-that-cut-it-energy-waste-without-spending-more-blog-90",
       "title": "Five Habits That Cut IT Energy Waste, Without Spending More | Blog",
       "url": "https://hitachivantara.com/en-us/blog/five-habits-that-cut-it-energy-waste-without-spending-more",
       "type": "Blog",
@@ -3966,7 +4054,7 @@
       "issueType": ""
     },
     {
-      "id": "five-steps-to-intelligent-automation-success-blog-89",
+      "id": "five-steps-to-intelligent-automation-success-blog-91",
       "title": "Five Steps to Intelligent Automation Success | Blog",
       "url": "https://www.hitachivantara.com/en-us/bytesize/five-steps-intelligent-automation-success",
       "type": "Blog",
@@ -4010,7 +4098,7 @@
       "issueType": ""
     },
     {
-      "id": "from-bottlenecks-to-breakthroughs-integrated-solutions-customer-story-ebook-ebook-90",
+      "id": "from-bottlenecks-to-breakthroughs-integrated-solutions-customer-story-ebook-ebook-92",
       "title": "From Bottlenecks to Breakthroughs (Integrated Solutions Customer Story eBook) | eBook",
       "url": "https://www.hitachivantara.com/en-us/pdfviewer/ebook/enterprise-applications-ebook",
       "type": "eBook",
@@ -4059,7 +4147,7 @@
       "issueType": ""
     },
     {
-      "id": "from-data-chaos-to-ai-clarity-data-readiness-and-the-modern-lakehouse-ebook-91",
+      "id": "from-data-chaos-to-ai-clarity-data-readiness-and-the-modern-lakehouse-ebook-93",
       "title": "From Data Chaos to AI Clarity: Data Readiness and the Modern Lakehouse | eBook",
       "url": "https://www.hitachivantara.com/en-us/gated-forms/from-data-chaos-to-ai-clarity-data-readiness-modern-lakehouse",
       "type": "eBook",
@@ -4103,7 +4191,7 @@
       "issueType": ""
     },
     {
-      "id": "from-data-chaos-to-clarity-strategies-for-scalable-storage-webinar-webinar-92",
+      "id": "from-data-chaos-to-clarity-strategies-for-scalable-storage-webinar-webinar-94",
       "title": "From Data Chaos to Clarity: Strategies for Scalable Storage Webinar | Webinar",
       "url": "https://www.brighttalk.com/webcast/12821/662717?bt_tok={{lead_id}}&utm_source=HitachiVantara&utm_medium=brighttalk&utm_campaign=662717",
       "type": "Webinar",
@@ -4152,7 +4240,7 @@
       "issueType": ""
     },
     {
-      "id": "enterprises-have-plenty-of-ai-pilots-production-is-where-they-stall-blog-93",
+      "id": "enterprises-have-plenty-of-ai-pilots-production-is-where-they-stall-blog-95",
       "title": "Enterprises Have Plenty of AI Pilots. Production Is Where They Stall. | Blog",
       "url": "https://www.hitachivantara.com/en-us/blog/from-infrastructure-to-outcomes-the-path-to-production-ai",
       "type": "Blog",
@@ -4196,7 +4284,7 @@
       "issueType": ""
     },
     {
-      "id": "from-legacy-to-velocity-how-vsp-one-customers-turned-legacy-limits-into-competitive-edge-e-94",
+      "id": "from-legacy-to-velocity-how-vsp-one-customers-turned-legacy-limits-into-competitive-edge-e-96",
       "title": "From Legacy to Velocity: How VSP One Customers Turned Legacy Limits into Competitive Edge | eBook",
       "url": "https://www.hitachivantara.com/en-us/gated-forms/from-legacy-to-velocity",
       "type": "eBook",
@@ -4240,7 +4328,7 @@
       "issueType": ""
     },
     {
-      "id": "from-reactive-to-resilient-rethinking-cybersecurity-for-the-evolving-threat-landscape-webi-95",
+      "id": "from-reactive-to-resilient-rethinking-cybersecurity-for-the-evolving-threat-landscape-webi-97",
       "title": "From Reactive to Resilient: Rethinking Cybersecurity for the Evolving Threat Landscape Webinar | Webinar",
       "url": "https://www.brighttalk.com/webcast/12821/641032?bt_tok={{lead_id}}&utm_source=HitachiVantara&utm_medium=brighttalk&utm_campaign=641032",
       "type": "Webinar",
@@ -4293,7 +4381,7 @@
       "issueType": ""
     },
     {
-      "id": "from-science-fiction-to-factory-floor-the-physical-ai-revolution-takes-shape-blog-96",
+      "id": "from-science-fiction-to-factory-floor-the-physical-ai-revolution-takes-shape-blog-98",
       "title": "From Science Fiction to Factory Floor: The Physical AI Revolution Takes Shape | Blog",
       "url": "https://www.hitachivantara.com/en-us/blog/from-science-fiction-factory-floor-physical-ai-revolution-takes-shape",
       "type": "Blog",
@@ -4337,7 +4425,7 @@
       "issueType": ""
     },
     {
-      "id": "fstech-how-financial-institutions-unlock-more-value-from-data-with-object-storage-analyst--97",
+      "id": "fstech-how-financial-institutions-unlock-more-value-from-data-with-object-storage-analyst--99",
       "title": "FStech: How Financial Institutions Unlock More Value from Data with Object Storage | Analyst Report",
       "url": "https://www.hitachivantara.com/en-us/pdfviewer/analyst-content/how-financial-institutions-unlock-more-value-from-data-object-storage",
       "type": "Analyst Report",
@@ -4381,7 +4469,7 @@
       "issueType": ""
     },
     {
-      "id": "fueling-oil-and-gas-with-fast-secure-always-available-data-solution-profile-98",
+      "id": "fueling-oil-and-gas-with-fast-secure-always-available-data-solution-profile-100",
       "title": "Fueling Oil and Gas with Fast, Secure, Always-Available Data | Solution Profile",
       "url": "https://www.hitachivantara.com/en-us/pdf/solution-profile/fueling-oil-and-gas-with-fast-secure-always-available-data.pdf",
       "type": "Solution Profile",
@@ -4425,7 +4513,7 @@
       "issueType": ""
     },
     {
-      "id": "garanti-bbva-powering-banking-excellence-with-storage-designed-for-continuous-availability-99",
+      "id": "garanti-bbva-powering-banking-excellence-with-storage-designed-for-continuous-availability-101",
       "title": "Garanti BBVA: Powering banking excellence with storage designed for continuous availability and growth | Customer Story",
       "url": "https://www.hitachivantara.com/en-us/company/customer-stories/garanti-bbva-powering-banking-excellence-case-study",
       "type": "Customer Story",
@@ -4469,7 +4557,7 @@
       "issueType": ""
     },
     {
-      "id": "gartner-emerging-market-quadrant-emq-ai-data-storage-analyst-report-100",
+      "id": "gartner-emerging-market-quadrant-emq-ai-data-storage-analyst-report-102",
       "title": "Gartner Emerging Market Quadrant (EMQ) - AI Data Storage | Analyst Report",
       "url": null,
       "type": "Analyst Report",
@@ -4513,7 +4601,7 @@
       "issueType": ""
     },
     {
-      "id": "gartner-peer-insights-ebook-built-on-trusthow-a-strong-data-foundationturns-opportunity-in-101",
+      "id": "gartner-peer-insights-ebook-built-on-trusthow-a-strong-data-foundationturns-opportunity-in-103",
       "title": "(Gartner Peer Insights eBook) Built on TrustHow a Strong Data FoundationTurns Opportunity into Outcomes | eBook",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/ebook/built-on-trust-how-strong-data-foundation-turns-opportunity-into-outcomes.pdf",
       "type": "eBook",
@@ -4557,7 +4645,7 @@
       "issueType": ""
     },
     {
-      "id": "government-agency-transforms-operations-with-flexible-all-in-one-hybrid-cloud-solution-bre-102",
+      "id": "government-agency-transforms-operations-with-flexible-all-in-one-hybrid-cloud-solution-bre-104",
       "title": "Government Agency: Transforms Operations With Flexible, All-in-One Hybrid Cloud Solution, Breaks Down Information Silos | Customer Story",
       "url": "https://www.hitachivantara.com/en-us/company/customer-stories/government-agency-case-study",
       "type": "Customer Story",
@@ -4606,7 +4694,7 @@
       "issueType": ""
     },
     {
-      "id": "hgx-reference-architecture-solution-profile-103",
+      "id": "hgx-reference-architecture-solution-profile-105",
       "title": "HGX Reference Architecture | Solution Profile",
       "url": "https://docs.hitachivantara.com/api/khub/documents/u390xbBRC9vEFy~dSnC7Tg/content",
       "type": "Solution Profile",
@@ -4650,7 +4738,7 @@
       "issueType": "; 24+ Months Old"
     },
     {
-      "id": "hitachi-data-lakehouse-reference-architecture-104",
+      "id": "hitachi-data-lakehouse-reference-architecture-106",
       "title": "Hitachi Data Lakehouse | Reference Architecture",
       "url": "https://docs.hitachivantara.com/v/u/en-us/mk-sl-401/latest",
       "type": "Reference Architecture",
@@ -4694,7 +4782,7 @@
       "issueType": ""
     },
     {
-      "id": "hitachi-data-lakehouse-unified-data-lakehouse-for-ai-and-analytics-landing-page-105",
+      "id": "hitachi-data-lakehouse-unified-data-lakehouse-for-ai-and-analytics-landing-page-107",
       "title": "Hitachi Data Lakehouse:  Unified Data Lakehouse for AI and Analytics | Landing Page",
       "url": "https://www.hitachivantara.com/en-us/solutions/ai-analytics/hitachi-data-lakehouse",
       "type": "Landing Page",
@@ -4738,7 +4826,7 @@
       "issueType": ""
     },
     {
-      "id": "hitachi-data-lakehouse-powering-trusted-ai-and-analytics-at-scale-solution-profile-106",
+      "id": "hitachi-data-lakehouse-powering-trusted-ai-and-analytics-at-scale-solution-profile-108",
       "title": "Hitachi Data Lakehouse: Powering Trusted AI and Analytics at Scale | Solution Profile",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/solution-profile/data-lakehouse-powering-trusted-ai-analytics-at-scale.pdf",
       "type": "Solution Profile",
@@ -4787,7 +4875,7 @@
       "issueType": ""
     },
     {
-      "id": "hitachi-enables-real-time-analytics-and-data-lake-platform-for-manufacturing-customer-stor-107",
+      "id": "hitachi-enables-real-time-analytics-and-data-lake-platform-for-manufacturing-customer-stor-109",
       "title": "Hitachi Enables Real Time Analytics and Data Lake Platform for Manufacturing | Customer Story",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/customer-story/hitachi-enables-real-time-analytics-data-lake-platform-manufacturing.pdf",
       "type": "Customer Story",
@@ -4831,7 +4919,7 @@
       "issueType": ""
     },
     {
-      "id": "hitachi-everflex-multivendor-infrastructure-management-solution-profile-108",
+      "id": "hitachi-everflex-multivendor-infrastructure-management-solution-profile-110",
       "title": "Hitachi EverFlex Multivendor Infrastructure Management | Solution Profile",
       "url": "https://www.hitachivantara.com/en-us/pdfviewer/solution-profile/multivendor-model-solution-profile",
       "type": "Solution Profile",
@@ -4875,7 +4963,7 @@
       "issueType": ""
     },
     {
-      "id": "hitachi-everflex-one-of-the-highest-rated-vendors-by-it-professionals-on-gartner-peer-insi-109",
+      "id": "hitachi-everflex-one-of-the-highest-rated-vendors-by-it-professionals-on-gartner-peer-insi-111",
       "title": "Hitachi EverFlex One of the Highest Rated Vendors by IT Professionals on Gartner Peer Insights | Infographic",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/infographic/highest-rated-vendors-on-gartner-peer-insights.pdf",
       "type": "Infographic",
@@ -4919,7 +5007,7 @@
       "issueType": ""
     },
     {
-      "id": "hitachi-everflex-sla-guarantees-reference-architecture-110",
+      "id": "hitachi-everflex-sla-guarantees-reference-architecture-112",
       "title": "Hitachi EverFlex SLA Guarantees | Reference Architecture",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/specifications/everflex-sla-guarantees-reference-guide.pdf",
       "type": "Reference Architecture",
@@ -4968,7 +5056,7 @@
       "issueType": ""
     },
     {
-      "id": "hitachi-everflex-success-stories-how-six-organizations-modernized-without-owning-the-risk--111",
+      "id": "hitachi-everflex-success-stories-how-six-organizations-modernized-without-owning-the-risk--113",
       "title": "Hitachi EverFlex Success Stories - How Six Organizations Modernized Without Owning the Risk | eBook",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/ebook/hitachi-everflex-success-stories-ebook.pdf",
       "type": "eBook",
@@ -5012,7 +5100,7 @@
       "issueType": ""
     },
     {
-      "id": "hitachi-hmax-and-hitachi-iq-for-life-sciences-datasheet-112",
+      "id": "hitachi-hmax-and-hitachi-iq-for-life-sciences-datasheet-114",
       "title": "Hitachi HMAX and Hitachi iQ for Life Sciences | Datasheet",
       "url": null,
       "type": "Datasheet",
@@ -5056,7 +5144,7 @@
       "issueType": ""
     },
     {
-      "id": "hitachi-hmax-and-hitachi-iq-for-mining-datasheet-113",
+      "id": "hitachi-hmax-and-hitachi-iq-for-mining-datasheet-115",
       "title": "Hitachi HMAX and Hitachi iQ for Mining | Datasheet",
       "url": null,
       "type": "Datasheet",
@@ -5100,7 +5188,7 @@
       "issueType": ""
     },
     {
-      "id": "hitachi-hmax-and-hitachi-iq-for-power-grids-datasheet-114",
+      "id": "hitachi-hmax-and-hitachi-iq-for-power-grids-datasheet-116",
       "title": "Hitachi HMAX and Hitachi iQ for Power Grids | Datasheet",
       "url": null,
       "type": "Datasheet",
@@ -5144,7 +5232,7 @@
       "issueType": ""
     },
     {
-      "id": "hitachi-integrated-systems-solution-with-microsoft-sql-server-reference-architecture-115",
+      "id": "hitachi-integrated-systems-solution-with-microsoft-sql-server-reference-architecture-117",
       "title": "Hitachi Integrated Systems Solution with Microsoft SQL Server | Reference Architecture",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/architecture-guide/integrated-systems-solution-with-microsoft-sql-server-reference.pdf",
       "type": "Reference Architecture",
@@ -5188,7 +5276,7 @@
       "issueType": ""
     },
     {
-      "id": "hitachi-iq-m-series-solution-profile-116",
+      "id": "hitachi-iq-m-series-solution-profile-118",
       "title": "Hitachi iQ M Series | Solution Profile",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/solution-profile/iq-m-series-product-brief.pdf",
       "type": "Solution Profile",
@@ -5237,7 +5325,7 @@
       "issueType": ""
     },
     {
-      "id": "hitachi-iq-studio-solution-profile-117",
+      "id": "hitachi-iq-studio-solution-profile-119",
       "title": "Hitachi iQ Studio | Solution Profile",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/solution-profile/iq-ai-solution-suite-tailored-industry-needs-ideal-organizations-investing-in-ai-ml-workloads.pdf",
       "type": "Solution Profile",
@@ -5286,7 +5374,7 @@
       "issueType": "; 24+ Months Old"
     },
     {
-      "id": "hitachi-iq-with-nvidia-hgx-reference-architecture-118",
+      "id": "hitachi-iq-with-nvidia-hgx-reference-architecture-120",
       "title": "Hitachi iQ with NVIDIA HGX | Reference Architecture",
       "url": "https://www.hitachivantara.com/en-us/gated-forms/iq-with-hgx-h100-powered-with-hcsf-hcp",
       "type": "Reference Architecture",
@@ -5335,7 +5423,7 @@
       "issueType": "; 24+ Months Old"
     },
     {
-      "id": "hitachi-mainframe-cyber-resiliency-solution-whitepaper-119",
+      "id": "hitachi-mainframe-cyber-resiliency-solution-whitepaper-121",
       "title": "Hitachi Mainframe Cyber Resiliency Solution | Whitepaper",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/white-paper/mainframe-cyber-resiliency-solution-whitepaper.pdf",
       "type": "Whitepaper",
@@ -5384,7 +5472,7 @@
       "issueType": ""
     },
     {
-      "id": "hitachi-storage-and-hitachi-integrated-systems-solutions-in-vmware-vsphere-environments-re-120",
+      "id": "hitachi-storage-and-hitachi-integrated-systems-solutions-in-vmware-vsphere-environments-re-122",
       "title": "Hitachi Storage and Hitachi Integrated Systems Solutions in VMware vSphere Environments | Reference Architecture",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/architecture-guide/optimize-storage-compute-platforms-in-vmware-vsphere-environments-best-practices-guide.pdf",
       "type": "Reference Architecture",
@@ -5433,7 +5521,7 @@
       "issueType": ""
     },
     {
-      "id": "hitachi-vantara-modern-lakehouse-for-ai-video-121",
+      "id": "hitachi-vantara-modern-lakehouse-for-ai-video-123",
       "title": "Hitachi Vantara - Modern Lakehouse for AI | Video",
       "url": "https://www.hitachivantara.com/en-us/resources.html#vid=6376066120112",
       "type": "Video",
@@ -5477,7 +5565,7 @@
       "issueType": ""
     },
     {
-      "id": "the-guide-to-cyber-operational-resilience-blog-122",
+      "id": "the-guide-to-cyber-operational-resilience-blog-124",
       "title": "The Guide to Cyber & Operational Resilience | Blog",
       "url": null,
       "type": "Blog",
@@ -5521,7 +5609,7 @@
       "issueType": ""
     },
     {
-      "id": "hitachi-vantara-and-veeam-for-cyber-resilience-whitepaper-123",
+      "id": "hitachi-vantara-and-veeam-for-cyber-resilience-whitepaper-125",
       "title": "Hitachi Vantara and Veeam for Cyber Resilience | Whitepaper",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/white-paper/hitachi-vantara-and-veeam-for-cyber-resilience.pdf",
       "type": "Whitepaper",
@@ -5565,7 +5653,7 @@
       "issueType": ""
     },
     {
-      "id": "hitachi-vantara-corporate-narrative-resource-124",
+      "id": "hitachi-vantara-corporate-narrative-resource-126",
       "title": "Hitachi Vantara Corporate Narrative | Resource",
       "url": null,
       "type": "Resource",
@@ -5576,8 +5664,8 @@
       "audience": "Enterprise, Midmarket",
       "status": "In Production",
       "region": "Global",
-      "publishDate": "2026-11-30",
-      "publishDateDisplay": "Nov 30, 2026",
+      "publishDate": "2026-12-31",
+      "publishDateDisplay": "Dec 31, 2026",
       "partnerUse": false,
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
@@ -5595,7 +5683,7 @@
       "ownerIndividual": "Lena Valenty",
       "publishedByVendor": "Hitachi Vantara",
       "notes": "",
-      "actionRequired": "Update status or revise publish date",
+      "actionRequired": "",
       "abstract": "",
       "webinarImage": null,
       "approvedNewsImageUrl": null,
@@ -5606,10 +5694,10 @@
       "partnerCampaignLink": null,
       "fiscalYear": "FY27",
       "fiscalQuarter": "Q3",
-      "issueType": "Overdue"
+      "issueType": ""
     },
     {
-      "id": "hitachi-vantara-flexible-consumption-and-financing-solutions-solution-profile-125",
+      "id": "hitachi-vantara-flexible-consumption-and-financing-solutions-solution-profile-127",
       "title": "Hitachi Vantara Flexible Consumption and Financing Solutions | Solution Profile",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/solution-profile/flexible-consumption-financial-solutions.pdf",
       "type": "Solution Profile",
@@ -5653,7 +5741,7 @@
       "issueType": ""
     },
     {
-      "id": "hitachi-vantara-named-primary-storage-leader-gigaom-radar-2025-analyst-report-analyst-repo-126",
+      "id": "hitachi-vantara-named-primary-storage-leader-gigaom-radar-2025-analyst-report-analyst-repo-128",
       "title": "Hitachi Vantara Named Primary Storage Leader | GigaOm Radar 2025 Analyst Report | Analyst Report",
       "url": "https://www.hitachivantara.com/en-us/gated-forms/gigaom-radar-for-primary-storage-2025",
       "type": "Analyst Report",
@@ -5706,7 +5794,7 @@
       "issueType": ""
     },
     {
-      "id": "hitachi-vantara-product-overview-resource-127",
+      "id": "hitachi-vantara-product-overview-resource-129",
       "title": "Hitachi Vantara Product Overview | Resource",
       "url": null,
       "type": "Resource",
@@ -5717,8 +5805,8 @@
       "audience": "Enterprise, Midmarket",
       "status": "In Production",
       "region": "Global",
-      "publishDate": "2026-11-30",
-      "publishDateDisplay": "Nov 30, 2026",
+      "publishDate": "2026-12-30",
+      "publishDateDisplay": "Dec 30, 2026",
       "partnerUse": false,
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
@@ -5736,7 +5824,7 @@
       "ownerIndividual": "Nick Howell",
       "publishedByVendor": "Hitachi Vantara",
       "notes": "",
-      "actionRequired": "Update status or revise publish date",
+      "actionRequired": "",
       "abstract": "",
       "webinarImage": null,
       "approvedNewsImageUrl": null,
@@ -5747,10 +5835,10 @@
       "partnerCampaignLink": null,
       "fiscalYear": "FY27",
       "fiscalQuarter": "Q3",
-      "issueType": "Overdue"
+      "issueType": ""
     },
     {
-      "id": "hitachi-vantara-virtual-storage-platform-one-object-vsp-one-object-datasheet-128",
+      "id": "hitachi-vantara-virtual-storage-platform-one-object-vsp-one-object-datasheet-130",
       "title": "Hitachi Vantara Virtual Storage Platform One Object (VSP One Object) | Datasheet",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/datasheet/vsp-one-object.pdf",
       "type": "Datasheet",
@@ -5799,7 +5887,7 @@
       "issueType": ""
     },
     {
-      "id": "hitachi-vantara-ransomware-detection-powered-by-cybersense-datasheet-129",
+      "id": "hitachi-vantara-ransomware-detection-powered-by-cybersense-datasheet-131",
       "title": "Hitachi Vantara: Ransomware Detection Powered by CyberSense\u00ae | Datasheet",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/datasheet/hitachi-vantara-ransomware-detection-powered-by-cybersense.pdf",
       "type": "Datasheet",
@@ -5848,7 +5936,7 @@
       "issueType": ""
     },
     {
-      "id": "hitachi-integrated-systems-pdf-datasheet-130",
+      "id": "hitachi-integrated-systems-pdf-datasheet-132",
       "title": "hitachi-integrated-systems.pdf | Datasheet",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/datasheet/hitachi-integrated-systems.pdf",
       "type": "Datasheet",
@@ -5892,7 +5980,7 @@
       "issueType": ""
     },
     {
-      "id": "hmax-and-iq-solutions-for-mining-and-mineral-exploration-solution-profile-131",
+      "id": "hmax-and-iq-solutions-for-mining-and-mineral-exploration-solution-profile-133",
       "title": "HMAX and iQ Solutions for Mining and Mineral Exploration | Solution Profile",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/solution-profile/hmax-iq-solutions-for-mining-mineral-exploration.pdf",
       "type": "Solution Profile",
@@ -5936,7 +6024,7 @@
       "issueType": ""
     },
     {
-      "id": "how-hitachi-block-storage-delivers-eight-nines-availability-whitepaper-132",
+      "id": "how-hitachi-block-storage-delivers-eight-nines-availability-whitepaper-134",
       "title": "How Hitachi Block Storage Delivers Eight Nines Availability | Whitepaper",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/white-paper/how-block-storage-delivers-eight-nines-availability.pdf",
       "type": "Whitepaper",
@@ -5989,7 +6077,7 @@
       "issueType": ""
     },
     {
-      "id": "how-pakistan-s-financial-backbone-is-using-ai-to-strengthen-banking-resilience-at-national-133",
+      "id": "how-pakistan-s-financial-backbone-is-using-ai-to-strengthen-banking-resilience-at-national-135",
       "title": "How Pakistan's Financial Backbone Is Using AI to Strengthen Banking Resilience at National Scale | Blog",
       "url": "https://www.hitachivantara.com/en-us/blog/how-pakistans-financial-backbone-is-using-ai-to-strengthen-resilience",
       "type": "Blog",
@@ -6033,7 +6121,7 @@
       "issueType": ""
     },
     {
-      "id": "how-to-avoid-the-hidden-costs-of-slow-it-infrastructure-deployments-blog-134",
+      "id": "how-to-avoid-the-hidden-costs-of-slow-it-infrastructure-deployments-blog-136",
       "title": "How to Avoid the Hidden Costs of Slow IT Infrastructure Deployments\" | Blog",
       "url": "https://www.hitachivantara.com/en-us/blog/how-to-avoid-the-hidden-costs-of-slow-it-infrastructure-deployments",
       "type": "Blog",
@@ -6077,7 +6165,7 @@
       "issueType": ""
     },
     {
-      "id": "how-to-inject-agility-into-your-infrastructure-ebook-ebook-135",
+      "id": "how-to-inject-agility-into-your-infrastructure-ebook-ebook-137",
       "title": "How to Inject agility into your infrastructure eBook | eBook",
       "url": "https://www.hitachivantara.com/en-us/gated-forms/inject-agility-into-your-infrastructure",
       "type": "eBook",
@@ -6126,7 +6214,7 @@
       "issueType": ""
     },
     {
-      "id": "hybrid-cloud-2-0-evolution-modernization-whitepaper-136",
+      "id": "hybrid-cloud-2-0-evolution-modernization-whitepaper-138",
       "title": "Hybrid Cloud 2.0:  Evolution & Modernization | Whitepaper",
       "url": "https://www.hitachivantara.com/en-us/pdf/white-paper/hybrid-cloud-evolution-modernization.pdf",
       "type": "Whitepaper",
@@ -6175,7 +6263,7 @@
       "issueType": "; 24+ Months Old"
     },
     {
-      "id": "hybrid-cloud-buyer-s-guide-ebook-ebook-137",
+      "id": "hybrid-cloud-buyer-s-guide-ebook-ebook-139",
       "title": "Hybrid Cloud Buyer's Guide eBook | eBook",
       "url": "https://www.hitachivantara.com/en-us/pdf/ebook/hybrid-cloud-buyers-guide.pdf",
       "type": "eBook",
@@ -6228,7 +6316,7 @@
       "issueType": ""
     },
     {
-      "id": "hybrid-cloud-storage-for-native-amazon-s3-workloads-solution-profile-138",
+      "id": "hybrid-cloud-storage-for-native-amazon-s3-workloads-solution-profile-140",
       "title": "Hybrid Cloud Storage for Native Amazon S3 Workloads | Solution Profile",
       "url": "https://www.hitachivantara.com/en-us/pdf/solution-profile/hybrid-cloud-storage-with-content-platform-solution-profile.pdf",
       "type": "Solution Profile",
@@ -6272,7 +6360,7 @@
       "issueType": ""
     },
     {
-      "id": "hv-idc-equinix-sovereign-cyber-resilience-launch-webinar-webinar-139",
+      "id": "hv-idc-equinix-sovereign-cyber-resilience-launch-webinar-webinar-141",
       "title": "HV / IDC / Equinix Sovereign Cyber Resilience Launch Webinar | Webinar",
       "url": null,
       "type": "Webinar",
@@ -6316,7 +6404,7 @@
       "issueType": ""
     },
     {
-      "id": "idc-marketscape-worldwide-private-ai-infrastructure-systems-analyst-report-140",
+      "id": "idc-marketscape-worldwide-private-ai-infrastructure-systems-analyst-report-142",
       "title": "IDC Marketscape - Worldwide Private AI Infrastructure Systems | Analyst Report",
       "url": null,
       "type": "Analyst Report",
@@ -6360,7 +6448,7 @@
       "issueType": ""
     },
     {
-      "id": "idc-spotlight-report-cyber-resilience-analyst-report-141",
+      "id": "idc-spotlight-report-cyber-resilience-analyst-report-143",
       "title": "IDC Spotlight Report - Cyber Resilience | Analyst Report",
       "url": null,
       "type": "Analyst Report",
@@ -6404,7 +6492,7 @@
       "issueType": ""
     },
     {
-      "id": "idc-dora-mandates-financial-firms-shift-to-cyber-resilience-analyst-report-142",
+      "id": "idc-dora-mandates-financial-firms-shift-to-cyber-resilience-analyst-report-144",
       "title": "IDC: DORA Mandates Financial Firms Shift to Cyber Resilience | Analyst Report",
       "url": "https://www.hitachivantara.com/en-us/gated-forms/idc-dora-mandates-financial-firms-shift-to-cyber-resilience",
       "type": "Analyst Report",
@@ -6448,7 +6536,7 @@
       "issueType": ""
     },
     {
-      "id": "influencer-fireside-chat-webinar-143",
+      "id": "influencer-fireside-chat-webinar-145",
       "title": "Influencer Fireside chat | Webinar",
       "url": null,
       "type": "Webinar",
@@ -6478,7 +6566,7 @@
       "ownerIndividual": "Sakina Peshawarwala",
       "publishedByVendor": "",
       "notes": "",
-      "actionRequired": "",
+      "actionRequired": "Update status or revise publish date",
       "abstract": "",
       "webinarImage": null,
       "approvedNewsImageUrl": null,
@@ -6489,10 +6577,10 @@
       "partnerCampaignLink": null,
       "fiscalYear": "FY27",
       "fiscalQuarter": "Q3",
-      "issueType": ""
+      "issueType": "Overdue"
     },
     {
-      "id": "infrastructure-modernization-maturity-scorecard-assessment-144",
+      "id": "infrastructure-modernization-maturity-scorecard-assessment-146",
       "title": "Infrastructure Modernization Maturity Scorecard | Assessment",
       "url": null,
       "type": "Assessment",
@@ -6536,7 +6624,7 @@
       "issueType": ""
     },
     {
-      "id": "is-object-storage-the-new-ai-foundation-webinar-145",
+      "id": "is-object-storage-the-new-ai-foundation-webinar-147",
       "title": "Is Object Storage the New AI Foundation? | Webinar",
       "url": "https://www.brighttalk.com/webcast/12821/665302?bt_tok=%7b%7blead_id%7d%7d&utm_source=HitachiVantara&utm_medium=brighttalk&utm_campaign=665302",
       "type": "Webinar",
@@ -6589,7 +6677,7 @@
       "issueType": ""
     },
     {
-      "id": "isle-of-wight-nhs-digitalizing-pathology-storage-customer-story-146",
+      "id": "isle-of-wight-nhs-digitalizing-pathology-storage-customer-story-148",
       "title": "Isle of Wight NHS: Digitalizing Pathology Storage | Customer Story",
       "url": "https://www.hitachivantara.com/en-us/company/customer-stories/isle-of-wight-nhs-trust-case-study",
       "type": "Customer Story",
@@ -6633,7 +6721,7 @@
       "issueType": ""
     },
     {
-      "id": "kbc-group-and-k-h-bank-improve-business-critical-data-resilience-recovery-customer-story-147",
+      "id": "kbc-group-and-k-h-bank-improve-business-critical-data-resilience-recovery-customer-story-149",
       "title": "KBC Group and K&H Bank: Improve Business-Critical Data Resilience & Recovery | Customer Story",
       "url": "https://www.hitachivantara.com/en-us/company/customer-stories/kbc-group-customer-story",
       "type": "Customer Story",
@@ -6677,7 +6765,7 @@
       "issueType": ""
     },
     {
-      "id": "keeping-the-lights-on-or-funding-innovation-whitepaper-148",
+      "id": "keeping-the-lights-on-or-funding-innovation-whitepaper-150",
       "title": "Keeping the lights on or funding innovation | Whitepaper",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/white-paper/turn-storage-costs-into-innovation-funding.pdf",
       "type": "Whitepaper",
@@ -6721,7 +6809,7 @@
       "issueType": ""
     },
     {
-      "id": "la-molisana-supporting-ambitious-growth-plans-with-scalable-secure-and-sustainable-hitachi-149",
+      "id": "la-molisana-supporting-ambitious-growth-plans-with-scalable-secure-and-sustainable-hitachi-151",
       "title": "La Molisana: Supporting Ambitious Growth Plans with Scalable, Secure and Sustainable Hitachi VSP One Block | Customer Story",
       "url": "https://www.hitachivantara.com/en-us/company/customer-stories/la-molisana-case-study",
       "type": "Customer Story",
@@ -6765,7 +6853,7 @@
       "issueType": ""
     },
     {
-      "id": "lakehouse-logic-why-object-storage-is-the-new-analytics-engine-blog-150",
+      "id": "lakehouse-logic-why-object-storage-is-the-new-analytics-engine-blog-152",
       "title": "Lakehouse Logic: Why Object Storage is the New Analytics Engine | Blog",
       "url": "https://www.hitachivantara.com/en-us/blog/lakehouse-logic-why-object-storage-is-new-analytics-engine",
       "type": "Blog",
@@ -6809,7 +6897,7 @@
       "issueType": ""
     },
     {
-      "id": "large-utility-company-protect-key-systems-and-disarm-ransomware-risks-customer-story-151",
+      "id": "large-utility-company-protect-key-systems-and-disarm-ransomware-risks-customer-story-153",
       "title": "Large Utility Company: Protect Key Systems and Disarm Ransomware Risks | Customer Story",
       "url": "https://www.hitachivantara.com/en-us/company/customer-stories/large-utility-company-case-study",
       "type": "Customer Story",
@@ -6858,7 +6946,7 @@
       "issueType": ""
     },
     {
-      "id": "mainframe-validation-proof-points-ebook-152",
+      "id": "mainframe-validation-proof-points-ebook-154",
       "title": "Mainframe Validation Proof Points | eBook",
       "url": null,
       "type": "eBook",
@@ -6869,8 +6957,8 @@
       "audience": "Enterprise, Midmarket",
       "status": "In Production",
       "region": "AMER",
-      "publishDate": "2026-11-30",
-      "publishDateDisplay": "Nov 30, 2026",
+      "publishDate": "2026-12-11",
+      "publishDateDisplay": "Dec 11, 2026",
       "partnerUse": true,
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
@@ -6888,7 +6976,7 @@
       "ownerIndividual": "Sakina Peshawarwala",
       "publishedByVendor": "",
       "notes": "",
-      "actionRequired": "Update status or revise publish date",
+      "actionRequired": "",
       "abstract": "",
       "webinarImage": null,
       "approvedNewsImageUrl": null,
@@ -6899,10 +6987,10 @@
       "partnerCampaignLink": null,
       "fiscalYear": "FY27",
       "fiscalQuarter": "Q3",
-      "issueType": "Overdue"
+      "issueType": ""
     },
     {
-      "id": "malayala-manorama-delivering-24-7-availability-for-24-hour-news-customer-story-153",
+      "id": "malayala-manorama-delivering-24-7-availability-for-24-hour-news-customer-story-155",
       "title": "Malayala Manorama: Delivering 24/7 Availability for 24-Hour News | Customer Story",
       "url": "https://www.hitachivantara.com/en-us/company/customer-stories/malayala-manorama-customer-story",
       "type": "Customer Story",
@@ -6946,7 +7034,7 @@
       "issueType": ""
     },
     {
-      "id": "mission-critical-guarantees-and-slas-new-solution-profile-154",
+      "id": "mission-critical-guarantees-and-slas-new-solution-profile-156",
       "title": "Mission Critical Guarantees and SLAs (new) | Solution Profile",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/solution-profile/mission-critical-guarantees-and-slas.pdf",
       "type": "Solution Profile",
@@ -6990,7 +7078,7 @@
       "issueType": ""
     },
     {
-      "id": "mission-critical-cyber-recovery-solution-profile-155",
+      "id": "mission-critical-cyber-recovery-solution-profile-157",
       "title": "Mission-Critical Cyber Recovery | Solution Profile",
       "url": null,
       "type": "Solution Profile",
@@ -7001,8 +7089,8 @@
       "audience": "Enterprise, Midmarket",
       "status": "In Production",
       "region": "Global",
-      "publishDate": "2026-11-30",
-      "publishDateDisplay": "Nov 30, 2026",
+      "publishDate": "2027-01-31",
+      "publishDateDisplay": "Jan 31, 2027",
       "partnerUse": true,
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
@@ -7020,7 +7108,7 @@
       "ownerIndividual": "Macey Jones",
       "publishedByVendor": "Hitachi Vantara",
       "notes": "\u26a0\ufe0f POTENTIAL DUPLICATE \u2014 Review with \"Mission-Critical Cyber Recovery\" (Type: Demo / Assessment / Tool / Offer). @stephanie.thompson@hitachivantara.com @sulochna.khokhrai@hitachivantara.com \u2014 Flagged by Smart Assist 10/1/2026.",
-      "actionRequired": "Update status or revise publish date",
+      "actionRequired": "",
       "abstract": "",
       "webinarImage": null,
       "approvedNewsImageUrl": null,
@@ -7030,11 +7118,11 @@
       "marketoOutboundImage": null,
       "partnerCampaignLink": null,
       "fiscalYear": "FY27",
-      "fiscalQuarter": "Q3",
-      "issueType": "Overdue"
+      "fiscalQuarter": "Q4",
+      "issueType": ""
     },
     {
-      "id": "mit-tech-review-adapting-to-new-threats-with-proactive-cyber-risk-management-analyst-repor-156",
+      "id": "mit-tech-review-adapting-to-new-threats-with-proactive-cyber-risk-management-analyst-repor-158",
       "title": "MIT Tech Review: Adapting to New Threats with Proactive Cyber Risk Management | Analyst Report",
       "url": "https://www.hitachivantara.com/en-us/gated-forms/adapting-to-new-threats-with-proactive-risk-management",
       "type": "Analyst Report",
@@ -7083,7 +7171,7 @@
       "issueType": ""
     },
     {
-      "id": "mit-tech-review-the-rise-of-the-data-platform-for-hybrid-cloud-analyst-report-157",
+      "id": "mit-tech-review-the-rise-of-the-data-platform-for-hybrid-cloud-analyst-report-159",
       "title": "MIT Tech Review: The Rise of the Data Platform for Hybrid Cloud | Analyst Report",
       "url": "https://www.hitachivantara.com/en-us/gated-forms/mit-tech-review-rise-of-data-platform-hybrid-cloud",
       "type": "Analyst Report",
@@ -7132,7 +7220,7 @@
       "issueType": "; Expired/Update"
     },
     {
-      "id": "mit-technology-review-ai-based-data-analytics-enable-business-insight-analyst-report-158",
+      "id": "mit-technology-review-ai-based-data-analytics-enable-business-insight-analyst-report-160",
       "title": "MIT Technology Review: AI-based data analytics enable business insight | Analyst Report",
       "url": "https://www.hitachivantara.com/en-us/gated-forms/ai-based-data-analytics-enable-business-insight",
       "type": "Analyst Report",
@@ -7176,7 +7264,7 @@
       "issueType": "; 24+ Months Old"
     },
     {
-      "id": "modernize-data-lakehouse-environments-with-vsp-one-object-storage-solution-profile-159",
+      "id": "modernize-data-lakehouse-environments-with-vsp-one-object-storage-solution-profile-161",
       "title": "Modernize Data Lakehouse Environments With VSP One Object Storage | Solution Profile",
       "url": "https://www.hitachivantara.com/en-us/pdf/solution-profile/vsp-one-object-data-lakehouse.pdf",
       "type": "Solution Profile",
@@ -7225,7 +7313,7 @@
       "issueType": ""
     },
     {
-      "id": "modernize-it-with-hitachi-vsp-one-midrange-block-storage-160",
+      "id": "modernize-it-with-hitachi-vsp-one-midrange-block-storage-162",
       "title": "Modernize IT with Hitachi VSP One Midrange Block Storage",
       "url": "https://www.brighttalk.com/webcast/12821/667466",
       "type": "Webinar",
@@ -7269,7 +7357,7 @@
       "issueType": ""
     },
     {
-      "id": "modernize-storage-with-storage-as-a-service-solution-profile-161",
+      "id": "modernize-storage-with-storage-as-a-service-solution-profile-163",
       "title": "Modernize Storage With  Storage as a Service | Solution Profile",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/solution-profile/storage-as-a-service-solution-profile.pdf",
       "type": "Solution Profile",
@@ -7313,7 +7401,7 @@
       "issueType": ""
     },
     {
-      "id": "modernize-your-data-lakehouse-with-object-storage-trends-tech-and-the-road-ahead-webinar-162",
+      "id": "modernize-your-data-lakehouse-with-object-storage-trends-tech-and-the-road-ahead-webinar-164",
       "title": "Modernize your Data Lakehouse with Object Storage - Trends, Tech, and the Road Ahead | Webinar",
       "url": "https://www.brighttalk.com/webcast/12821/647941",
       "type": "Webinar",
@@ -7370,7 +7458,7 @@
       "issueType": ""
     },
     {
-      "id": "modernize-your-environment-with-vsp-one-object-solution-profile-163",
+      "id": "modernize-your-environment-with-vsp-one-object-solution-profile-165",
       "title": "Modernize your environment with VSP One Object | Solution Profile",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/solution-profile/virtual-storage-platform-one-object-solution-profile.pdf",
       "type": "Solution Profile",
@@ -7419,7 +7507,7 @@
       "issueType": "; Expired/Update"
     },
     {
-      "id": "modernizing-data-protection-with-hitachi-and-commvault-infographic-164",
+      "id": "modernizing-data-protection-with-hitachi-and-commvault-infographic-166",
       "title": "Modernizing Data Protection With Hitachi and Commvault | Infographic",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/infographic/modernizing-data-protection-hitachi-and-commvault.pdf",
       "type": "Infographic",
@@ -7463,7 +7551,7 @@
       "issueType": ""
     },
     {
-      "id": "navigating-complexity-and-cost-with-hitachi-everflex-whitepaper-165",
+      "id": "navigating-complexity-and-cost-with-hitachi-everflex-whitepaper-167",
       "title": "Navigating Complexity and Cost With Hitachi EverFlex | Whitepaper",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/white-paper/navigating-complexity-and-cost-with-hitachi-everflex.pdf",
       "type": "Whitepaper",
@@ -7507,7 +7595,7 @@
       "issueType": "; 24+ Months Old"
     },
     {
-      "id": "nvidia-cloud-partner-hitachi-iq-reference-architecture-166",
+      "id": "nvidia-cloud-partner-hitachi-iq-reference-architecture-168",
       "title": "NVIDIA Cloud Partner: Hitachi iQ | Reference Architecture",
       "url": "https://docs.hitachivantara.com/v/u/en-us/mk-sl-324/latest",
       "type": "Reference Architecture",
@@ -7551,7 +7639,7 @@
       "issueType": "; 24+ Months Old"
     },
     {
-      "id": "omdia-the-five-new-essentials-for-data-storage-platforms-analyst-report-167",
+      "id": "omdia-the-five-new-essentials-for-data-storage-platforms-analyst-report-169",
       "title": "Omdia: The Five New Essentials for Data Storage Platforms | Analyst Report",
       "url": "https://www.hitachivantara.com/en-us/gated-forms/omdia-ebook-five-new-essentials-for-data-storage-platforms",
       "type": "Analyst Report",
@@ -7600,7 +7688,7 @@
       "issueType": ""
     },
     {
-      "id": "omdia-the-storage-modernization-imperative-analyst-report-168",
+      "id": "omdia-the-storage-modernization-imperative-analyst-report-170",
       "title": "Omdia: The Storage Modernization Imperative | Analyst Report",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/ebook/new-omdia-report-storage-ai-cyber-resilience.pdf",
       "type": "Analyst Report",
@@ -7644,7 +7732,7 @@
       "issueType": ""
     },
     {
-      "id": "omdia-what-modern-data-infrastructure-looks-like-in-the-ai-era-webinar-169",
+      "id": "omdia-what-modern-data-infrastructure-looks-like-in-the-ai-era-webinar-171",
       "title": "Omdia: What Modern Data Infrastructure Looks Like in the AI Era | Webinar",
       "url": "https://www.brighttalk.com/webcast/12821/675775",
       "type": "Webinar",
@@ -7693,7 +7781,7 @@
       "issueType": ""
     },
     {
-      "id": "on-premises-amazon-s3-tables-with-vsp-one-object-datasheet-170",
+      "id": "on-premises-amazon-s3-tables-with-vsp-one-object-datasheet-172",
       "title": "On-Premises Amazon S3 Tables with VSP One Object | Datasheet",
       "url": "https://docs.hitachivantara.com/api/khub/documents/3gy1qAHBg5xiEaPQYljiaw/content",
       "type": "Datasheet",
@@ -7737,7 +7825,7 @@
       "issueType": ""
     },
     {
-      "id": "overcoming-gaps-with-hybrid-cloud-ebook-171",
+      "id": "overcoming-gaps-with-hybrid-cloud-ebook-173",
       "title": "Overcoming Gaps with Hybrid Cloud | eBook",
       "url": null,
       "type": "eBook",
@@ -7748,8 +7836,8 @@
       "audience": "Enterprise, Midmarket",
       "status": "In Production",
       "region": "Global",
-      "publishDate": "2026-11-30",
-      "publishDateDisplay": "Nov 30, 2026",
+      "publishDate": "2027-01-31",
+      "publishDateDisplay": "Jan 31, 2027",
       "partnerUse": true,
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
@@ -7767,7 +7855,7 @@
       "ownerIndividual": "Nick Howell",
       "publishedByVendor": "Hitachi Vantara",
       "notes": "",
-      "actionRequired": "Update status or revise publish date",
+      "actionRequired": "",
       "abstract": "",
       "webinarImage": null,
       "approvedNewsImageUrl": null,
@@ -7777,11 +7865,11 @@
       "marketoOutboundImage": null,
       "partnerCampaignLink": null,
       "fiscalYear": "FY27",
-      "fiscalQuarter": "Q3",
-      "issueType": "Overdue"
+      "fiscalQuarter": "Q4",
+      "issueType": ""
     },
     {
-      "id": "pearkmarks-results-on-bhe-for-oracle-tbd-2h-analyst-report-172",
+      "id": "pearkmarks-results-on-bhe-for-oracle-tbd-2h-analyst-report-174",
       "title": "Pearkmarks Results on BHE for Oracle (TBD-2H) | Analyst Report",
       "url": null,
       "type": "Analyst Report",
@@ -7825,7 +7913,7 @@
       "issueType": ""
     },
     {
-      "id": "power-your-ai-future-on-a-foundation-of-trusted-modernized-data-solution-profile-173",
+      "id": "power-your-ai-future-on-a-foundation-of-trusted-modernized-data-solution-profile-175",
       "title": "Power Your AI Future on a Foundation of Trusted, Modernized Data | Solution Profile",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/solution-profile/modernize-data-for-ai-era.pdf",
       "type": "Solution Profile",
@@ -7874,7 +7962,7 @@
       "issueType": ""
     },
     {
-      "id": "powering-the-ai-factory-from-distributed-data-to-trusted-outcomes-webinar-174",
+      "id": "powering-the-ai-factory-from-distributed-data-to-trusted-outcomes-webinar-176",
       "title": "Powering the AI Factory: From Distributed Data to Trusted Outcomes | Webinar",
       "url": "https://www.brighttalk.com/webcast/12821/678465",
       "type": "Webinar",
@@ -7918,7 +8006,7 @@
       "issueType": ""
     },
     {
-      "id": "proof-beats-promises-mainframe-storage-buyer-s-guide-interactive-ebook-175",
+      "id": "proof-beats-promises-mainframe-storage-buyer-s-guide-interactive-ebook-177",
       "title": "Proof Beats Promises: Mainframe Storage Buyer's Guide | Interactive eBook",
       "url": "https://www.hitachivantara.com/en-us/featured/proof-beats-promises-mainframe-storage-buyers-guide",
       "type": "Interactive eBook",
@@ -7962,7 +8050,7 @@
       "issueType": ""
     },
     {
-      "id": "protect-smarter-recover-faster-your-guide-to-data-protection-as-a-service-ebook-176",
+      "id": "protect-smarter-recover-faster-your-guide-to-data-protection-as-a-service-ebook-178",
       "title": "Protect Smarter, Recover Faster: Your Guide to Data Protection as a Service | eBook",
       "url": "https://www.hitachivantara.com/en-us/gated-forms/protect-smarter-recover-faster-your-guide-to-data-protection-as-a-service",
       "type": "eBook",
@@ -8011,7 +8099,7 @@
       "issueType": ""
     },
     {
-      "id": "public-sector-agency-protecting-vital-hr-data-for-government-employees-customer-story-177",
+      "id": "public-sector-agency-protecting-vital-hr-data-for-government-employees-customer-story-179",
       "title": "Public-sector Agency: Protecting vital HR data for government employees | Customer Story",
       "url": "https://www.hitachivantara.com/en-us/company/customer-stories/public-sector-customer-story",
       "type": "Customer Story",
@@ -8055,7 +8143,7 @@
       "issueType": ""
     },
     {
-      "id": "rabobank-compliance-discovery-search-time-reduced-from-weeks-to-hours-customer-story-178",
+      "id": "rabobank-compliance-discovery-search-time-reduced-from-weeks-to-hours-customer-story-180",
       "title": "Rabobank: Compliance Discovery Search Time Reduced From Weeks to Hours | Customer Story",
       "url": "https://www.hitachivantara.com/en-us/company/customer-stories/rabobank-case-study",
       "type": "Customer Story",
@@ -8099,7 +8187,7 @@
       "issueType": ""
     },
     {
-      "id": "raiffeisen-informatik-enabling-rapid-cyber-recovery-for-critical-mainframe-environments-cu-179",
+      "id": "raiffeisen-informatik-enabling-rapid-cyber-recovery-for-critical-mainframe-environments-cu-181",
       "title": "Raiffeisen Informatik: Enabling Rapid Cyber Recovery for Critical Mainframe Environments | Customer Story",
       "url": "https://www.hitachivantara.com/en-us/company/customer-stories/raiffeisen-informatik-customer-story",
       "type": "Customer Story",
@@ -8143,7 +8231,7 @@
       "issueType": ""
     },
     {
-      "id": "raising-the-stakes-for-sustainable-ai-ready-infrastructure-blog-180",
+      "id": "raising-the-stakes-for-sustainable-ai-ready-infrastructure-blog-182",
       "title": "Raising the Stakes for Sustainable, AI-ready Infrastructure | Blog",
       "url": "https://www.hitachivantara.com/en-us/blog/raising-the-stakes-for-sustainable-ai-ready-infrastructure?b",
       "type": "Blog",
@@ -8187,7 +8275,7 @@
       "issueType": ""
     },
     {
-      "id": "real-time-redefined-rethinking-kafka-s-potential-blog-181",
+      "id": "real-time-redefined-rethinking-kafka-s-potential-blog-183",
       "title": "Real-Time Redefined: Rethinking Kafka\u2019s Potential | Blog",
       "url": "https://www.hitachivantara.com/en-us/blog/real-time-redefined-rethinking-kafka-potential",
       "type": "Blog",
@@ -8231,7 +8319,7 @@
       "issueType": ""
     },
     {
-      "id": "reclaim-data-sovereignty-for-the-ai-era-blog-182",
+      "id": "reclaim-data-sovereignty-for-the-ai-era-blog-184",
       "title": "Reclaim Data Sovereignty for the AI Era | Blog",
       "url": "https://www.hitachivantara.com/en-us/blog/reclaim-data-sovereignty-for-the-ai-era",
       "type": "Blog",
@@ -8275,7 +8363,7 @@
       "issueType": ""
     },
     {
-      "id": "remove-the-chaos-of-data-complexity-with-virtual-storage-platform-one-block-storage-for-mi-183",
+      "id": "remove-the-chaos-of-data-complexity-with-virtual-storage-platform-one-block-storage-for-mi-185",
       "title": "Remove the Chaos of Data Complexity With Virtual Storage Platform One Block Storage for Mid-sized Enterprises | Datasheet",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/datasheet/hitachi-virtual-storage-platform-one-block-datasheet.pdf",
       "type": "Datasheet",
@@ -8324,7 +8412,7 @@
       "issueType": ""
     },
     {
-      "id": "resilience-by-design-reducing-data-risk-downtime-and-regulatory-exposure-webinar-184",
+      "id": "resilience-by-design-reducing-data-risk-downtime-and-regulatory-exposure-webinar-186",
       "title": "Resilience by Design: Reducing Data Risk, Downtime, and Regulatory Exposure | Webinar",
       "url": "https://www.brighttalk.com/webcast/12821/650879?utm_source=brighttalk-portal&utm_medium=web&utm_content=hitachi+vantara+cyber&utm_term=search-result-33&utm_campaign=webcasts-search-results-feed&q=hitachi+vantara+cyber",
       "type": "Webinar",
@@ -8368,7 +8456,7 @@
       "issueType": ""
     },
     {
-      "id": "resilient-by-design-how-hitachi-vantara-vm2020-and-index-engines-deliver-faster-validated--185",
+      "id": "resilient-by-design-how-hitachi-vantara-vm2020-and-index-engines-deliver-faster-validated--187",
       "title": "Resilient by Design: How Hitachi Vantara, VM2020, and Index Engines Deliver Faster, Validated Ransomware Recovery | Webinar",
       "url": "https://www.brighttalk.com/webcast/12821/669090",
       "type": "Webinar",
@@ -8421,7 +8509,7 @@
       "issueType": ""
     },
     {
-      "id": "rice-university-customer-story-186",
+      "id": "rice-university-customer-story-188",
       "title": "Rice University | Customer Story",
       "url": null,
       "type": "Customer Story",
@@ -8465,7 +8553,7 @@
       "issueType": ""
     },
     {
-      "id": "rwth-aachen-university-consolidate-digital-backup-to-object-services-at-scale-and-boost-cy-187",
+      "id": "rwth-aachen-university-consolidate-digital-backup-to-object-services-at-scale-and-boost-cy-189",
       "title": "RWTH Aachen University: Consolidate Digital Backup to Object Services at Scale and Boost Cybersecurity | Customer Story",
       "url": "https://www.hitachivantara.com/en-us/company/customer-stories/rwth-aachen-university",
       "type": "Customer Story",
@@ -8509,7 +8597,7 @@
       "issueType": ""
     },
     {
-      "id": "sds-90-day-free-trial-offer-188",
+      "id": "sds-90-day-free-trial-offer-190",
       "title": "SDS 90-Day Free Trial | Offer",
       "url": "https://www.hitachivantara.com/en-us/gated-forms/free-trial-of-vsp-one-software-defined-storage",
       "type": "Offer",
@@ -8553,7 +8641,7 @@
       "issueType": ""
     },
     {
-      "id": "sds-tco-tool-calculator-189",
+      "id": "sds-tco-tool-calculator-191",
       "title": "SDS TCO tool | Calculator",
       "url": "https://tco.hitachivantara.com/",
       "type": "Calculator",
@@ -8597,7 +8685,7 @@
       "issueType": ""
     },
     {
-      "id": "secure-document-management-solutions-for-insurance-solution-profile-190",
+      "id": "secure-document-management-solutions-for-insurance-solution-profile-192",
       "title": "Secure Document Management Solutions for Insurance | Solution Profile",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/solution-profile/secure-document-management-solutions-insurance.pdf",
       "type": "Solution Profile",
@@ -8641,7 +8729,7 @@
       "issueType": ""
     },
     {
-      "id": "sfs-group-high-performance-private-cloud-customer-story-191",
+      "id": "sfs-group-high-performance-private-cloud-customer-story-193",
       "title": "SFS Group: High-Performance Private Cloud | Customer Story",
       "url": "https://www.hitachivantara.com/en-us/company/customer-stories/sfs-group-case-study",
       "type": "Customer Story",
@@ -8685,7 +8773,7 @@
       "issueType": ""
     },
     {
-      "id": "shared-nothing-architecture-for-ai-whitepaper-192",
+      "id": "shared-nothing-architecture-for-ai-whitepaper-194",
       "title": "Shared-Nothing Architecture for AI | Whitepaper",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/white-paper/shared-nothing-architecture-for-ai.pdf",
       "type": "Whitepaper",
@@ -8734,7 +8822,7 @@
       "issueType": ""
     },
     {
-      "id": "solve-the-six-data-storage-challenges-ebook-ebook-193",
+      "id": "solve-the-six-data-storage-challenges-ebook-ebook-195",
       "title": "Solve the Six Data Storage Challenges eBook | eBook",
       "url": "https://www.hitachivantara.com/en-us/gated-forms/solve-six-biggest-data-storage-challenges-ebook",
       "type": "eBook",
@@ -8787,7 +8875,7 @@
       "issueType": ""
     },
     {
-      "id": "southwest-power-pool-spp-partners-with-hitachi-to-develop-advanced-ai-solution-for-critica-194",
+      "id": "southwest-power-pool-spp-partners-with-hitachi-to-develop-advanced-ai-solution-for-critica-196",
       "title": "Southwest Power Pool (SPP): Partners with Hitachi to Develop Advanced AI Solution for Critical Power Transmission Reliability and Flexibility Challenges | Customer Story",
       "url": "https://www.hitachivantara.com/en-us/news/gl250605",
       "type": "Customer Story",
@@ -8831,7 +8919,7 @@
       "issueType": ""
     },
     {
-      "id": "staas-explainer-video-video-195",
+      "id": "staas-explainer-video-video-197",
       "title": "STaaS Explainer Video | Video",
       "url": "https://www.hitachivantara.com/en-us/resources.html#vid=6398568823112",
       "type": "Video",
@@ -8875,7 +8963,7 @@
       "issueType": ""
     },
     {
-      "id": "starcio-ai-infrastructure-debt-capacity-resiliency-and-modernization-strategies-webinar-196",
+      "id": "starcio-ai-infrastructure-debt-capacity-resiliency-and-modernization-strategies-webinar-198",
       "title": "StarCIO - AI Infrastructure Debt: Capacity, Resiliency, and Modernization Strategies | Webinar",
       "url": "https://www.hitachivantara.com/en-us/company/events-and-webinars?commid=678414",
       "type": "Webinar",
@@ -8919,7 +9007,7 @@
       "issueType": ""
     },
     {
-      "id": "state-of-data-infra-report-executive-blog-blog-197",
+      "id": "state-of-data-infra-report-executive-blog-blog-199",
       "title": "State of Data Infra Report Executive Blog | Blog",
       "url": null,
       "type": "Blog",
@@ -8963,7 +9051,7 @@
       "issueType": ""
     },
     {
-      "id": "state-of-data-infrastructure-global-report-2025-ebook-ebook-198",
+      "id": "state-of-data-infrastructure-global-report-2025-ebook-ebook-200",
       "title": "State of Data Infrastructure Global Report 2025 eBook | eBook",
       "url": "https://www.hitachivantara.com/en-us/gated-forms/state-of-data-2025",
       "type": "eBook",
@@ -9012,7 +9100,7 @@
       "issueType": ""
     },
     {
-      "id": "state-of-data-report-ebook-199",
+      "id": "state-of-data-report-ebook-201",
       "title": "State of Data Report | eBook",
       "url": null,
       "type": "eBook",
@@ -9056,7 +9144,7 @@
       "issueType": ""
     },
     {
-      "id": "storage-as-a-service-enterprise-storage-delivered-with-a-simple-subscription-top-10-200",
+      "id": "storage-as-a-service-enterprise-storage-delivered-with-a-simple-subscription-top-10-202",
       "title": "Storage as a Service Enterprise Storage Delivered With a Simple Subscription | Top 10",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/datasheet/staas-top-ten-reasons-why.pdf",
       "type": "Top 10",
@@ -9100,7 +9188,7 @@
       "issueType": ""
     },
     {
-      "id": "storage-as-a-service-modernization-made-simple-infographic-201",
+      "id": "storage-as-a-service-modernization-made-simple-infographic-203",
       "title": "Storage as a Service Modernization Made Simple | Infographic",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/infographic/staas-infographic.pdf",
       "type": "Infographic",
@@ -9144,7 +9232,7 @@
       "issueType": ""
     },
     {
-      "id": "storage-as-a-service-standard-enterprise-grade-storage-with-flexible-consumption-datasheet-202",
+      "id": "storage-as-a-service-standard-enterprise-grade-storage-with-flexible-consumption-datasheet-204",
       "title": "Storage as a Service Standard: Enterprise\u2011Grade  Storage With Flexible Consumption | Datasheet",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/datasheet/storage-as-a-service.pdf",
       "type": "Datasheet",
@@ -9188,7 +9276,7 @@
       "issueType": ""
     },
     {
-      "id": "supercharge-kafka-accelerate-real-time-innovation-at-scale-solution-profile-203",
+      "id": "supercharge-kafka-accelerate-real-time-innovation-at-scale-solution-profile-205",
       "title": "Supercharge Kafka:  Accelerate Real-Time Innovation at Scale | Solution Profile",
       "url": "https://www.hitachivantara.com/en-us/pdf/solution-profile/supercharge-kafka-accelerate-real-time-innovation-at-scale.pdf",
       "type": "Solution Profile",
@@ -9232,7 +9320,7 @@
       "issueType": ""
     },
     {
-      "id": "suva-supports-its-digitization-strategy-with-high-performance-innovative-storage-solutions-204",
+      "id": "suva-supports-its-digitization-strategy-with-high-performance-innovative-storage-solutions-206",
       "title": "Suva Supports Its Digitization Strategy With High-Performance, Innovative Storage Solutions",
       "url": "https://www.hitachivantara.com/en-us/company/customer-stories/suva-case-study",
       "type": "Customer Story",
@@ -9276,7 +9364,7 @@
       "issueType": ""
     },
     {
-      "id": "from-ai-factories-to-the-ai-industrial-cloud-the-data-foundation-comes-first-blog-205",
+      "id": "from-ai-factories-to-the-ai-industrial-cloud-the-data-foundation-comes-first-blog-207",
       "title": "From AI Factories to the AI Industrial Cloud, the Data Foundation Comes First | Blog",
       "url": "https://www.hitachivantara.com/en-us/blog/from-ai-factories-to-the-ai-industrial-cloud-the-data-foundation-comes-first",
       "type": "Blog",
@@ -9320,7 +9408,7 @@
       "issueType": ""
     },
     {
-      "id": "techniklotsen-boosting-business-agility-and-reducing-costs-with-future-proof-dynamic-infra-206",
+      "id": "techniklotsen-boosting-business-agility-and-reducing-costs-with-future-proof-dynamic-infra-208",
       "title": "Techniklotsen: Boosting Business Agility and Reducing Costs with Future-Proof, Dynamic Infrastructure as a Service | Customer Story",
       "url": "https://www.hitachivantara.com/en-us/company/customer-stories/techniklotsen-case-study",
       "type": "Customer Story",
@@ -9364,7 +9452,7 @@
       "issueType": ""
     },
     {
-      "id": "the-cio-balancing-act-business-continuity-and-ai-ambition-blog-207",
+      "id": "the-cio-balancing-act-business-continuity-and-ai-ambition-blog-209",
       "title": "The CIO Balancing Act: Business Continuity and AI Ambition | Blog",
       "url": "https://www.hitachivantara.com/en-us/blog/how-cios-can-manage-business-continuity-with-ai-ambitions",
       "type": "Blog",
@@ -9408,7 +9496,7 @@
       "issueType": ""
     },
     {
-      "id": "the-cost-of-good-vs-excellent-blog-208",
+      "id": "the-cost-of-good-vs-excellent-blog-210",
       "title": "The Cost of Good vs. Excellent | Blog",
       "url": "https://www.hitachivantara.com/en-us/blog/the-cost-of-good-versus-excellent",
       "type": "Blog",
@@ -9452,7 +9540,7 @@
       "issueType": ""
     },
     {
-      "id": "the-economics-of-modern-storage-infrastructure-lower-risk-faster-ai-value-better-roi-webin-209",
+      "id": "the-economics-of-modern-storage-infrastructure-lower-risk-faster-ai-value-better-roi-webin-211",
       "title": "The Economics of Modern Storage Infrastructure: Lower Risk, Faster AI Value, Better ROI | Webinar",
       "url": "https://www.brighttalk.com/webcast/12821/659254?bt_tok={{lead_id}}&utm_source=HitachiVantara&utm_medium=brighttalk&utm_campaign=659254",
       "type": "Webinar",
@@ -9505,7 +9593,7 @@
       "issueType": ""
     },
     {
-      "id": "the-future-of-hybrid-cloud-consumption-is-flexible-blog-210",
+      "id": "the-future-of-hybrid-cloud-consumption-is-flexible-blog-212",
       "title": "The Future of Hybrid Cloud Consumption is Flexible | Blog",
       "url": "https://www.hitachivantara.com/en-us/blog/drive-flexible-infrastructure-consumption-automation-orchestration-all-platform-savings-hybrid-cloud",
       "type": "Blog",
@@ -9554,7 +9642,7 @@
       "issueType": ""
     },
     {
-      "id": "the-future-of-vsp-one-object-video-211",
+      "id": "the-future-of-vsp-one-object-video-213",
       "title": "The Future of VSP One Object | Video",
       "url": "https://www.hitachivantara.com/en-us/resources.html#vid=6364399005112",
       "type": "Video",
@@ -9598,7 +9686,7 @@
       "issueType": ""
     },
     {
-      "id": "the-gap-between-ai-capable-and-ai-ready-blog-212",
+      "id": "the-gap-between-ai-capable-and-ai-ready-blog-214",
       "title": "The Gap Between AI-Capable and AI-Ready | Blog",
       "url": "https://www.hitachivantara.com/en-us/blog/gap-between-ai-capable-ai-ready",
       "type": "Blog",
@@ -9642,7 +9730,7 @@
       "issueType": ""
     },
     {
-      "id": "the-key-to-automating-cloud-storage-a-single-unified-platform-213",
+      "id": "the-key-to-automating-cloud-storage-a-single-unified-platform-215",
       "title": "The Key to Automating Cloud Storage? A Single, Unified Platform",
       "url": "https://www.hitachivantara.com/en-us/blog/key-to-automating-cloud-storage-single-unified-platform",
       "type": "Blog",
@@ -9691,7 +9779,7 @@
       "issueType": ""
     },
     {
-      "id": "the-new-requirements-for-mission-critical-storage-in-an-ai-driven-enterprise-blog-214",
+      "id": "the-new-requirements-for-mission-critical-storage-in-an-ai-driven-enterprise-blog-216",
       "title": "The New Requirements for Mission-Critical Storage in an AI-Driven Enterprise | Blog",
       "url": "https://www.hitachivantara.com/en-us/blog/the-new-requirements-for-mission-critical-storage-in-an-ai-driven-enterprise",
       "type": "Blog",
@@ -9735,7 +9823,7 @@
       "issueType": ""
     },
     {
-      "id": "the-power-of-distributed-infrastructure-and-storage-at-the-edge-blog-215",
+      "id": "the-power-of-distributed-infrastructure-and-storage-at-the-edge-blog-217",
       "title": "The Power of Distributed Infrastructure and Storage at the Edge | Blog",
       "url": "https://www.hitachivantara.com/en-us/blog/power-of-distributed-infrastructure-and-storage-at-the-edge",
       "type": "Blog",
@@ -9779,7 +9867,7 @@
       "issueType": ""
     },
     {
-      "id": "the-reason-behind-stalled-ai-projects-blog-216",
+      "id": "the-reason-behind-stalled-ai-projects-blog-218",
       "title": "The Reason Behind Stalled AI Projects | Blog",
       "url": "https://www.hitachivantara.com/en-us/blog/reason-behind-stalled-ai-projects",
       "type": "Blog",
@@ -9823,7 +9911,7 @@
       "issueType": ""
     },
     {
-      "id": "the-threats-we-see-the-risks-we-don-t-blog-217",
+      "id": "the-threats-we-see-the-risks-we-don-t-blog-219",
       "title": "The Threats We See. The Risks We Don\u2019t. | Blog",
       "url": "https://www.hitachivantara.com/en-us/blog/threats-we-see-risks-we-dont",
       "type": "Blog",
@@ -9867,7 +9955,7 @@
       "issueType": ""
     },
     {
-      "id": "the-total-economic-impact-of-virtual-storage-platform-one-analyst-report-218",
+      "id": "the-total-economic-impact-of-virtual-storage-platform-one-analyst-report-220",
       "title": "The Total Economic Impact of Virtual Storage Platform One | Analyst Report",
       "url": "https://www.hitachivantara.com/en-us/gated-forms/cost-savings-and-business-benefits-enabled-by-vsp-one",
       "type": "Analyst Report",
@@ -9916,7 +10004,7 @@
       "issueType": ""
     },
     {
-      "id": "thrive-in-an-ai-driven-future-ebook-ebook-219",
+      "id": "thrive-in-an-ai-driven-future-ebook-ebook-221",
       "title": "Thrive in an AI-Driven Future eBook | eBook",
       "url": "https://www.hitachivantara.com/en-us/pdfviewer/ebook/thrive-in-ai-driven-future-eBook",
       "type": "eBook",
@@ -9969,7 +10057,7 @@
       "issueType": ""
     },
     {
-      "id": "tier-1-launch-executive-blog-sunitha-pre-announcement-blog-220",
+      "id": "tier-1-launch-executive-blog-sunitha-pre-announcement-blog-222",
       "title": "Tier 1 Launch Executive Blog, Sunitha (Pre-announcement) | Blog",
       "url": null,
       "type": "Blog",
@@ -10013,7 +10101,7 @@
       "issueType": ""
     },
     {
-      "id": "tier-1-launch-midrange-refresh-webinar-221",
+      "id": "tier-1-launch-midrange-refresh-webinar-223",
       "title": "Tier 1 Launch: Midrange Refresh | Webinar",
       "url": null,
       "type": "Webinar",
@@ -10057,7 +10145,7 @@
       "issueType": ""
     },
     {
-      "id": "top-10-reasons-to-choose-hitachi-vantara-for-microsoft-sql-server-infrastructure-top-10-222",
+      "id": "top-10-reasons-to-choose-hitachi-vantara-for-microsoft-sql-server-infrastructure-top-10-224",
       "title": "Top 10 Reasons  To Choose  Hitachi Vantara  for Microsoft  SQL Server  Infrastructure | Top 10",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/ebook/microsoft-sql-server-infrastructure.pdf",
       "type": "Top 10",
@@ -10106,7 +10194,7 @@
       "issueType": ""
     },
     {
-      "id": "top-10-reasons-why-hitachi-data-lakehouse-top-10-223",
+      "id": "top-10-reasons-why-hitachi-data-lakehouse-top-10-225",
       "title": "Top 10 Reasons Why Hitachi Data Lakehouse | Top 10",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/datasheet/data-lakehouse-top-10-reasons-why.pdf",
       "type": "Top 10",
@@ -10150,7 +10238,7 @@
       "issueType": ""
     },
     {
-      "id": "top-10-reasons-why-hitachi-everflex-top-10-224",
+      "id": "top-10-reasons-why-hitachi-everflex-top-10-226",
       "title": "Top 10 Reasons Why Hitachi EverFlex | Top 10",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/checklist/top-10-reasons-hitachi-everflex.pdf",
       "type": "Top 10",
@@ -10194,7 +10282,7 @@
       "issueType": "; 24+ Months Old"
     },
     {
-      "id": "top-10-reasons-why-solutions-for-oracle-turbocharge-your-database-performance-top-10-225",
+      "id": "top-10-reasons-why-solutions-for-oracle-turbocharge-your-database-performance-top-10-227",
       "title": "Top 10 Reasons Why Solutions for Oracle   Turbocharge Your Database Performance | Top 10",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/checklist/top-ten-reasons-why-solutions-oracle.pdf",
       "type": "Top 10",
@@ -10238,7 +10326,7 @@
       "issueType": ""
     },
     {
-      "id": "top-10-reasons-why-vsp-one-sds-block-storage-hybrid-cloud-ready-software-defined-storage-f-226",
+      "id": "top-10-reasons-why-vsp-one-sds-block-storage-hybrid-cloud-ready-software-defined-storage-f-228",
       "title": "Top 10 Reasons Why VSP One SDS: Block Storage   Hybrid-Cloud-Ready Software-Defined Storage for  Distributed Block Applications | Top 10",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/brochure/top-ten-reasons-why-vsp-one-sds-block-storage-hybrid-cloud-ready-sds-distributed-block-applications-drives-business-agility-cost-savings.pdf",
       "type": "Top 10",
@@ -10282,7 +10370,7 @@
       "issueType": ""
     },
     {
-      "id": "top-10-reasons-flexible-hybrid-cloud-with-hitachi-and-red-hat-openshift-virtualization-top-227",
+      "id": "top-10-reasons-flexible-hybrid-cloud-with-hitachi-and-red-hat-openshift-virtualization-top-229",
       "title": "Top 10 Reasons: Flexible Hybrid Cloud with Hitachi and Red Hat OpenShift Virtualization | Top 10",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/ebook/top-ten-reasons-why-flexible-hybrid-cloud-with-red-hat-openshift-virtualization.pdf",
       "type": "Top 10",
@@ -10326,7 +10414,7 @@
       "issueType": ""
     },
     {
-      "id": "top-10-reasons-hitachi-content-software-for-file-top-10-228",
+      "id": "top-10-reasons-hitachi-content-software-for-file-top-10-230",
       "title": "Top 10 Reasons: Hitachi Content Software for File | Top 10",
       "url": "https://www.hitachivantara.com/en-us/pdf/brochure/top-ten-reasons-why-hcsf.pdf",
       "type": "Top 10",
@@ -10370,7 +10458,7 @@
       "issueType": ""
     },
     {
-      "id": "top-10-reasons-hitachi-iq-top-10-229",
+      "id": "top-10-reasons-hitachi-iq-top-10-231",
       "title": "Top 10 Reasons: Hitachi iQ | Top 10",
       "url": "https://www.hitachivantara.com/en-us/pdf/ebook/top-ten-reasons-why-hitachi-iq.pdf",
       "type": "Top 10",
@@ -10414,7 +10502,7 @@
       "issueType": ""
     },
     {
-      "id": "top-10-reasons-hitachi-vantara-virtual-storage-platform-one-object-top-10-230",
+      "id": "top-10-reasons-hitachi-vantara-virtual-storage-platform-one-object-top-10-232",
       "title": "Top 10 Reasons: Hitachi Vantara Virtual Storage Platform One Object | Top 10",
       "url": "https://www.hitachivantara.com/en-us/pdf/solution-profile/top-10-reasons-why-vsp-one-object.pdf",
       "type": "Top 10",
@@ -10458,7 +10546,7 @@
       "issueType": ""
     },
     {
-      "id": "top-5-reasons-to-build-resilient-cloud-infrastructure-with-hitachi-storage-and-vmware-clou-231",
+      "id": "top-5-reasons-to-build-resilient-cloud-infrastructure-with-hitachi-storage-and-vmware-clou-233",
       "title": "Top 5 Reasons to Build  Resilient Cloud Infrastructure With Hitachi Storage and  VMware Cloud Foundation | eBook",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/ebook/top-5-reasons-build-resilient-cloud-infrastructure-with-storage-vmware-cloud-foundation.pdf",
       "type": "eBook",
@@ -10502,7 +10590,7 @@
       "issueType": ""
     },
     {
-      "id": "top-5-reasons-to-choose-hitachi-storage-for-vmware-virtualization-success-ebook-232",
+      "id": "top-5-reasons-to-choose-hitachi-storage-for-vmware-virtualization-success-ebook-234",
       "title": "Top 5 Reasons To Choose Hitachi Storage for VMware Virtualization Success | eBook",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/ebook/top-five-reasons-choose-hitachi-storage-vmware-virtualization-success.pdf",
       "type": "eBook",
@@ -10546,7 +10634,7 @@
       "issueType": ""
     },
     {
-      "id": "top-ten-reasons-why-hitachi-integrated-solutions-for-sap-future-ready-sap-proven-at-scale--233",
+      "id": "top-ten-reasons-why-hitachi-integrated-solutions-for-sap-future-ready-sap-proven-at-scale--235",
       "title": "Top Ten Reasons Why Hitachi Integrated Solutions for SAP  Future-Ready SAP. Proven at Scale | Top 10",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/checklist/solutions-for-sap-hana.pdf",
       "type": "Top 10",
@@ -10590,7 +10678,7 @@
       "issueType": ""
     },
     {
-      "id": "turning-virtualization-modernization-into-business-outcomes-blog-234",
+      "id": "turning-virtualization-modernization-into-business-outcomes-blog-236",
       "title": "Turning Virtualization Modernization Into Business Outcomes | Blog",
       "url": "https://www.hitachivantara.com/en-us/blog/business-outcomes-to-expect-after-modernizing-virtualization-infrastructure",
       "type": "Blog",
@@ -10634,7 +10722,7 @@
       "issueType": ""
     },
     {
-      "id": "unbreakable-core-vsp-one-guarantees-proven-results-guaranteed-outcomes-ebook-235",
+      "id": "unbreakable-core-vsp-one-guarantees-proven-results-guaranteed-outcomes-ebook-237",
       "title": "Unbreakable   Core VSP One Guarantees: Proven Results.  Guaranteed Outcomes. | eBook",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/ebook/vsp-one-extends-guarantees-across-entire-data-plane.pdf",
       "type": "eBook",
@@ -10678,7 +10766,7 @@
       "issueType": ""
     },
     {
-      "id": "unified-data-management-buyer-s-guide-ebook-236",
+      "id": "unified-data-management-buyer-s-guide-ebook-238",
       "title": "Unified Data Management Buyer's Guide | eBook",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/ebook/unified-data-management-buyers-guide.pdf",
       "type": "eBook",
@@ -10722,7 +10810,7 @@
       "issueType": ""
     },
     {
-      "id": "university-mary-hardin-baylor-shaping-outstanding-digital-learning-experiences-with-a-reli-237",
+      "id": "university-mary-hardin-baylor-shaping-outstanding-digital-learning-experiences-with-a-reli-239",
       "title": "University Mary Hardin Baylor: Shaping Outstanding Digital Learning Experiences with a Reliable, Easy-to-Manage Storage Platform | Customer Story",
       "url": "https://www.hitachivantara.com/en-us/company/customer-stories/university-of-mary-hardin-baylor-customer-story",
       "type": "Customer Story",
@@ -10766,7 +10854,7 @@
       "issueType": ""
     },
     {
-      "id": "university-of-kent-delivering-secure-always-on-digital-services-for-students-faculty-and-r-238",
+      "id": "university-of-kent-delivering-secure-always-on-digital-services-for-students-faculty-and-r-240",
       "title": "University of Kent: Delivering Secure, Always-On Digital Services for Students, Faculty and Researchers | Customer Story",
       "url": "https://www.hitachivantara.com/en-us/company/customer-stories/university-of-kent-customer-story",
       "type": "Customer Story",
@@ -10810,7 +10898,7 @@
       "issueType": ""
     },
     {
-      "id": "unlocking-roi-the-forrester-study-that-could-save-your-next-storage-investment-webinar-239",
+      "id": "unlocking-roi-the-forrester-study-that-could-save-your-next-storage-investment-webinar-241",
       "title": "Unlocking ROI: the Forrester Study That Could Save Your Next Storage Investment | Webinar",
       "url": "https://www.brighttalk.com/webcast/12821/651449?bt_tok={{lead_id}}&utm_source=HitachiVantara&utm_medium=brighttalk&utm_campaign=651449",
       "type": "Webinar",
@@ -10859,7 +10947,7 @@
       "issueType": ""
     },
     {
-      "id": "virtual-storage-platform-one-block-high-end-storage-datasheet-240",
+      "id": "virtual-storage-platform-one-block-high-end-storage-datasheet-242",
       "title": "Virtual Storage Platform One Block High End Storage | Datasheet",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/datasheet/virtual-storage-platform-one-block-high-end-storage.pdf",
       "type": "Datasheet",
@@ -10908,7 +10996,7 @@
       "issueType": ""
     },
     {
-      "id": "virtual-storage-platform-one-one-data-platform-no-limits-ebook-241",
+      "id": "virtual-storage-platform-one-one-data-platform-no-limits-ebook-243",
       "title": "Virtual Storage Platform One: One Data Platform. No Limits | eBook",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/ebook/one-data-platform-no-limits-ebook.pdf",
       "type": "eBook",
@@ -10952,7 +11040,7 @@
       "issueType": ""
     },
     {
-      "id": "vsp-one-application-data-consolidation-overview-update-needed-video-242",
+      "id": "vsp-one-application-data-consolidation-overview-update-needed-video-244",
       "title": "VSP One Application Data Consolidation Overview (update needed) | Video",
       "url": "https://www.hitachivantara.com/en-us/video/vsp-one-application-data-consolidation-overview",
       "type": "Video",
@@ -10996,7 +11084,7 @@
       "issueType": "; Expired/Update"
     },
     {
-      "id": "vsp-one-file-kafka-data-streaming-video-243",
+      "id": "vsp-one-file-kafka-data-streaming-video-245",
       "title": "VSP One File - Kafka Data Streaming | Video",
       "url": "https://www.youtube.com/watch?v=q2XyaSoCu2U",
       "type": "Video",
@@ -11040,7 +11128,7 @@
       "issueType": ""
     },
     {
-      "id": "vsp-one-object-architectural-overview-reference-architecture-244",
+      "id": "vsp-one-object-architectural-overview-reference-architecture-246",
       "title": "VSP One Object Architectural Overview | Reference Architecture",
       "url": null,
       "type": "Reference Architecture",
@@ -11084,7 +11172,7 @@
       "issueType": ""
     },
     {
-      "id": "vsp-one-object-on-premises-s3-tables-video-245",
+      "id": "vsp-one-object-on-premises-s3-tables-video-247",
       "title": "VSP One Object On-Premises S3 Tables | Video",
       "url": "https://www.hitachivantara.com/en-us/resources.html#vid=6380152627112",
       "type": "Video",
@@ -11128,7 +11216,7 @@
       "issueType": ""
     },
     {
-      "id": "vsp-one-object-with-on-premise-native-s3-tables-for-data-lakehouse-ai-and-analytic-workloa-246",
+      "id": "vsp-one-object-with-on-premise-native-s3-tables-for-data-lakehouse-ai-and-analytic-workloa-248",
       "title": "VSP One Object with On-Premise Native S3 Tables for Data Lakehouse, AI and Analytic Workloads | Whitepaper",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/white-paper/on-prem-amazon-s3-tables-with-vsp-one-object.pdf",
       "type": "Whitepaper",
@@ -11172,7 +11260,7 @@
       "issueType": ""
     },
     {
-      "id": "vsp-one-object-cohasset-compliance-assessment-paper-analyst-report-247",
+      "id": "vsp-one-object-cohasset-compliance-assessment-paper-analyst-report-249",
       "title": "VSP One Object: Cohasset Compliance Assessment Paper | Analyst Report",
       "url": null,
       "type": "Analyst Report",
@@ -11216,7 +11304,7 @@
       "issueType": ""
     },
     {
-      "id": "webinar-title-tbd-gigaom-2027-radar-webinar-248",
+      "id": "webinar-title-tbd-gigaom-2027-radar-webinar-250",
       "title": "Webinar \u2013 Title TBD (GigaOm 2027 Radar) | Webinar",
       "url": null,
       "type": "Webinar",
@@ -11260,7 +11348,7 @@
       "issueType": ""
     },
     {
-      "id": "what-ctos-need-to-know-about-modern-ai-storage-blog-249",
+      "id": "what-ctos-need-to-know-about-modern-ai-storage-blog-251",
       "title": "What CTOs Need to Know About Modern AI Storage | Blog",
       "url": "https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.hitachivantara.com%2Fen-us%2Fblog%2Fwhat-ctos-need-to-know-about-modern-ai-storage&data=05%7C02%7Csulochna.khokhrai%40hitachivantara.com%7Cf42dc8155a404c3f7fa008df14caae49%7C18791e1761594f52a8d4de814ca8284a%7C0%7C0%7C639252532931635967%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=UU8CS3hATAennRwTo5bw3trAciCswXgOIn9D7BZzFX4%3D&reserved=0",
       "type": "Blog",
@@ -11304,7 +11392,7 @@
       "issueType": ""
     },
     {
-      "id": "what-it-teams-need-to-know-before-a-mainframe-refresh-blog-250",
+      "id": "what-it-teams-need-to-know-before-a-mainframe-refresh-blog-252",
       "title": "What IT Teams Need to Know Before a Mainframe Refresh | Blog",
       "url": "https://www.hitachivantara.com/en-us/blog/what-it-buyers-need-to-know-before-a-mainframe-refresh",
       "type": "Blog",
@@ -11348,7 +11436,7 @@
       "issueType": ""
     },
     {
-      "id": "what-s-next-is-not-more-ai-it-s-better-foundations-blog-251",
+      "id": "what-s-next-is-not-more-ai-it-s-better-foundations-blog-253",
       "title": "What\u2019s Next Is Not More AI. It\u2019s Better Foundations. | Blog",
       "url": "https://www.hitachivantara.com/en-us/blog/whats-next-is-not-more-ai-its-better-foundations",
       "type": "Blog",
@@ -11392,7 +11480,7 @@
       "issueType": ""
     },
     {
-      "id": "why-hitachi-vantara-ebook-252",
+      "id": "why-hitachi-vantara-ebook-254",
       "title": "Why Hitachi Vantara | eBook",
       "url": null,
       "type": "eBook",
@@ -11403,8 +11491,8 @@
       "audience": "Enterprise, Midmarket",
       "status": "In Production",
       "region": "Global",
-      "publishDate": "2026-12-02",
-      "publishDateDisplay": "Dec 02, 2026",
+      "publishDate": "2026-12-11",
+      "publishDateDisplay": "Dec 11, 2026",
       "partnerUse": true,
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
@@ -11436,7 +11524,7 @@
       "issueType": ""
     },
     {
-      "id": "why-infrastructure-platform-consumption-services-matter-now-blog-253",
+      "id": "why-infrastructure-platform-consumption-services-matter-now-blog-255",
       "title": "Why Infrastructure Platform Consumption Services Matter Now | Blog",
       "url": "https://www.hitachivantara.com/en-us/blog/why-infrastructure-platform-consumption-services-matter-now",
       "type": "Blog",
@@ -11480,7 +11568,7 @@
       "issueType": ""
     },
     {
-      "id": "why-is-software-defined-storage-critical-for-unlocking-the-power-of-data-webinar-254",
+      "id": "why-is-software-defined-storage-critical-for-unlocking-the-power-of-data-webinar-256",
       "title": "Why is software defined storage critical for unlocking the power of data? | Webinar",
       "url": "https://www.brighttalk.com/webcast/12821/636063?bt_tok={{lead_id}}&utm_source=HitachiVantara&utm_medium=brighttalk&utm_campaign=636063",
       "type": "Webinar",
@@ -11529,7 +11617,7 @@
       "issueType": ""
     },
     {
-      "id": "why-sap-hana-resilience-matters-as-much-as-scale-blog-255",
+      "id": "why-sap-hana-resilience-matters-as-much-as-scale-blog-257",
       "title": "Why SAP HANA Resilience Matters as Much as Scale | Blog",
       "url": "https://www.hitachivantara.com/en-us/blog/why-sap-hana-resilience-matters-as-much-as-scale",
       "type": "Blog",
@@ -11573,7 +11661,7 @@
       "issueType": ""
     },
     {
-      "id": "why-your-ai-strategy-needs-both-shared-and-shared-nothing-storage-blog-256",
+      "id": "why-your-ai-strategy-needs-both-shared-and-shared-nothing-storage-blog-258",
       "title": "Why Your AI Strategy Needs Both Shared and Shared-Nothing Storage | Blog",
       "url": "https://www.hitachivantara.com/en-us/blog/why-your-ai-strategy-needs-both-shared-and-shared-nothing-storage",
       "type": "Blog",
@@ -11617,7 +11705,7 @@
       "issueType": ""
     },
     {
-      "id": "why-zero-trust-storage-eight-9s-availability-are-non-negotiable-blog-257",
+      "id": "why-zero-trust-storage-eight-9s-availability-are-non-negotiable-blog-259",
       "title": "Why Zero Trust Storage + Eight 9s Availability are Non-Negotiable | Blog",
       "url": "https://www.hitachivantara.com/en-us/blog/why-zero-trust-storage-eight-9s-availability-is-non-negotiable",
       "type": "Blog",
@@ -11661,7 +11749,7 @@
       "issueType": ""
     },
     {
-      "id": "yapi-kredi-delivering-banking-services-to-millions-of-customers-with-sustainable-cost-effi-258",
+      "id": "yapi-kredi-delivering-banking-services-to-millions-of-customers-with-sustainable-cost-effi-260",
       "title": "Yapi Kredi: Delivering Banking Services to Millions of Customers with Sustainable, Cost-Efficient Infrastructure | Customer Story",
       "url": "https://www.hitachivantara.com/en-us/company/customer-stories/yap-kredi-customer-story",
       "type": "Customer Story",
@@ -11705,7 +11793,7 @@
       "issueType": ""
     },
     {
-      "id": "your-next-mainframe-migration-starts-before-the-deadline-webinar-259",
+      "id": "your-next-mainframe-migration-starts-before-the-deadline-webinar-261",
       "title": "Your Next Mainframe Migration Starts Before the Deadline | Webinar",
       "url": "https://www.brighttalk.com/webcast/12821/677181",
       "type": "Webinar",
@@ -11749,7 +11837,7 @@
       "issueType": ""
     },
     {
-      "id": "your-postgresql-environment-with-hitachi-vsp-one-and-integrated-systems-infographic-260",
+      "id": "your-postgresql-environment-with-hitachi-vsp-one-and-integrated-systems-infographic-262",
       "title": "Your PostgreSQL Environment With Hitachi VSP One and Integrated Systems | Infographic",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/infographic/solutions-postgresql-infographic.pdf",
       "type": "Infographic",
@@ -11793,7 +11881,7 @@
       "issueType": ""
     },
     {
-      "id": "zhejiang-daily-press-group-optimizes-the-user-experience-with-hitachi-content-platform-cus-261",
+      "id": "zhejiang-daily-press-group-optimizes-the-user-experience-with-hitachi-content-platform-cus-263",
       "title": "Zhejiang Daily Press Group: Optimizes the User Experience with Hitachi Content Platform | Customer Story",
       "url": "https://www.hitachivantara.com/en-us/company/customer-stories/zhejiang-daily-press-group-case-study",
       "type": "Customer Story",
@@ -11837,7 +11925,7 @@
       "issueType": ""
     },
     {
-      "id": "mastering-the-art-of-ai-success-webinar-262",
+      "id": "mastering-the-art-of-ai-success-webinar-264",
       "title": "\u201cMastering the Art of Ai success\u201d | Webinar",
       "url": "https://www.brighttalk.com/webcast/12821/645010?bt_tok={{lead_id}}&utm_source=HitachiVantara&utm_medium=brighttalk&utm_campaign=645010",
       "type": "Webinar",
@@ -11886,7 +11974,7 @@
       "issueType": ""
     },
     {
-      "id": "5-ways-high-performing-organizations-modernize-infrastructure-blog-263",
+      "id": "5-ways-high-performing-organizations-modernize-infrastructure-blog-265",
       "title": "5 Ways High-performing Organizations Modernize Infrastructure | Blog",
       "url": null,
       "type": "Blog",
@@ -11916,7 +12004,7 @@
       "ownerIndividual": "Emily Smith",
       "publishedByVendor": "Hitachi Vantara",
       "notes": "",
-      "actionRequired": "",
+      "actionRequired": "Update status or revise publish date",
       "abstract": "",
       "webinarImage": null,
       "approvedNewsImageUrl": null,
@@ -11927,10 +12015,10 @@
       "partnerCampaignLink": null,
       "fiscalYear": "FY27",
       "fiscalQuarter": "Q3",
-      "issueType": ""
+      "issueType": "Overdue"
     },
     {
-      "id": "tier-1-launch-executive-blog-octavian-day-of-launch-blog-264",
+      "id": "tier-1-launch-executive-blog-octavian-day-of-launch-blog-266",
       "title": "Tier 1 Launch Executive Blog, Octavian (Day of launch) | Blog",
       "url": null,
       "type": "Blog",
@@ -11974,7 +12062,7 @@
       "issueType": ""
     },
     {
-      "id": "how-to-recover-from-ransomware-attacks-bj-blog-265",
+      "id": "how-to-recover-from-ransomware-attacks-bj-blog-267",
       "title": "How to Recover from Ransomware Attacks (BJ) | Blog",
       "url": null,
       "type": "Blog",
@@ -12018,7 +12106,7 @@
       "issueType": ""
     },
     {
-      "id": "what-is-a-cyber-recovery-vault-how-air-gapped-storage-protects-data-blog-266",
+      "id": "what-is-a-cyber-recovery-vault-how-air-gapped-storage-protects-data-blog-268",
       "title": "What is a Cyber Recovery Vault? How Air-gapped Storage Protects Data | Blog",
       "url": "https://www.hitachivantara.com/en-us/blog/cyber-recovery-vault-air-gapped-storage-data-protection",
       "type": "Blog",
@@ -12062,7 +12150,7 @@
       "issueType": ""
     },
     {
-      "id": "sovereign-ai-starts-with-resilient-data-whitepaper-267",
+      "id": "sovereign-ai-starts-with-resilient-data-whitepaper-269",
       "title": "Sovereign AI Starts  With Resilient Data. | Whitepaper",
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/white-paper/sovereign-ai-data-center-white-paper.pdf",
       "type": "Whitepaper",
@@ -12123,7 +12211,7 @@
       "issueType": ""
     },
     {
-      "id": "esteyco-sovereign-ai-exec-blog-tier-2-launch-blog-integrated-resilience-blog-268",
+      "id": "esteyco-sovereign-ai-exec-blog-tier-2-launch-blog-integrated-resilience-blog-270",
       "title": "Esteyco / Sovereign AI Exec Blog (Tier 2 Launch Blog: Integrated Resilience) | Blog",
       "url": null,
       "type": "Blog",
@@ -12167,7 +12255,7 @@
       "issueType": ""
     },
     {
-      "id": "the-infrastructure-decisions-you-ll-regret-delaying-269",
+      "id": "the-infrastructure-decisions-you-ll-regret-delaying-271",
       "title": "The Infrastructure Decisions You'll Regret Delaying",
       "url": "https://www.hitachivantara.com/en-us/company/events-and-webinars?commid=679673&bt_tok={{lead_id}}",
       "type": "Webinar",
@@ -12216,7 +12304,7 @@
       "issueType": ""
     },
     {
-      "id": "blog-your-enterprise-data-is-critical-to-ai-but-can-ai-actually-use-it-507",
+      "id": "blog-your-enterprise-data-is-critical-to-ai-but-can-ai-actually-use-it-509",
       "title": "Blog:  Your Enterprise Data Is Critical to AI.  But Can AI Actually Use It?",
       "url": null,
       "type": "Blog",
@@ -12260,7 +12348,7 @@
       "issueType": ""
     },
     {
-      "id": "gartner-emq-announcement-blog-octavian-508",
+      "id": "gartner-emq-announcement-blog-octavian-510",
       "title": "Gartner EMQ Announcement Blog, Octavian",
       "url": null,
       "type": "Blog",
@@ -12304,7 +12392,7 @@
       "issueType": ""
     },
     {
-      "id": "restored-isn-t-resolved-what-gleaning-teaches-about-operational-resilience-quality-month-509",
+      "id": "restored-isn-t-resolved-what-gleaning-teaches-about-operational-resilience-quality-month-511",
       "title": "Restored isn't resolved: What gleaning teaches about operational resilience (quality month)",
       "url": null,
       "type": "Blog",
@@ -12348,7 +12436,7 @@
       "issueType": ""
     },
     {
-      "id": "sovereignty-requires-accountability-as-well-as-control-shannon-champion-blog-510",
+      "id": "sovereignty-requires-accountability-as-well-as-control-shannon-champion-blog-512",
       "title": "Sovereignty requires accountability as well as control (Shannon Champion Blog)",
       "url": null,
       "type": "Blog",
@@ -12392,7 +12480,7 @@
       "issueType": ""
     },
     {
-      "id": "count-your-cores-before-you-count-your-vmware-renewal-512",
+      "id": "count-your-cores-before-you-count-your-vmware-renewal-514",
       "title": "Count Your Cores Before You Count Your VMware Renewal",
       "url": "https://community.hitachivantara.com/blogs/andre-gremett/2026/11/23/count-your-cores-before-you-count-your-vmware-renewal",
       "type": "Blog",
@@ -12445,7 +12533,7 @@
       "issueType": "; No Promo"
     },
     {
-      "id": "idc-spotlight-paper-insights-on-flexible-acquisition-and-operating-models-to-support-enter-513",
+      "id": "idc-spotlight-paper-insights-on-flexible-acquisition-and-operating-models-to-support-enter-515",
       "title": "IDC Spotlight Paper: Insights on Flexible Acquisition and Operating Models to Support Enterprise Innovation",
       "url": "https://stage.hitachivantara.com/en-us/gated-forms/insights-on-flexible-acquisition-and-operating-models-to-support-enterprise-innovation",
       "type": "Analyst Report",
