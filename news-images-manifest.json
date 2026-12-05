@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T01:24:49.913774+00:00",
+  "generatedAt": "2026-12-05T11:13:48.278637+00:00",
   "images": [
     {
       "id": "451-research-market-hitachi-vantara-s-iq-increases-ai-storage-momentum-adds-ai-recovery-ca-14",
@@ -262,6 +262,11 @@
       "type": "Unknown"
     },
     {
+      "id": "hitachi-everflex-success-stories-how-six-organizations-modernized-without-owning-the-risk--113",
+      "path": "news-images/hitachi-everflex-success-stories-how-six-organizations-modernized-without-owning-the-risk--113.webp",
+      "type": "eBook"
+    },
+    {
       "id": "hitachi-integrated-systems-pdf-datasheet-129",
       "path": "news-images/hitachi-integrated-systems-pdf-datasheet-129.webp",
       "type": "Unknown"
@@ -270,6 +275,11 @@
       "id": "hitachi-integrated-systems-pdf-datasheet-130",
       "path": "news-images/hitachi-integrated-systems-pdf-datasheet-130.webp",
       "type": "Unknown"
+    },
+    {
+      "id": "hitachi-integrated-systems-pdf-datasheet-132",
+      "path": "news-images/hitachi-integrated-systems-pdf-datasheet-132.webp",
+      "type": "Datasheet"
     },
     {
       "id": "hitachi-integrated-systems-solution-with-microsoft-sql-server-reference-architecture-114",
@@ -282,6 +292,11 @@
       "type": "Unknown"
     },
     {
+      "id": "hitachi-integrated-systems-solution-with-microsoft-sql-server-reference-architecture-117",
+      "path": "news-images/hitachi-integrated-systems-solution-with-microsoft-sql-server-reference-architecture-117.webp",
+      "type": "Reference Architecture"
+    },
+    {
       "id": "hitachi-iq-m-series-solution-profile-115",
       "path": "news-images/hitachi-iq-m-series-solution-profile-115.webp",
       "type": "Unknown"
@@ -290,6 +305,11 @@
       "id": "hitachi-iq-m-series-solution-profile-116",
       "path": "news-images/hitachi-iq-m-series-solution-profile-116.webp",
       "type": "Unknown"
+    },
+    {
+      "id": "hitachi-iq-m-series-solution-profile-118",
+      "path": "news-images/hitachi-iq-m-series-solution-profile-118.webp",
+      "type": "Solution Profile"
     },
     {
       "id": "hitachi-iq-studio-solution-profile-116",
@@ -302,6 +322,11 @@
       "type": "Unknown"
     },
     {
+      "id": "hitachi-iq-studio-solution-profile-119",
+      "path": "news-images/hitachi-iq-studio-solution-profile-119.webp",
+      "type": "Solution Profile"
+    },
+    {
       "id": "hitachi-mainframe-cyber-resiliency-solution-whitepaper-118",
       "path": "news-images/hitachi-mainframe-cyber-resiliency-solution-whitepaper-118.webp",
       "type": "Unknown"
@@ -310,6 +335,11 @@
       "id": "hitachi-mainframe-cyber-resiliency-solution-whitepaper-119",
       "path": "news-images/hitachi-mainframe-cyber-resiliency-solution-whitepaper-119.webp",
       "type": "Unknown"
+    },
+    {
+      "id": "hitachi-mainframe-cyber-resiliency-solution-whitepaper-121",
+      "path": "news-images/hitachi-mainframe-cyber-resiliency-solution-whitepaper-121.webp",
+      "type": "Whitepaper"
     },
     {
       "id": "hitachi-storage-and-hitachi-integrated-systems-solutions-in-vmware-vsphere-environments-re-119",
@@ -322,6 +352,11 @@
       "type": "Unknown"
     },
     {
+      "id": "hitachi-storage-and-hitachi-integrated-systems-solutions-in-vmware-vsphere-environments-re-122",
+      "path": "news-images/hitachi-storage-and-hitachi-integrated-systems-solutions-in-vmware-vsphere-environments-re-122.webp",
+      "type": "Reference Architecture"
+    },
+    {
       "id": "hitachi-vantara-and-veeam-for-cyber-resilience-whitepaper-122",
       "path": "news-images/hitachi-vantara-and-veeam-for-cyber-resilience-whitepaper-122.webp",
       "type": "Unknown"
@@ -330,6 +365,11 @@
       "id": "hitachi-vantara-and-veeam-for-cyber-resilience-whitepaper-123",
       "path": "news-images/hitachi-vantara-and-veeam-for-cyber-resilience-whitepaper-123.webp",
       "type": "Unknown"
+    },
+    {
+      "id": "hitachi-vantara-and-veeam-for-cyber-resilience-whitepaper-125",
+      "path": "news-images/hitachi-vantara-and-veeam-for-cyber-resilience-whitepaper-125.webp",
+      "type": "Whitepaper"
     },
     {
       "id": "hitachi-vantara-flexible-consumption-and-financing-solutions-solution-profile-124",
@@ -342,6 +382,11 @@
       "type": "Unknown"
     },
     {
+      "id": "hitachi-vantara-flexible-consumption-and-financing-solutions-solution-profile-127",
+      "path": "news-images/hitachi-vantara-flexible-consumption-and-financing-solutions-solution-profile-127.webp",
+      "type": "Solution Profile"
+    },
+    {
       "id": "hitachi-vantara-ransomware-detection-powered-by-cybersense-datasheet-128",
       "path": "news-images/hitachi-vantara-ransomware-detection-powered-by-cybersense-datasheet-128.webp",
       "type": "Unknown"
@@ -350,6 +395,11 @@
       "id": "hitachi-vantara-ransomware-detection-powered-by-cybersense-datasheet-129",
       "path": "news-images/hitachi-vantara-ransomware-detection-powered-by-cybersense-datasheet-129.webp",
       "type": "Unknown"
+    },
+    {
+      "id": "hitachi-vantara-ransomware-detection-powered-by-cybersense-datasheet-131",
+      "path": "news-images/hitachi-vantara-ransomware-detection-powered-by-cybersense-datasheet-131.webp",
+      "type": "Datasheet"
     },
     {
       "id": "hitachi-vantara-virtual-storage-platform-one-object-vsp-one-object-datasheet-127",
@@ -362,6 +412,11 @@
       "type": "Unknown"
     },
     {
+      "id": "hitachi-vantara-virtual-storage-platform-one-object-vsp-one-object-datasheet-130",
+      "path": "news-images/hitachi-vantara-virtual-storage-platform-one-object-vsp-one-object-datasheet-130.webp",
+      "type": "Datasheet"
+    },
+    {
       "id": "hmax-and-iq-solutions-for-mining-and-mineral-exploration-solution-profile-130",
       "path": "news-images/hmax-and-iq-solutions-for-mining-and-mineral-exploration-solution-profile-130.webp",
       "type": "Unknown"
@@ -370,6 +425,11 @@
       "id": "hmax-and-iq-solutions-for-mining-and-mineral-exploration-solution-profile-131",
       "path": "news-images/hmax-and-iq-solutions-for-mining-and-mineral-exploration-solution-profile-131.webp",
       "type": "Unknown"
+    },
+    {
+      "id": "hmax-and-iq-solutions-for-mining-and-mineral-exploration-solution-profile-133",
+      "path": "news-images/hmax-and-iq-solutions-for-mining-and-mineral-exploration-solution-profile-133.webp",
+      "type": "Solution Profile"
     },
     {
       "id": "how-hitachi-block-storage-delivers-eight-nines-availability-whitepaper-131",
@@ -382,6 +442,11 @@
       "type": "Unknown"
     },
     {
+      "id": "how-hitachi-block-storage-delivers-eight-nines-availability-whitepaper-134",
+      "path": "news-images/how-hitachi-block-storage-delivers-eight-nines-availability-whitepaper-134.webp",
+      "type": "Whitepaper"
+    },
+    {
       "id": "hybrid-cloud-2-0-evolution-modernization-whitepaper-135",
       "path": "news-images/hybrid-cloud-2-0-evolution-modernization-whitepaper-135.webp",
       "type": "Unknown"
@@ -390,6 +455,11 @@
       "id": "hybrid-cloud-2-0-evolution-modernization-whitepaper-136",
       "path": "news-images/hybrid-cloud-2-0-evolution-modernization-whitepaper-136.webp",
       "type": "Unknown"
+    },
+    {
+      "id": "hybrid-cloud-2-0-evolution-modernization-whitepaper-138",
+      "path": "news-images/hybrid-cloud-2-0-evolution-modernization-whitepaper-138.webp",
+      "type": "Whitepaper"
     },
     {
       "id": "hybrid-cloud-buyer-s-guide-ebook-ebook-136",
@@ -402,6 +472,11 @@
       "type": "Unknown"
     },
     {
+      "id": "hybrid-cloud-buyer-s-guide-ebook-ebook-139",
+      "path": "news-images/hybrid-cloud-buyer-s-guide-ebook-ebook-139.webp",
+      "type": "eBook"
+    },
+    {
       "id": "hybrid-cloud-storage-for-native-amazon-s3-workloads-solution-profile-137",
       "path": "news-images/hybrid-cloud-storage-for-native-amazon-s3-workloads-solution-profile-137.webp",
       "type": "Unknown"
@@ -410,6 +485,11 @@
       "id": "hybrid-cloud-storage-for-native-amazon-s3-workloads-solution-profile-138",
       "path": "news-images/hybrid-cloud-storage-for-native-amazon-s3-workloads-solution-profile-138.webp",
       "type": "Unknown"
+    },
+    {
+      "id": "hybrid-cloud-storage-for-native-amazon-s3-workloads-solution-profile-140",
+      "path": "news-images/hybrid-cloud-storage-for-native-amazon-s3-workloads-solution-profile-140.webp",
+      "type": "Solution Profile"
     },
     {
       "id": "is-object-storage-the-new-ai-foundation-webinar-144",
@@ -437,6 +517,11 @@
       "type": "Unknown"
     },
     {
+      "id": "keeping-the-lights-on-or-funding-innovation-whitepaper-150",
+      "path": "news-images/keeping-the-lights-on-or-funding-innovation-whitepaper-150.webp",
+      "type": "Whitepaper"
+    },
+    {
       "id": "mastering-the-art-of-ai-success-webinar-261",
       "path": "news-images/mastering-the-art-of-ai-success-webinar-261.webp",
       "type": "Unknown"
@@ -462,6 +547,11 @@
       "type": "Unknown"
     },
     {
+      "id": "mission-critical-guarantees-and-slas-new-solution-profile-156",
+      "path": "news-images/mission-critical-guarantees-and-slas-new-solution-profile-156.webp",
+      "type": "Solution Profile"
+    },
+    {
       "id": "modernize-data-lakehouse-environments-with-vsp-one-object-storage-solution-profile-158",
       "path": "news-images/modernize-data-lakehouse-environments-with-vsp-one-object-storage-solution-profile-158.webp",
       "type": "Unknown"
@@ -470,6 +560,11 @@
       "id": "modernize-data-lakehouse-environments-with-vsp-one-object-storage-solution-profile-159",
       "path": "news-images/modernize-data-lakehouse-environments-with-vsp-one-object-storage-solution-profile-159.webp",
       "type": "Unknown"
+    },
+    {
+      "id": "modernize-data-lakehouse-environments-with-vsp-one-object-storage-solution-profile-161",
+      "path": "news-images/modernize-data-lakehouse-environments-with-vsp-one-object-storage-solution-profile-161.webp",
+      "type": "Solution Profile"
     },
     {
       "id": "modernize-it-with-hitachi-vsp-one-midrange-block-storage-159",
@@ -497,6 +592,11 @@
       "type": "Unknown"
     },
     {
+      "id": "modernize-storage-with-storage-as-a-service-solution-profile-163",
+      "path": "news-images/modernize-storage-with-storage-as-a-service-solution-profile-163.webp",
+      "type": "Solution Profile"
+    },
+    {
       "id": "modernize-your-data-lakehouse-with-object-storage-trends-tech-and-the-road-ahead-webinar-161",
       "path": "news-images/modernize-your-data-lakehouse-with-object-storage-trends-tech-and-the-road-ahead-webinar-161.webp",
       "type": "Unknown"
@@ -522,6 +622,11 @@
       "type": "Unknown"
     },
     {
+      "id": "modernize-your-environment-with-vsp-one-object-solution-profile-165",
+      "path": "news-images/modernize-your-environment-with-vsp-one-object-solution-profile-165.webp",
+      "type": "Solution Profile"
+    },
+    {
       "id": "modernizing-data-protection-with-hitachi-and-commvault-infographic-163",
       "path": "news-images/modernizing-data-protection-with-hitachi-and-commvault-infographic-163.webp",
       "type": "Unknown"
@@ -532,6 +637,11 @@
       "type": "Unknown"
     },
     {
+      "id": "modernizing-data-protection-with-hitachi-and-commvault-infographic-166",
+      "path": "news-images/modernizing-data-protection-with-hitachi-and-commvault-infographic-166.webp",
+      "type": "Infographic"
+    },
+    {
       "id": "omdia-the-storage-modernization-imperative-analyst-report-167",
       "path": "news-images/omdia-the-storage-modernization-imperative-analyst-report-167.webp",
       "type": "Unknown"
@@ -540,6 +650,11 @@
       "id": "omdia-the-storage-modernization-imperative-analyst-report-168",
       "path": "news-images/omdia-the-storage-modernization-imperative-analyst-report-168.webp",
       "type": "Unknown"
+    },
+    {
+      "id": "omdia-the-storage-modernization-imperative-analyst-report-170",
+      "path": "news-images/omdia-the-storage-modernization-imperative-analyst-report-170.webp",
+      "type": "Analyst Report"
     },
     {
       "id": "omdia-what-modern-data-infrastructure-looks-like-in-the-ai-era-webinar-168",
@@ -567,6 +682,11 @@
       "type": "Unknown"
     },
     {
+      "id": "power-your-ai-future-on-a-foundation-of-trusted-modernized-data-solution-profile-175",
+      "path": "news-images/power-your-ai-future-on-a-foundation-of-trusted-modernized-data-solution-profile-175.webp",
+      "type": "Solution Profile"
+    },
+    {
       "id": "powering-the-ai-factory-from-distributed-data-to-trusted-outcomes-webinar-173",
       "path": "news-images/powering-the-ai-factory-from-distributed-data-to-trusted-outcomes-webinar-173.webp",
       "type": "Unknown"
@@ -590,6 +710,11 @@
       "id": "remove-the-chaos-of-data-complexity-with-virtual-storage-platform-one-block-storage-for-mi-183",
       "path": "news-images/remove-the-chaos-of-data-complexity-with-virtual-storage-platform-one-block-storage-for-mi-183.webp",
       "type": "Unknown"
+    },
+    {
+      "id": "remove-the-chaos-of-data-complexity-with-virtual-storage-platform-one-block-storage-for-mi-185",
+      "path": "news-images/remove-the-chaos-of-data-complexity-with-virtual-storage-platform-one-block-storage-for-mi-185.webp",
+      "type": "Datasheet"
     },
     {
       "id": "resilience-by-design-reducing-data-risk-downtime-and-regulatory-exposure-webinar-183",
