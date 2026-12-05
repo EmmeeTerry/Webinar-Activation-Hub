@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T11:13:48.278637+00:00",
+  "generatedAt": "2026-12-05T20:56:32.411887+00:00",
   "images": [
     {
       "id": "451-research-market-hitachi-vantara-s-iq-increases-ai-storage-momentum-adds-ai-recovery-ca-14",
@@ -157,6 +157,11 @@
       "type": "Unknown"
     },
     {
+      "id": "everflex-managed-focus-on-itil-services-solution-profile-86",
+      "path": "news-images/everflex-managed-focus-on-itil-services-solution-profile-86.webp",
+      "type": "Solution Profile"
+    },
+    {
       "id": "from-ai-pilots-to-production-why-your-storage-strategy-matters-webinar-5",
       "path": "news-images/from-ai-pilots-to-production-why-your-storage-strategy-matters-webinar-5.webp",
       "type": "Webinar"
@@ -192,6 +197,11 @@
       "type": "Webinar"
     },
     {
+      "id": "fueling-oil-and-gas-with-fast-secure-always-available-data-solution-profile-100",
+      "path": "news-images/fueling-oil-and-gas-with-fast-secure-always-available-data-solution-profile-100.webp",
+      "type": "Solution Profile"
+    },
+    {
       "id": "fueling-oil-and-gas-with-fast-secure-always-available-data-solution-profile-97",
       "path": "news-images/fueling-oil-and-gas-with-fast-secure-always-available-data-solution-profile-97.webp",
       "type": "Unknown"
@@ -212,6 +222,11 @@
       "type": "Unknown"
     },
     {
+      "id": "gartner-peer-insights-ebook-built-on-trusthow-a-strong-data-foundationturns-opportunity-in-103",
+      "path": "news-images/gartner-peer-insights-ebook-built-on-trusthow-a-strong-data-foundationturns-opportunity-in-103.webp",
+      "type": "eBook"
+    },
+    {
       "id": "hitachi-data-lakehouse-powering-trusted-ai-and-analytics-at-scale-solution-profile-105",
       "path": "news-images/hitachi-data-lakehouse-powering-trusted-ai-and-analytics-at-scale-solution-profile-105.webp",
       "type": "Unknown"
@@ -220,6 +235,11 @@
       "id": "hitachi-data-lakehouse-powering-trusted-ai-and-analytics-at-scale-solution-profile-106",
       "path": "news-images/hitachi-data-lakehouse-powering-trusted-ai-and-analytics-at-scale-solution-profile-106.webp",
       "type": "Unknown"
+    },
+    {
+      "id": "hitachi-data-lakehouse-powering-trusted-ai-and-analytics-at-scale-solution-profile-108",
+      "path": "news-images/hitachi-data-lakehouse-powering-trusted-ai-and-analytics-at-scale-solution-profile-108.webp",
+      "type": "Solution Profile"
     },
     {
       "id": "hitachi-enables-real-time-analytics-and-data-lake-platform-for-manufacturing-customer-stor-106",
@@ -232,6 +252,11 @@
       "type": "Unknown"
     },
     {
+      "id": "hitachi-enables-real-time-analytics-and-data-lake-platform-for-manufacturing-customer-stor-109",
+      "path": "news-images/hitachi-enables-real-time-analytics-and-data-lake-platform-for-manufacturing-customer-stor-109.webp",
+      "type": "Customer Story"
+    },
+    {
       "id": "hitachi-everflex-one-of-the-highest-rated-vendors-by-it-professionals-on-gartner-peer-insi-108",
       "path": "news-images/hitachi-everflex-one-of-the-highest-rated-vendors-by-it-professionals-on-gartner-peer-insi-108.webp",
       "type": "Unknown"
@@ -242,6 +267,11 @@
       "type": "Unknown"
     },
     {
+      "id": "hitachi-everflex-one-of-the-highest-rated-vendors-by-it-professionals-on-gartner-peer-insi-111",
+      "path": "news-images/hitachi-everflex-one-of-the-highest-rated-vendors-by-it-professionals-on-gartner-peer-insi-111.webp",
+      "type": "Infographic"
+    },
+    {
       "id": "hitachi-everflex-sla-guarantees-reference-architecture-109",
       "path": "news-images/hitachi-everflex-sla-guarantees-reference-architecture-109.webp",
       "type": "Unknown"
@@ -250,6 +280,11 @@
       "id": "hitachi-everflex-sla-guarantees-reference-architecture-110",
       "path": "news-images/hitachi-everflex-sla-guarantees-reference-architecture-110.webp",
       "type": "Unknown"
+    },
+    {
+      "id": "hitachi-everflex-sla-guarantees-reference-architecture-112",
+      "path": "news-images/hitachi-everflex-sla-guarantees-reference-architecture-112.webp",
+      "type": "Reference Architecture"
     },
     {
       "id": "hitachi-everflex-success-stories-how-six-organizations-modernized-without-owning-the-risk--110",
