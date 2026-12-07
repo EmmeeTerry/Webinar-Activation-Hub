@@ -46,8 +46,7 @@ COLUMN_MAP = {
     "publishDate": "Publish Date",
     "partnerUse":  "Partner Use (Y/N)",
     "paidMediaDate":      "Paid Media Date (If any)",
-    "primaryActivation":  "Primary Activation Planned",  # legacy compatibility
-    "plannedActivations": "Planned Activations",  # preferred Smartsheet multi-select column
+    "primaryActivation":  "Primary Activation Planned",  # existing Smartsheet source
     "marketingEmail":     "Marketing Email",
     "salesEmail":         "Sales Outreach Email",
     "sdrEmail":           "SDR Follow Up Email",
@@ -89,7 +88,7 @@ PROMOTION_DATE_COLUMNS = {
     "Organic social": "Organic Social Date (If any)",
 }
 
-TEXT_ONLY_FIELDS = {"title", "primaryActivation", "plannedActivations"}
+TEXT_ONLY_FIELDS = {"title", "primaryActivation"}
 
 OUTPUT_PATH = os.environ.get("OUTPUT_PATH", "content.json")
 DEBUG_COLUMNS = os.environ.get("DEBUG_COLUMNS") == "1"
@@ -173,9 +172,52 @@ def activation_values(value):
     return list(dict.fromkeys(str(part).strip() for part in parts if str(part).strip()))
 
 
+ACTIVATION_LABELS = {
+    "content syndication": "Content Syndication",
+    "webinar syndication": "Webinar Syndication",
+    "outbound email": "Outbound Email",
+    "marketing email": "Outbound Email",
+    "paid social": "Paid Social",
+    "paid media": "Paid Media",
+    "paid search": "Paid Search",
+    "paid search (sem)": "Paid Search",
+    "sem": "Paid Search",
+    "organic social": "Organic Social",
+    "sales email": "Sales Outreach",
+    "sales outreach email": "Sales Outreach",
+    "sales outreach": "Sales Outreach",
+    "nurture email": "Nurture Email",
+    "email nurture": "Nurture Email",
+    "field activation": "Field Activation",
+    "sdr activation": "SDR Email Cadence",
+    "sdr email cadence": "SDR Email Cadence",
+    "bytesize": "Bytesize",
+    "bytesize promotion": "Bytesize",
+    "campaign landing page": "Campaign Landing Page",
+    "web / landing page": "Campaign Landing Page",
+    "sales enablement": "Sales Enablement",
+    "partner activation": "Partner Activation",
+    "no planned promotion": "No Planned Promotion",
+    "tbc": "TBC",
+    "promoted fy25": "Promoted FY25"
+}
+
+def normalize_activations(values):
+    result = {}
+    for value in values:
+        value = str(value).strip()
+        if not value:
+            continue
+        label = ACTIVATION_LABELS.get(value.lower(), value)
+        result.setdefault(label.lower(), label)
+    if len(result) > 1:
+        result.pop("no planned promotion", None)
+    return list(result.values())
+
+
 def planned_activation_cell(row, col_id_by_title):
     """Read the structured MULTI_PICKLIST values, falling back to display text."""
-    col_id = col_id_by_title.get("Planned Activations")
+    col_id = col_id_by_title.get("Primary Activation Planned")
     if col_id is None:
         return []
     cell = next((c for c in row.cells if c.column_id == col_id), None)
@@ -257,11 +299,8 @@ def fetch_content_rows(client, sheet_id):
         # documented plan, even if the legacy primary-channel cell omitted it.
         # Resource URL availability alone does not establish a plan.
         planned = planned_activation_cell(row, col_id_by_title)
-        legacy = activation_values(raw.get("primaryActivation"))
         dated = [entry["channel"] for entry in promotion_dates]
-        planned_activations = list(dict.fromkeys(planned + legacy + dated))
-        if len(planned_activations) > 1 and "No Planned Promotion" in planned_activations:
-            planned_activations.remove("No Planned Promotion")
+        planned_activations = normalize_activations(planned + dated)
         items.append({
             "id": slugify(title) + "-" + str(row.row_number),
             "title": title,
