@@ -1,6 +1,11 @@
 name: Sync Paid Media Campaign Activities
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'sync_paid_media.py'
+      - '.github/workflows/paid-media-sync.yml'
 permissions:
   contents: write
 concurrency:
