@@ -175,9 +175,9 @@ def activation_values(value):
 ACTIVATION_LABELS = {
     "content syndication": "Content Syndication",
     "webinar syndication": "Webinar Syndication",
-    "outbound email": "Outbound Email",
-    "marketing email": "Outbound Email",
-    "paid social": "Paid Social",
+    "outbound email": "Outbound Email / Email Cadence",
+    "marketing email": "Outbound Email / Email Cadence",
+    "paid social": "Paid Media",
     "paid media": "Paid Media",
     "paid search": "Paid Search",
     "paid search (sem)": "Paid Search",
@@ -189,8 +189,8 @@ ACTIVATION_LABELS = {
     "nurture email": "Nurture Email",
     "email nurture": "Nurture Email",
     "field activation": "Field Activation",
-    "sdr activation": "SDR Email Cadence",
-    "sdr email cadence": "SDR Email Cadence",
+    "sdr activation": "Outbound Email / Email Cadence",
+    "sdr email cadence": "Outbound Email / Email Cadence",
     "bytesize": "Bytesize",
     "bytesize promotion": "Bytesize",
     "campaign landing page": "Campaign Landing Page",
@@ -199,7 +199,9 @@ ACTIVATION_LABELS = {
     "partner activation": "Partner Activation",
     "no planned promotion": "No Planned Promotion",
     "tbc": "TBC",
-    "promoted fy25": "Promoted FY25"
+    "promoted fy25": "Promoted FY25",
+    "email cadence": "Outbound Email / Email Cadence",
+    "outbound email / email cadence": "Outbound Email / Email Cadence"
 }
 
 def normalize_activations(values):
