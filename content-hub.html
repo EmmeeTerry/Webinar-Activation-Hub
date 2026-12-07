@@ -266,8 +266,7 @@ const FILTER_FIELDS = [
   {key:'audience', label:'Audience'},
   {key:'region', label:'Region'},
   {key:'usedInCampaign', label:'Used in Campaign'},
-  {key:'primaryActivationTags', label:'Primary Activation', multi:true, arrayField:true},
-  {key:'salesEmailStatus', label:'Sales Outreach Email'},
+  {key:'plannedActivations', label:'Planned Activations', multi:true, arrayField:true},
   {key:'paidMediaStatus', label:'In paid media'},
   {key:'promotionPeriod', label:'Promotion Period'},
 ];
@@ -289,6 +288,10 @@ function applyFiltersFromURL(){
   }
   // A deep link to the planning views must not inherit the library's Live-only default.
   if(contentView!=='library' && !params.has('status')) activeFilters.status = [];
+  // Preserve previously shared links using the legacy activation filter.
+  if(params.has('primaryActivationTags') && !params.has('plannedActivations')){
+    activeFilters.plannedActivations = params.get('primaryActivationTags').split(',').filter(Boolean);
+  }
   FILTER_FIELDS.forEach(f => {
     if(!params.has(f.key)) return;
     const raw = params.get(f.key);
@@ -427,7 +430,7 @@ async function loadData(){
         DATA.forEach(it => {
           it.salesEmailStatus = it.salesEmail ? 'Available' : 'Not available';
           it.paidMediaStatus = it.paidMediaDate ? 'Yes' : 'No';
-          it.primaryActivationTags = it.primaryActivation ? it.primaryActivation.split(',').map(s=>s.trim()).filter(Boolean) : [];
+          it.plannedActivations = Array.isArray(it.plannedActivations) ? it.plannedActivations : String(it.primaryActivation||'').split(/[,;\\n]+/).map(s=>s.trim()).filter(Boolean);
         });
       }
     }
@@ -513,7 +516,7 @@ function toggleMultiFilter(key, value){
 function filtered(){
   const q = document.getElementById('search').value.trim().toLowerCase();
   return DATA.filter(item => {
-    const hay = [item.title,item.campaign,item.useCase,item.ownerTeam,item.audience,item.region,item.type,item.status,item.usedInCampaign,item.promotionPeriod,item.funnelStage,item.primaryActivation,item.ownerIndividual,item.publishedByVendor,item.notes,item.abstract].join(' ').toLowerCase();
+    const hay = [item.title,item.campaign,item.useCase,item.ownerTeam,item.audience,item.region,item.type,item.status,item.usedInCampaign,item.promotionPeriod,item.funnelStage,(item.plannedActivations||[]).join(' '),item.ownerIndividual,item.publishedByVendor,item.notes,item.abstract].join(' ').toLowerCase();
     const qok = !q || hay.includes(q);
     const fok = FILTER_FIELDS.every(f => {
       const v = activeFilters[f.key];
@@ -540,7 +543,7 @@ function row(item){
   return `<div class="row">
     <div>${contentArtwork(item)}<div class="row-title" style="cursor:pointer" onclick="openModal('${esc(item.id)}')">${esc(item.title)}</div>${item.abstract?`<div class="abstract-snippet">${esc(item.abstract)}</div>`:''}${item.type?`<span class="tag">${esc(item.type)}</span>`:''}${item.partnerUse?`<span class="tag green">Partner-use</span>`:''}</div>
     <div class="meta"><strong>${esc(item.campaign||'\u2014')}</strong><br>${esc(item.useCase||'')}</div>
-    <div class="meta">${item.primaryActivation?`<strong>${esc(item.primaryActivation)}</strong><br>`:''}${item.paidMediaDateDisplay?'Paid media date: '+esc(item.paidMediaDateDisplay):(item.primaryActivation?'':'\u2014')}</div>
+    <div class="meta">${item.plannedActivations?.length?`<strong>${esc(item.plannedActivations.join(', '))}</strong><br>`:''}${item.paidMediaDateDisplay?'Paid media date: '+esc(item.paidMediaDateDisplay):(item.plannedActivations?.length?'':'\u2014')}</div>
     <div class="meta">${esc(item.audience||'\u2014')}<br>${esc(item.region||'')}</div>
     <div class="meta"><strong>${esc(item.status||'\u2014')}</strong><br>${esc(item.publishDateDisplay||'')}</div>
     <div>${links}</div>
@@ -590,7 +593,7 @@ function downloadICS(id){
     item.ownerTeam ? 'Owner team: '+item.ownerTeam : '',
     item.ownerIndividual ? 'Owner: '+item.ownerIndividual : '',
     item.promotionPeriod ? 'Promotion period: '+item.promotionPeriod : '',
-    item.primaryActivation ? 'Primary activation: '+item.primaryActivation : '',
+    item.plannedActivations?.length ? 'Planned activations: '+item.plannedActivations.join(', ') : '',
     item.url ? 'Open content: '+item.url : '',
     item.partnerCampaignLink ? 'Partner campaign: '+item.partnerCampaignLink : ''
   ].filter(Boolean).join('\n\n');
@@ -677,7 +680,7 @@ function openModal(id){
           <strong>Status:</strong> ${esc(item.status || '\u2014')}<br>
           <strong>Publish date:</strong> ${esc(item.publishDateDisplay || '\u2014')}<br>
           <strong>Promotion period:</strong> ${esc(item.promotionPeriod || '\u2014')}<br>
-          <strong>Primary activation:</strong> ${esc(item.primaryActivation || '\u2014')}
+          <strong>Planned activations:</strong> ${esc((item.plannedActivations||[]).join(', ') || '\u2014')}
         </div>
       </div>
     </div>`;
@@ -690,7 +693,7 @@ document.addEventListener('keydown', e => { if(e.key === 'Escape') closeModal();
 const SORT_COLUMNS = [
   {label:'Title', key:'title'},
   {label:'Campaign / Use Case', key:'campaign'},
-  {label:'Primary Activation / Paid Media', key:'paidMediaDate'},
+  {label:'Planned Activations / Paid Media', key:'paidMediaDate'},
   {label:'Audience / Region', key:'audience'},
   {label:'Status / Date', key:'publishDate'},
   {label:'Links', key:null},
@@ -884,8 +887,8 @@ function findAttentionItems(){
       reasons.push('Publish date has passed, but status is still "' + item.status + '"');
     }
     const promoSet = !!(item.promotionPeriod && item.promotionPeriod.trim());
-    const noActivation = !item.primaryActivation || !item.primaryActivation.trim() ||
-      (item.primaryActivationTags || []).includes('No Planned Promotion');
+    const noActivation = !(item.plannedActivations || []).length ||
+      (item.plannedActivations || []).includes('No Planned Promotion');
     if(promoSet && noActivation){
       reasons.push('Promotion Period is set ("' + item.promotionPeriod + '") but no activation channel is planned');
     }
