@@ -174,7 +174,7 @@ h1{font-family:"Hitachi Sans",Arial,Helvetica,sans-serif;font-weight:400;font-si
     <div>
       <div class="company">Hitachi Vantara</div>
       <h1>Content Library</h1>
-      <div class="sub">Find what you need for your next customer conversation. Explore customer stories, analyst research, eBooks, campaign assets and available sales or marketing emails. Search by topic, campaign, status or owner, open an item to review its details and resources, then share content, personalize outreach or build a one-slide brief. See what is coming, plan ahead and share filtered views with colleagues.</div>
+      <div class="sub">Find the right content for your next customer conversation. Explore customer stories, analyst research, eBooks and campaign assets. Open an asset's Resources card to learn what it is and how to position it, access available promotional materials and partner campaigns, create personalized customer or PAM-to-partner emails, or build an overview slide. Filter content, explore upcoming plans and share views with colleagues.</div>
       <div class="hub-shortcuts"><span>Explore:</span>
         <a href="https://emmeeterry.github.io/Webinar-Activation-Hub/content-hub.html?view=calendar">Content Calendar &#8599;</a>
         <a href="https://hitachivantara.sharepoint.com/sites/To-PartnerCommunicationsFY23/SitePages/Upcoming-Content.aspx" target="_blank" rel="noopener noreferrer">Upcoming Content &#8599;</a>
@@ -276,7 +276,8 @@ activeFilters.status = ['Live'];
 
 function esc(s){ return (s==null?'':String(s)).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
 
-const ACTIVATION_LABELS = {"content syndication":"Content Syndication","webinar syndication":"Webinar Syndication","outbound email":"Outbound Email","marketing email":"Outbound Email","paid social":"Paid Social","paid media":"Paid Media","paid search":"Paid Search","paid search (sem)":"Paid Search","sem":"Paid Search","organic social":"Organic Social","sales email":"Sales Outreach","sales outreach email":"Sales Outreach","sales outreach":"Sales Outreach","nurture email":"Nurture Email","email nurture":"Nurture Email","field activation":"Field Activation","sdr activation":"SDR Email Cadence","sdr email cadence":"SDR Email Cadence","bytesize":"Bytesize","bytesize promotion":"Bytesize","campaign landing page":"Campaign Landing Page","web / landing page":"Campaign Landing Page","sales enablement":"Sales Enablement","partner activation":"Partner Activation","no planned promotion":"No Planned Promotion","tbc":"TBC","promoted fy25":"Promoted FY25"};
+const ACTIVATION_LABELS = {"content syndication":"Content Syndication","webinar syndication":"Webinar Syndication","outbound email":"Outbound Email / Email Cadence","marketing email":"Outbound Email / Email Cadence","paid social":"Paid Media","paid media":"Paid Media","paid search":"Paid Search","paid search (sem)":"Paid Search","sem":"Paid Search","organic social":"Organic Social","sales email":"Sales Outreach","sales outreach email":"Sales Outreach","sales outreach":"Sales Outreach","nurture email":"Nurture Email","email nurture":"Nurture Email","field activation":"Field Activation","sdr activation":"Outbound Email / Email Cadence","sdr email cadence":"Outbound Email / Email Cadence","bytesize":"Bytesize","bytesize promotion":"Bytesize","campaign landing page":"Campaign Landing Page","web / landing page":"Campaign Landing Page","sales enablement":"Sales Enablement","partner activation":"Partner Activation","no planned promotion":"No Planned Promotion","tbc":"TBC","promoted fy25":"Promoted FY25","email cadence":"Outbound Email / Email Cadence","outbound email / email cadence":"Outbound Email / Email Cadence"};
+const HIDDEN_ACTIVATIONS = new Set(["bytesize","promoted fy25","sales outreach","field activation","tbc"]);
 function normalizeActivations(values){
   const result = new Map();
   for(const value of values){
@@ -309,7 +310,7 @@ function applyFiltersFromURL(){
     const raw = params.get(f.key);
     activeFilters[f.key] = f.multi ? (raw ? raw.split(',') : []) : raw;
   });
-  activeFilters.plannedActivations = normalizeActivations(activeFilters.plannedActivations);
+  activeFilters.plannedActivations = normalizeActivations(activeFilters.plannedActivations).filter(v => !HIDDEN_ACTIVATIONS.has(v.toLowerCase()));
   if(params.has('q')) {
     const search = document.getElementById('search');
     if(search) search.value = params.get('q');
@@ -477,7 +478,7 @@ function multiSummaryLabel(f){
 }
 function makeFilterGroups(){
   document.getElementById('filterGroups').innerHTML = FILTER_FIELDS.map(f => {
-    const values = f.fixedOptions || uniqueValues(f.key);
+    const values = (f.fixedOptions || uniqueValues(f.key)).filter(v => f.key !== 'plannedActivations' || !HIDDEN_ACTIVATIONS.has(v.toLowerCase()));
     if(f.multi){
       const checks = values.map(v => {
         const checked = activeFilters[f.key].includes(v);
