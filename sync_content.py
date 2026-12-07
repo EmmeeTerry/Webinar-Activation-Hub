@@ -46,7 +46,8 @@ COLUMN_MAP = {
     "publishDate": "Publish Date",
     "partnerUse":  "Partner Use (Y/N)",
     "paidMediaDate":      "Paid Media Date (If any)",
-    "primaryActivation":  "Primary Activation Planned",
+    "primaryActivation":  "Primary Activation Planned",  # legacy compatibility
+    "plannedActivations": "Planned Activations",  # preferred Smartsheet multi-select column
     "marketingEmail":     "Marketing Email",
     "salesEmail":         "Sales Outreach Email",
     "sdrEmail":           "SDR Follow Up Email",
@@ -88,7 +89,7 @@ PROMOTION_DATE_COLUMNS = {
     "Organic social": "Organic Social Date (If any)",
 }
 
-TEXT_ONLY_FIELDS = {"title", "primaryActivation"}
+TEXT_ONLY_FIELDS = {"title", "primaryActivation", "plannedActivations"}
 
 OUTPUT_PATH = os.environ.get("OUTPUT_PATH", "content.json")
 DEBUG_COLUMNS = os.environ.get("DEBUG_COLUMNS") == "1"
@@ -159,6 +160,37 @@ def extract_value(cell, text_only=False):
     return cell.value
 
 
+def activation_values(value):
+    """Normalize Smartsheet multi-select arrays and legacy comma/semicolon text."""
+    if isinstance(value, list):
+        parts = value
+    elif isinstance(value, dict):
+        parts = value.get("values") or value.get("value") or []
+        if not isinstance(parts, list):
+            parts = [parts]
+    else:
+        parts = re.split(r"[,;\\n]+", str(value or ""))
+    return list(dict.fromkeys(str(part).strip() for part in parts if str(part).strip()))
+
+
+def planned_activation_cell(row, col_id_by_title):
+    """Read the structured MULTI_PICKLIST values, falling back to display text."""
+    col_id = col_id_by_title.get("Planned Activations")
+    if col_id is None:
+        return []
+    cell = next((c for c in row.cells if c.column_id == col_id), None)
+    if cell is None:
+        return []
+    object_value = getattr(cell, "object_value", None)
+    if object_value is not None:
+        values = getattr(object_value, "values", None)
+        if values is None and isinstance(object_value, dict):
+            values = object_value.get("values")
+        if values is not None:
+            return activation_values(values)
+    return activation_values(extract_value(cell, text_only=True))
+
+
 def cell_lookup_by_id(row, col_id_by_title, title, text_only=False):
     """Regular Sheets (unlike Reports) reliably match cell.column_id to
     column.id, so ID-based lookup works fine here."""
@@ -221,6 +253,15 @@ def fetch_content_rows(client, sheet_id):
             date = normalize_date(cell_lookup_by_id(row, col_id_by_title, column))
             if date:
                 promotion_dates.append({"channel": channel, "date": pretty_date(date)})
+        # One asset may be planned in many channels. A dated activation is a
+        # documented plan, even if the legacy primary-channel cell omitted it.
+        # Resource URL availability alone does not establish a plan.
+        planned = planned_activation_cell(row, col_id_by_title)
+        legacy = activation_values(raw.get("primaryActivation"))
+        dated = [entry["channel"] for entry in promotion_dates]
+        planned_activations = list(dict.fromkeys(planned + legacy + dated))
+        if len(planned_activations) > 1 and "No Planned Promotion" in planned_activations:
+            planned_activations.remove("No Planned Promotion")
         items.append({
             "id": slugify(title) + "-" + str(row.row_number),
             "title": title,
@@ -239,6 +280,7 @@ def fetch_content_rows(client, sheet_id):
             "paidMediaDate": paid_media_iso,
             "paidMediaDateDisplay": pretty_date(paid_media_iso) if paid_media_iso else "",
             "primaryActivation": raw.get("primaryActivation") or "",
+            "plannedActivations": planned_activations,
             "marketingEmail": clean_url(raw.get("marketingEmail")),
             "outboundEmailEnterprise": clean_url(raw.get("outboundEmailEnterprise")),
             "outboundBannerEnterprise": clean_url(raw.get("outboundBannerEnterprise")),
