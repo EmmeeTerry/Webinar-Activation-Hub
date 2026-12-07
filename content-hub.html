@@ -276,6 +276,18 @@ activeFilters.status = ['Live'];
 
 function esc(s){ return (s==null?'':String(s)).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
 
+const ACTIVATION_LABELS = {"content syndication":"Content Syndication","webinar syndication":"Webinar Syndication","outbound email":"Outbound Email","marketing email":"Outbound Email","paid social":"Paid Social","paid media":"Paid Media","paid search":"Paid Search","paid search (sem)":"Paid Search","sem":"Paid Search","organic social":"Organic Social","sales email":"Sales Outreach","sales outreach email":"Sales Outreach","sales outreach":"Sales Outreach","nurture email":"Nurture Email","email nurture":"Nurture Email","field activation":"Field Activation","sdr activation":"SDR Email Cadence","sdr email cadence":"SDR Email Cadence","bytesize":"Bytesize","bytesize promotion":"Bytesize","campaign landing page":"Campaign Landing Page","web / landing page":"Campaign Landing Page","sales enablement":"Sales Enablement","partner activation":"Partner Activation","no planned promotion":"No Planned Promotion","tbc":"TBC","promoted fy25":"Promoted FY25"};
+function normalizeActivations(values){
+  const result = new Map();
+  for(const value of values){
+    const clean = String(value||'').trim();
+    if(!clean) continue;
+    const label = ACTIVATION_LABELS[clean.toLowerCase()] || clean;
+    if(!result.has(label.toLowerCase())) result.set(label.toLowerCase(),label);
+  }
+  if(result.size>1) result.delete('no planned promotion');
+  return [...result.values()];
+}
 // ---- Shareable-link support: read/write filter state to the URL's query string ----
 function applyFiltersFromURL(){
   const params = new URLSearchParams(location.search);
@@ -297,6 +309,7 @@ function applyFiltersFromURL(){
     const raw = params.get(f.key);
     activeFilters[f.key] = f.multi ? (raw ? raw.split(',') : []) : raw;
   });
+  activeFilters.plannedActivations = normalizeActivations(activeFilters.plannedActivations);
   if(params.has('q')) {
     const search = document.getElementById('search');
     if(search) search.value = params.get('q');
@@ -396,7 +409,7 @@ function csvEscape(v){
 }
 function toCSV(items){
   const cols = ['title','type','campaign','useCase','funnelStage','ownerTeam','audience','status','region',
-                'publishDateDisplay','usedInCampaign','promotionPeriod','primaryActivation','paidMediaDateDisplay','url',
+                'publishDateDisplay','usedInCampaign','promotionPeriod','plannedActivations','paidMediaDateDisplay','url',
                 'abstract','partnerCampaignLink'];
   const header = cols.join(',');
   const rows = items.map(it => cols.map(c => csvEscape(it[c])).join(','));
@@ -430,7 +443,7 @@ async function loadData(){
         DATA.forEach(it => {
           it.salesEmailStatus = it.salesEmail ? 'Available' : 'Not available';
           it.paidMediaStatus = it.paidMediaDate ? 'Yes' : 'No';
-          it.plannedActivations = Array.isArray(it.plannedActivations) ? it.plannedActivations : [...new Set([...String(it.primaryActivation||'').split(/[,;\n]+/).map(s=>s.trim()).filter(Boolean), ...(it.promotionDates||[]).map(p=>p.channel).filter(Boolean)])];
+          it.plannedActivations = normalizeActivations([...(Array.isArray(it.plannedActivations) ? it.plannedActivations : String(it.primaryActivation||'').split(/[,;\n]+/)), ...(it.promotionDates||[]).map(p=>p.channel)]);
         });
       }
     }
