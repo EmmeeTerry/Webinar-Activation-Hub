@@ -48,15 +48,16 @@ def main():
     columns={c["id"]:c["title"] for c in first["columns"]}
     required={"Content Name","Campaign","Asset ID","Tactic ID","Status","Channel"}
     if not required.issubset(columns.values()):
-        raise RuntimeError("Required media columns missing")
+        raise SystemExit("Required media columns missing")
     allrows=list(first.get("rows",[]))
     total=first.get("totalRows")
+    print("First page rows:",len(allrows),"Total row count available:",isinstance(total,int))
     if not isinstance(total,int):
-        raise RuntimeError("Missing row count")
+        raise SystemExit("Missing row count")
     for p in range(2,(total+99)//100+1):
         allrows.extend(get(p).get("rows",[]))
     if len(allrows)!=total:
-        raise RuntimeError("Incomplete source pagination; existing feed preserved")
+        raise SystemExit("Incomplete source pagination; existing feed preserved")
     output=[]
     seen=set()
     skipped={"unmapped":0,"no_public_asset":0,"not_live":0,"duplicate":0}
@@ -105,7 +106,7 @@ def main():
         output.append({"id":"media-"+str(row["id"]),"assetId":aid,"tacticId":tid,"title":title,"campaign":camp,"useCase":case,"audience":audience,"region":region,"funnelStage":stage,"status":status,"date":date(v("Launch Date")),"endDate":date(v("End Date")),"period":taxonomy(v("Fiscal Half"),["1H","2H","H1","H2"]),"channels":channels,"image":u("Creative Preview IMG",IMAGE_HOSTS) or u("Tile IMG",IMAGE_HOSTS) or u("Snapshot IMG",IMAGE_HOSTS),"url":dest,"liveAd":u("LinkedIn Ad - LIVE",PUBLIC_HOSTS),"hubUrl":"https://hitachi-vantara.github.io/paid-media-hub/?asset="+urllib.parse.quote(aid,safe="")})
     print("Source rows:",total,"Eligible media activities:",len(output),"Excluded counts:",json.dumps(skipped))
     if not output:
-        raise RuntimeError("No eligible rows; inspect source status/ID mapping before publishing")
+        raise SystemExit("No eligible rows; inspect source status/ID mapping before publishing")
     payload={"lastRefreshed":datetime.datetime.now(datetime.timezone.utc).isoformat(),"scope":"Public-facing live/completed activities only; no budgets, targeting lists or performance data.","items":output}
     tmp=pathlib.Path("paid-media.json.tmp")
     tmp.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
@@ -114,4 +115,4 @@ def main():
 if __name__=="__main__":
     try: main()
     except Exception:
-        raise SystemExit("Paid media sync failed or no eligible rows. No new feed published.")
+        raise SystemExit("Paid media sync failed: "+type(__import__("sys").exc_info()[1]).__name__+". No new feed published.")
