@@ -169,7 +169,7 @@ def activation_values(value):
         if not isinstance(parts, list):
             parts = [parts]
     else:
-        parts = re.split(r"[,;\\n]+", str(value or ""))
+        parts = re.split(r"[,;\n]+", str(value or ""))
     return list(dict.fromkeys(str(part).strip() for part in parts if str(part).strip()))
 
 
