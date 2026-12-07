@@ -1,0 +1,27 @@
+name: Sync Paid Media Campaign Activities
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: paid-media-sync-main
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate limited public-facing activity feed
+        env:
+          SMARTSHEET_API_TOKEN: ${{ secrets.SMARTSHEET_API_TOKEN }}
+          PAID_MEDIA_SHEET_ID: ${{ secrets.PAID_MEDIA_SHEET_ID }}
+        run: |
+          set -euo pipefail
+          python3 sync_paid_media.py
+          git config user.name "paid-media-hub-bot"
+          git config user.email "actions@github.com"
+          git add paid-media.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Refresh approved-scope paid media activity feed"
+          git pull --rebase origin main
+          git push origin HEAD:main
