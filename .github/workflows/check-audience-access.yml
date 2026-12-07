@@ -32,6 +32,8 @@ jobs:
                   sys.exit("Unexpected response.")
               print("Audience sheet read access confirmed.")
               print("Column count:",len(columns))
+              for col in columns:
+                  print("Column:",str(col.get("title","")).replace("\\n"," "), "Type:",col.get("type",""))
           except urllib.error.HTTPError as e:
               sys.exit("Smartsheet returned HTTP "+str(e.code))
           except Exception:
