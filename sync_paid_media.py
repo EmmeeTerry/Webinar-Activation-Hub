@@ -50,14 +50,30 @@ def main():
     if not required.issubset(columns.values()):
         raise SystemExit("Required media columns missing")
     allrows=list(first.get("rows",[]))
-    total=first.get("totalRows")
-    print("First page rows:",len(allrows),"Total row count available:",isinstance(total,int))
+    total=first.get("totalRowCount",first.get("totalRows"))
     if not isinstance(total,int):
-        raise SystemExit("Missing row count")
-    for p in range(2,(total+99)//100+1):
-        allrows.extend(get(p).get("rows",[]))
-    if len(allrows)!=total:
+        total=None
+    ids={r["id"] for r in allrows}
+    if len(ids)!=len(allrows):
+        raise SystemExit("Duplicate rows on first page")
+    page=1
+    batch=allrows[:]
+    while (len(allrows)<total if total is not None else len(batch)==100):
+        page+=1
+        if page>1000:
+            raise SystemExit("Pagination safety limit exceeded")
+        batch=get(page).get("rows",[])
+        if not batch:
+            break
+        newids={r["id"] for r in batch}
+        if len(newids)!=len(batch) or newids.intersection(ids):
+            raise SystemExit("Repeated page or duplicate rows; existing feed preserved")
+        ids.update(newids)
+        allrows.extend(batch)
+    if total is not None and len(allrows)!=total:
         raise SystemExit("Incomplete source pagination; existing feed preserved")
+    total=len(allrows)
+    print("Source pagination completed:",total,"rows across",page,"pages")
     output=[]
     seen=set()
     skipped={"unmapped":0,"no_public_asset":0,"not_live":0,"duplicate":0}
