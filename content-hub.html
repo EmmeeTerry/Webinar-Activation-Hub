@@ -430,7 +430,7 @@ async function loadData(){
         DATA.forEach(it => {
           it.salesEmailStatus = it.salesEmail ? 'Available' : 'Not available';
           it.paidMediaStatus = it.paidMediaDate ? 'Yes' : 'No';
-          it.plannedActivations = Array.isArray(it.plannedActivations) ? it.plannedActivations : String(it.primaryActivation||'').split(/[,;\\n]+/).map(s=>s.trim()).filter(Boolean);
+          it.plannedActivations = Array.isArray(it.plannedActivations) ? it.plannedActivations : [...new Set([...String(it.primaryActivation||'').split(/[,;\\n]+/).map(s=>s.trim()).filter(Boolean), ...(it.promotionDates||[]).map(p=>p.channel).filter(Boolean)])];
         });
       }
     }
