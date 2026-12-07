@@ -1,0 +1,41 @@
+name: Inspect Paid Media Smartsheet Schema
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Inspect column metadata only
+        env:
+          SMARTSHEET_API_TOKEN: ${{ secrets.SMARTSHEET_API_TOKEN }}
+          PAID_MEDIA_SHEET_ID: ${{ secrets.PAID_MEDIA_SHEET_ID }}
+        run: |
+          python3 - <<'PY'
+          import os, sys, urllib.request, urllib.error, json
+          token = os.environ.get("SMARTSHEET_API_TOKEN", "")
+          sheet = os.environ.get("PAID_MEDIA_SHEET_ID", "")
+          if not token or not sheet.isdigit():
+              sys.exit("Missing required secrets.")
+          request = urllib.request.Request(
+              "https://api.smartsheet.com/2.0/sheets/" + sheet + "/columns?includeAll=true",
+              headers={"Authorization": "Bearer " + token, "Accept": "application/json"})
+          try:
+              with urllib.request.urlopen(request, timeout=30) as response:
+                  data = json.load(response)
+              columns = data.get("data")
+              if not isinstance(columns, list):
+                  sys.exit("Unexpected column response.")
+              print("Column count:", len(columns))
+              for column in columns:
+                  title = str(column.get("title", ""))
+                  # Never emit credentials, option lists, IDs, formulas or row values.
+                  if any(w in title.lower() for w in ("password", "secret", "token", "credential", "api key", "email address", "phone number")):
+                      title = "[restricted field]"
+                  print(json.dumps({"title": title, "type": column.get("type")}, ensure_ascii=True))
+          except urllib.error.HTTPError as error:
+              sys.exit("Smartsheet returned HTTP " + str(error.code))
+          except Exception:
+              sys.exit("Schema inspection failed.")
+          PY
