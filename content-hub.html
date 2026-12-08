@@ -114,7 +114,7 @@ h1{font-family:"Hitachi Sans",Arial,Helvetica,sans-serif;font-weight:400;font-si
 .resource-btn:hover{background:var(--black);color:var(--white)}
 .resource-btn.unavailable{color:var(--gray3);border-color:var(--gray2);background:var(--gray1);pointer-events:none}
 .modal-meta{font-size:13px;color:var(--gray5);line-height:1.8}
-.modal-meta strong{color:var(--gray6)}
+.resource-notes{white-space:pre-line;overflow-wrap:anywhere}.resource-notes p{margin:0 0 .8em}.resource-notes p:last-child{margin:0}.modal-body>div{min-width:0}.modal-meta strong{color:var(--gray6)}
 @media(max-width:900px){.modal-body{grid-template-columns:1fr}}
 .btn.small{padding:6px 9px;font-size:9px;display:block;text-align:center;margin-bottom:5px;width:100%}
 .btn.small:last-child{margin-bottom:0}
@@ -638,6 +638,16 @@ function relatedContentAssets(item){
     .sort((a,b)=>b.score-a.score||(b.item.publishDate||'').localeCompare(a.item.publishDate||''))
     .slice(0,5).map(x=>x.item);
 }
+function resourceNotes(value){
+  // Older rows contain paired spaces in place of the original section breaks.
+  const labels = /(?:^| {2,}|\n+)(Key message \/ Partner value|Customer challenge \/ Use case|Products \/ Technologies|Primary use cases|Funnel stage|Competitive positioning|Call to action|Suggested timing|Content URL)(?: {2,}|\s*:\s*|\n+)/gi;
+  const matches = [...value.matchAll(labels)];
+  if(!matches.length) return esc(value);
+  return esc(value.slice(0,matches[0].index)) + matches.map((m,i)=>{
+    const end = matches[i+1]?.index ?? value.length;
+    return '<p><strong>'+esc(m[1])+'</strong><br>'+esc(value.slice(m.index+m[0].length,end).trim())+'</p>';
+  }).join('');
+}
 function openModal(id){
   const item = DATA.find(x => x.id === id); if(!item) return;
   document.getElementById('mTitle').textContent = item.title;
@@ -663,7 +673,7 @@ function openModal(id){
     <div>
       ${contentArtwork(item,'content-cover-large')}
       ${item.abstract?.trim() ? `<div class="modal-box"><h3>Description</h3><div class="modal-meta">${esc(item.abstract)}</div></div>` : ''}
-      ${item.notes?.trim() ? `<div class="modal-box"><h3>Notes</h3><div class="modal-meta">${esc(item.notes)}</div></div>` : ''}
+
       ${promotionDates.length ? `<div class="modal-box"><h3>Promotion dates</h3><div class="modal-meta">${promotionDates.map(({channel,date}) => `<div><strong>${esc(channel)}:</strong> ${esc(date)}</div>`).join('')}</div></div>` : ''}
       <div class="modal-box"><h3>Promotional resources</h3>${item.paidMediaDate && !item.paidSocialAds ? '<p class="modal-meta">A paid media date is recorded. No paid media creative link is available in the Hub.</p>' : ''}<div class="resource-grid">${resources.map(([n,u]) =>
         u ? `<a class="resource-btn" href="${esc(u)}" target="_blank">${esc(n)} &#8599;</a>`
@@ -679,6 +689,7 @@ function openModal(id){
             : `<div class="resource-btn unavailable">Add to calendar &middot; already passed</div>`
         ) : ''}
       </div></div>
+      ${item.notes?.trim() ? `<div class="modal-box"><h3>Notes</h3><div class="modal-meta resource-notes">${resourceNotes(item.notes)}</div></div>` : ''}
       ${relatedContentAssets(item).length ? `<div class="modal-box"><h3>Related campaign resources</h3><p class="modal-meta">Explore live content from the same campaign or use case.</p><div style="display:grid;gap:8px">${relatedContentAssets(item).map(r=>`<a href="./content-hub.html?item=${encodeURIComponent(r.id)}" target="_blank" rel="noopener noreferrer" style="display:block;border:1px solid #dce2e8;border-left:3px solid #c90016;padding:10px 12px;color:#243141;text-decoration:none"><strong>${esc(r.title)}</strong><br><small>${esc(r.type||'Content')} · ${esc(r.campaign||'Campaign resource')}</small></a>`).join('')}</div></div>` : ''}
     </div>
     <div>
@@ -700,6 +711,7 @@ function openModal(id){
     </div>`;
   document.getElementById('copyResourceCardBtn').onclick = event => copyResourceCardLink(item.id, event.currentTarget);
   document.getElementById('modal').classList.add('open');
+  document.getElementById('modal').scrollTop = 0;
 }
 function closeModal(){ document.getElementById('modal').classList.remove('open'); }
 document.addEventListener('keydown', e => { if(e.key === 'Escape') closeModal(); });
