@@ -4,7 +4,7 @@
   "notes": [
     "Initial LinkedIn awareness targets were expected to be revised after 1–2 months of activity.",
     "Content syndication commitments are monthly regional targets, not individual asset benchmarks.",
-    "India document lead generation historical benchmark is ambiguous: '$57 to 9%' in the source. Excluded from comparison pending confirmation.",
+    "India document lead generation historical benchmarks confirmed by Emmee on December 8, 2026: $57 CPL and 9% completion rate. Initial completion-rate target remains over 8%.",
     "BrightTALK benchmarks are specific to webinar syndication and must not be applied to all webinars.",
     "Programmatic impressions are measured against planned delivery; no fixed numeric benchmark supplied."
   ],
@@ -414,6 +414,28 @@
       "max": 30,
       "direction": "higher",
       "definition": "At least one ad click or one lead per engaged account; denominator is the target account list. Indicative only."
+    },
+    {
+      "id": "linkedin:document_lead_gen:India:cpl:benchmark",
+      "channel": "linkedin",
+      "tactic": "document_lead_gen",
+      "geo": "India",
+      "metric": "cpl",
+      "unit": "USD",
+      "kind": "benchmark",
+      "value": 57,
+      "direction": "lower"
+    },
+    {
+      "id": "linkedin:document_lead_gen:India:completion_rate:benchmark",
+      "channel": "linkedin",
+      "tactic": "document_lead_gen",
+      "geo": "India",
+      "metric": "completion_rate",
+      "unit": "percent",
+      "kind": "benchmark",
+      "value": 9,
+      "direction": "higher"
     }
   ]
 }
