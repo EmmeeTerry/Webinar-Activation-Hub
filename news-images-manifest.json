@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T16:22:39.527897+00:00",
+  "generatedAt": "2026-12-08T05:27:59.698833+00:00",
   "images": [
     {
       "id": "451-research-market-hitachi-vantara-s-iq-increases-ai-storage-momentum-adds-ai-recovery-ca-14",
@@ -35,6 +35,11 @@
       "id": "achieve-cyber-resilience-with-a-risk-optimized-data-foundation-solution-profile-23",
       "path": "news-images/achieve-cyber-resilience-with-a-risk-optimized-data-foundation-solution-profile-23.webp",
       "type": "Solution Profile"
+    },
+    {
+      "id": "avoiding-technology-cul-de-sacs-building-an-adaptable-foundation-for-ai-webinar-145",
+      "path": "news-images/avoiding-technology-cul-de-sacs-building-an-adaptable-foundation-for-ai-webinar-145.webp",
+      "type": "Webinar"
     },
     {
       "id": "build-modern-ai-ready-infrastructure-without-starting-over-webinar-40",
