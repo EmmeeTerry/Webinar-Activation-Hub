@@ -67,6 +67,7 @@ body.presenting #stage{display:flex}
 .btn{display:inline-block;border:1px solid var(--red);background:#fff;color:var(--red);padding:9px 14px;font-weight:700;font-size:13px;cursor:pointer;text-decoration:none}
 .btn.primary{background:var(--red);color:#fff}
 .btn:disabled{opacity:.5;cursor:wait}
+.scopebar{flex-basis:100%;font-size:13.5px;color:var(--dark);padding:8px 0 2px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}.scopebar .sbnote{flex-basis:100%;font-size:12px;color:var(--gray)}.pstat{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.4px;padding:2px 7px;border-radius:10px}.pstat.now{background:#e6f4ec;color:var(--green)}.pstat.done{background:#ececef;color:var(--dark)}.pstat.soon{background:#fff3e0;color:var(--amber)}
 .toolbar{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 2px 8px #0001}
 .toolbar .wrap{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;padding-top:9px;padding-bottom:9px}
 .field{display:flex;flex-direction:column;gap:3px;font-size:11px;font-weight:700;color:var(--gray);text-transform:uppercase;letter-spacing:.5px}
@@ -179,7 +180,8 @@ dialog::backdrop{background:#0008}
 dialog iframe{border:0;width:100%;height:calc(100% - 84px);background:#fff}
 #toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--dark);color:#fff;padding:10px 16px;font-size:13px;display:none;z-index:60}
 @media(max-width:1000px){.journey{grid-template-columns:1fr 1fr;row-gap:14px}.stage:nth-child(3){border-left:0;padding-left:0}.wall{grid-template-columns:repeat(4,1fr)}.exec{grid-template-columns:repeat(3,1fr)}}
-@media(max-width:760px){.how,.grid2,.grid3,.qcols,.res{grid-template-columns:1fr}.journey{grid-template-columns:1fr}.stage{border-left:0;padding:0}.toolbar{position:static}.field{flex:1 1 45%}.field select{min-width:0;width:100%}.wrap{padding:0 12px}main{padding:12px}.sec{padding:14px}.header h1{font-size:22px}.exec{grid-template-columns:1fr 1fr}table.mat{display:block;overflow-x:auto}}
+@media(max-width:760px){.how,.grid2,.grid3,.qcols,.res{grid-template-columns:1fr}.journey{grid-template-columns:1fr}.stage{border-left:0;padding:0}.scopebar{flex-basis:100%;font-size:13.5px;color:var(--dark);padding:8px 0 2px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}.scopebar .sbnote{flex-basis:100%;font-size:12px;color:var(--gray)}.pstat{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.4px;padding:2px 7px;border-radius:10px}.pstat.now{background:#e6f4ec;color:var(--green)}.pstat.done{background:#ececef;color:var(--dark)}.pstat.soon{background:#fff3e0;color:var(--amber)}
+.toolbar{position:static}.field{flex:1 1 45%}.field select{min-width:0;width:100%}.wrap{padding:0 12px}main{padding:12px}.sec{padding:14px}.header h1{font-size:22px}.exec{grid-template-columns:1fr 1fr}table.mat{display:block;overflow-x:auto}}
 /* Hitachi Vantara template slides (1280x720 = 13.333x7.5in at 96px/in) */
 .slide.hv,.slide.hv-cover{padding:0;display:block;font-family:"Hitachi Sans",Arial,Helvetica,sans-serif;color:#222;line-height:1.3}
 .slide.hv::before,.slide.hv-cover::before{display:none}
@@ -245,6 +247,7 @@ dialog iframe{border:0;width:100%;height:calc(100% - 84px);background:#fff}
   <label class="field">GEO<select id="fGeo"><option value="all">All GEOs</option><option>AMER</option><option>EMEA</option><option>APAC</option></select></label>
   <button class="btn" id="reset" type="button">Reset</button>
   <span style="display:flex;gap:8px;margin-left:auto;flex-wrap:wrap"><button class="btn" id="share" type="button">Copy link to this view</button><button class="btn primary" id="pptx" data-dl="1" type="button">Download your customized PowerPoint</button></span>
+  <div class="scopebar" id="scopebar" role="status" aria-live="polite"></div>
   <nav class="tabs" role="tablist" aria-label="Sections"><button type="button" data-tab="story">The campaign</button><button type="button" data-tab="journey">Customer journey</button><button type="button" data-tab="quarter">This quarter</button><button type="button" data-tab="teams">Regions, partners &amp; Sales</button><button type="button" data-tab="materials">Activation materials</button><button type="button" data-tab="paid">Paid media performance</button><button type="button" data-tab="slides" class="sl">View slides</button></nav>
 </div></div>
 
@@ -432,10 +435,11 @@ function quarterStory(rs,range){
   for(const y of g.values()){const regs=[...y.regions].filter(Boolean);y.title=y.r.channel+' · '+regs.join(', ')+': '+(y.r.headline||y.r.title);if(regs.length>1)y.why=y.why.replace(/ in (AMER|EMEA|APAC|Global)/,' in '+regs.join(', '))}return out};
  const uniq=a=>{const s=new Set();return a.filter(x=>{const k=x.ch+'|'+norm(x.title)+'|'+(x.date?x.date.getTime():'');if(s.has(k))return false;s.add(k);return true})};
  const LBL={content:['campaign assets went live','Customers can now find these assets: '],sales:['assets got approved Sales/SDR follow-up','Sales and SDRs have approved follow-up for: '],email:['assets got a customer email','Outbound email is ready to invite buyers to: ']};
- const groupDay=a=>{const g=new Map();a.forEach(x=>{if(!LBL[x.ch]||!x.r||x.r.kind!=='content')return;const k=x.ch+'|'+x.date.getTime();(g.get(k)||g.set(k,[]).get(k)).push(x)});const drop=new Set();const add=[];
-  for(const arr of g.values()){if(arr.length<3)continue;arr.forEach(x=>drop.add(x));const l=LBL[arr[0].ch];const types=[...new Set(arr.map(x=>x.r.type))];add.push({date:arr[0].date,ch:arr[0].ch,title:arr.length+' '+l[0]+' ('+types.slice(0,3).join(', ')+(types.length>3?', …':'')+')',why:l[1]+arr.map(x=>x.r.title).join('; ')+'.',ev:arr[0].ev,group:arr.map(x=>x.r)})}
+ const LBLN={content:['campaign assets scheduled to go live','Planned to go live: ']};
+ const groupDay=(a,i)=>{const L=i===0?LBL:i===2?LBLN:{};const g=new Map();a.forEach(x=>{if(!L[x.ch]||!x.r||x.r.kind!=='content')return;const k=x.ch+'|'+x.date.getTime();(g.get(k)||g.set(k,[]).get(k)).push(x)});const drop=new Set();const add=[];
+  for(const arr of g.values()){if(arr.length<3)continue;arr.forEach(x=>drop.add(x));const l=L[arr[0].ch];const types=[...new Set(arr.map(x=>x.r.type))];add.push({date:arr[0].date,ch:arr[0].ch,title:arr.length+' '+l[0]+' ('+types.slice(0,3).join(', ')+(types.length>3?', …':'')+')',why:l[1]+arr.map(x=>x.r.title).join('; ')+'.',ev:arr[0].ev,group:arr.map(x=>x.r)})}
   return a.filter(x=>!drop.has(x)).concat(add)};
- const G=[H,R,N,U].map(a=>groupDay(uniq(groupPaid(a))).sort(so));
+ const G=[H,R,N,U].map((a,i)=>groupDay(uniq(groupPaid(a)),i).sort(so));
  return{H:G[0],R:G[1],N:G[2],U:G[3],past,future:range.start>TODAY}}
 
 function journey(rs,range){
@@ -565,7 +569,7 @@ function quarterHtml(V){const S=V.story;const qs=[1,2,3,4];
  <div class="qtabs">${qs.map(q=>`<button type="button" class="qtab${state.q===String(q)?' on':''}" data-q="${q}">${state.fy} Q${q}${state.fy===NOW.fy&&q===NOW.q?'<span class="now">NOW</span>':''}</button>`).join('')}<button type="button" class="qtab${state.q==='all'?' on':''}" data-q="all">Full ${state.fy}</button></div>
  ${S.H.length?`<div class="chmix">${mixHtml(S.H)}</div>`:''}
  <div class="qcols"><div class="qcol"><h3>What happened</h3><p class="hint">${S.future?'This period hasn’t started yet.':'Delivered, launched or completed, with evidence.'}</p>${listHtml(S.H,8,S.future?'Nothing has happened yet in this period.':'No completed activity is recorded for this selection.')}</div>
- <div class="qcol"><h3>What’s running</h3><p class="hint">${S.past?'This period has ended.':S.future?'This period hasn’t started yet.':'Live in market right now. '+V.exec.live+' campaign assets are live and available to customers.'}</p>${listHtml(S.R,8,S.past?'Nothing from this period is still running in paid media.':'No paid media flights are live for this selection right now.')}</div>
+ <div class="qcol"><h3>What’s running</h3><p class="hint">${S.past?'This period has ended.':S.future?'This period hasn’t started yet.':'Live in market right now. '+V.exec.live+' campaign assets are live and available to customers.'}</p>${listHtml(S.R,8,S.past?'Nothing from this period is still running in paid media.':S.future?'Nothing is running yet. This period hasn’t started.':'No paid media flights are live for this selection right now.')}</div>
  <div class="qcol"><h3>What’s next</h3><p class="hint">${esc(V.nextLabel)}.</p>${listHtml(V.next,8,'Nothing is scheduled yet for this selection.')}</div></div>
  ${S.U.length?`<details class="more" style="margin-top:10px"><summary>${S.U.length} scheduled item${S.U.length>1?'s':''} in this period without a completion record</summary><p class="note">These were planned but the trackers don’t yet show them as live or delivered, so they’re left out of “What happened.”</p>${S.U.map(itemHtml).join('')}</details>`:''}</section>`}
 
@@ -617,6 +621,9 @@ function resourceGroups(V){const byDate=(a,b)=>(b.date||0)-(a.date||0);const G=[
  const pem=V.pem.slice(0,3).map(e=>({t:e.title,s:'Ready-to-send partner email',u:e.deep}));if(pem.length)G.push({h:'Partner emails',items:pem});
  G.push({h:'Hubs',items:[{t:'Paid Media Hub',s:'Creative, flights and status',u:LINK.paid},{t:'Single-activity paid media reporting (Looker)',s:'Performance by activity',u:LINK.looker},{t:'Integrated Campaign View',s:'This exact view, live',u:writeURL()}]});
  return G}
+function scopeBar(){const r=qRange(state.fy,state.q);const st=r.end<TODAY?['Complete','done']:r.start>TODAY?['Not started yet','soon']:['In progress','now'];
+ const extra=[state.aud==='all'?'':(state.aud==='ent'?'Enterprise':'Midmarket'),state.geo==='all'?'':state.geo].filter(Boolean).join(' · ');
+ return `<b>Showing</b> ${esc(scopeName())} · <b>${esc(qName(state.fy,state.q))}</b>${extra?' · '+esc(extra):''} <span class="pstat ${st[1]}">${st[0]}</span><span class="sbnote">The fiscal year and quarter set what’s marked <i>This period</i> in the journey, the quarter’s activity, regional flights, paid media and your slides. Activation materials always list everything live.</span>`}
 function slideDefs(V){
  const lv=level(),u=lv==='uc'?UC():null,us=u&&ucStrat(u.id),cs=campStrat(lv==='portfolio'?'dmr':state.camp);const S=[];let n=1;
  const sup=scopeText();const B=new URL('brand/',location.href).href;
@@ -653,7 +660,7 @@ function setTab(t){if(!TABS.includes(t))return;state.tab=t;applyTab();writeURL()
 
 function render(){
  const V=model();VIEW=V;V.slides=slideDefs(V);
- document.getElementById('app').innerHTML=storyHtml(V)+journeyHtml(V)+quarterHtml(V)+teamsHtml(V)+materialsHtml(V)+paidHtml(V)+slidesHtml(V);
+ document.getElementById('scopebar').innerHTML=scopeBar();document.getElementById('app').innerHTML=storyHtml(V)+journeyHtml(V)+quarterHtml(V)+teamsHtml(V)+materialsHtml(V)+paidHtml(V)+slidesHtml(V);
  dataDetails();applyTab();
  document.title=scopeName()+' · Integrated Campaign Journey and Slide Builder';
 }
