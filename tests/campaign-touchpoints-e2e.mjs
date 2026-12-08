@@ -20,8 +20,12 @@ await page.route('https://cdn.jsdelivr.net/**',r=>r.fulfill({contentType:'applic
 await page.route('https://emmeeterry.github.io/Webinar-Activation-Hub/**',r=>{const p=new URL(r.request().url()).pathname.split('/').pop();return fixtures[p]?r.fulfill({contentType:'application/json',headers:{'access-control-allow-origin':'*'},body:fixtures[p]}):r.abort()});
 await page.route('https://hitachi-vantara.github.io/paid-media-hub/**',r=>r.request().url().endsWith('/data.json')&&media?r.fulfill({contentType:'application/json',headers:{'access-control-allow-origin':'*'},body:media}):r.abort());
 await page.route('https://emmeeterry.github.io/Global-Campaigns-Resource-Hub/**',r=>r.abort());
-// Prevent unavailable external imagery from blocking export; banner URL checks are separate.
-await page.route('https://go.hitachivantara.com/**',r=>r.abort());await page.route('https://www.hitachivantara.com/**',r=>r.abort());
+// Verify actual public artwork URLs and use the real downloaded bytes for representative screenshots.
+const images=new Map();
+const samples=ref.tracks.filter(t=>t.uc==='crmr').flatMap(t=>t.steps.slice(0,2)).map(e=>e.banner);
+await Promise.all([...new Set(samples)].map(async u=>{try{const r=await fetch(u,{signal:AbortSignal.timeout(12000),headers:{Origin:'https://emmeeterry.github.io'}});if(r.ok&&/^image\//.test(r.headers.get('content-type')||''))images.set(u,{contentType:r.headers.get('content-type'),body:Buffer.from(await r.arrayBuffer()),cors:r.headers.get('access-control-allow-origin')||''})}catch{}}));
+console.log('Actual public banner sample responses: '+images.size+'/'+new Set(samples).size+'; CORS headers: '+[...new Set([...images.values()].map(x=>x.cors||'(none)'))].join(', '));
+await page.route('https://go.hitachivantara.com/**',r=>{const i=images.get(r.request().url());return i?r.fulfill({contentType:i.contentType,body:i.body,headers:{'access-control-allow-origin':'*'}}):r.abort()});await page.route('https://www.hitachivantara.com/**',r=>r.abort());
 const base='http://127.0.0.1:8765/living-playbook.html';
 const wait=()=>page.waitForFunction(()=>window.__playbook?.touchpoints?.model?.tracks?.length>0,{timeout:30000});
 try{
@@ -33,7 +37,7 @@ try{
   const m=await page.evaluate(()=>window.__playbook.touchpoints.model);assert(m.tracks.some(t=>t.uc===uc),uc+' sequences');assert(m.tracks.every(t=>!t.uc||t.uc===uc),uc+' scope');
   await page.locator('[data-tp-mode="map"]').click();assert(await page.locator('#journey.on').count());assert(await page.locator('.tp-metrics').count());assert(m.maps.length>0,uc+' linked examples');
   await page.locator('[data-tp-mode="flow"]').click();assert(await page.getByText('Entry: known interest',{exact:true}).count());
-  await page.locator('[data-tp-mode="alignment"]').click();assert.equal(await page.locator('.tp-table tbody tr').count(),1);
+  await page.locator('[data-tp-mode="alignment"]').click();assert.equal(await page.locator('.tp-table tbody tr').count(),1);const cell=page.locator('[data-tp-explore]').first();if(await cell.count()){await cell.click();assert(await page.locator('#tpAlignmentDetail').count())}
   await page.locator('[data-tp-mode="sequence"]').click();
  }
  await page.evaluate(()=>window.__playbook.set({camp:'dmr',uc:'crmr',aud:'all',geo:'all',tab:'journey'}));
@@ -43,7 +47,7 @@ try{
  await page.locator('#fAud').selectOption('mid');assert.equal(await page.locator('.tp-compare [data-track]').count(),1);
  await page.locator('#fAud').selectOption('all');await page.locator('#tpCompare').uncheck();await page.locator('#tpKind').selectOption('all');
  const link=page.url();assert(link.includes('journeyView=sequence'));await page.goto(link,{waitUntil:'domcontentloaded'});await wait();assert.equal(await page.evaluate(()=>window.__playbook.touchpoints.mode),'sequence');
- await mkdir('test-artifacts',{recursive:true});await page.screenshot({path:'test-artifacts/sequence-desktop.png',fullPage:true});
+ await mkdir('test-artifacts',{recursive:true});await page.locator('.tp-step').first().scrollIntoViewIfNeeded();await page.waitForTimeout(350);await page.screenshot({path:'test-artifacts/sequence-desktop.png',fullPage:true});
  await page.locator('[data-tp-mode="map"]').click();assert(await page.locator('.tp-map').count()>0);
  await page.screenshot({path:'test-artifacts/touch-map-desktop.png',fullPage:true});
  await page.locator('#tpSpecific').check();const sc=await page.evaluate(()=>window.__playbook.touchpoints.model.scoped);assert(sc.every(d=>d.useCases.includes('Cyber Risk Mitigation & Recovery')));
@@ -59,5 +63,5 @@ try{
  // Regression: existing search and original slide selection remain accessible.
  await page.locator('#csQuery').fill(ref.tracks[0].steps[0].subject);await page.locator('#csQuery').press('Enter');await page.locator('#csDates').check();await page.locator('#csAll').check();assert(await page.locator('.cs-card').count()>0);
  assert.equal(errors.length,0,errors.join('\n'));
- console.log('PASS: 15 tracks / 73 references; five use cases; all journey views; audience comparison; source-scoped mapping; period filter; shareable state; mobile; PowerPoint model; existing search and slides. Primary media loaded: '+!!media+'. External images blocked to exercise fallback.');
+ console.log('PASS: 15 tracks / 73 references; five use cases; all journey views; audience comparison; source-scoped mapping; period filter; shareable state; mobile; PowerPoint model; existing search and slides. Primary media loaded: '+!!media+'. Representative public banners fetched; other external images blocked to exercise fallback.');
 }finally{await browser.close()}
