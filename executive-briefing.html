@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Global Campaigns Executive Briefing | Hitachi Vantara</title>
+<style>
+:root{--red:#cc0000;--dark:#202124;--gray:#62656b;--line:#dedee2;--light:#fff3f3;--bg:#f4f4f6;--green:#1e7f4f;--amber:#b26a00}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--dark);font:14px "Segoe UI",Arial,sans-serif}
+a{color:var(--red)}
+button,select{font:inherit}
+.header{background:var(--red);color:#fff;padding:18px 0}
+.wrap{max-width:1320px;margin:auto;padding:0 20px}
+.eyebrow{font-size:11px;font-weight:700;letter-spacing:1.5px}
+.header h1{margin:6px 0 4px;font-size:26px}
+.header p{margin:0;font-size:13px;opacity:.95}
+.header a{color:#fff;font-weight:700}
+.toolbar{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 2px 8px #0001}
+.toolbar .wrap{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;padding-top:10px;padding-bottom:10px}
+.field{display:flex;flex-direction:column;gap:3px;font-size:11px;font-weight:700;color:var(--gray);text-transform:uppercase;letter-spacing:.5px}
+.field select{min-width:130px;padding:6px 8px;border:1px solid var(--line);background:#fff;color:var(--dark);font-size:13px;text-transform:none;letter-spacing:0;font-weight:400}
+.spacer{flex:1}
+.btn{border:1px solid var(--red);background:#fff;color:var(--red);padding:8px 12px;font-weight:700;font-size:12px;cursor:pointer}
+.btn.primary{background:var(--red);color:#fff}
+.btn:disabled{opacity:.5;cursor:wait}
+.feeds{display:flex;flex-wrap:wrap;gap:6px;padding:8px 0 0;font-size:11px;color:var(--gray)}
+.pill{border:1px solid var(--line);background:#fff;padding:2px 8px;border-radius:10px}
+.pill.ok::before{content:"● ";color:var(--green)}
+.pill.err::before{content:"● ";color:var(--red)}
+.context{font-size:12px;color:var(--gray);padding:10px 0 0}
+.context b{color:var(--dark)}
+#deck{display:flex;flex-direction:column;gap:22px;padding:20px 0 40px}
+.slide-card{background:#fff;border:1px solid var(--line);box-shadow:0 4px 16px #0000000d}
+.slide-bar{display:flex;align-items:center;gap:8px;padding:8px 12px;border-bottom:1px solid var(--line);font-size:12px;color:var(--gray)}
+.slide-bar b{color:var(--dark)}
+.slide-bar .spacer{flex:1}
+.slide-bar button{border:0;background:none;color:var(--red);font-weight:700;cursor:pointer;font-size:12px;padding:4px 6px}
+.frame{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;background:#fff}
+.slide{position:absolute;left:0;top:0;width:1280px;height:720px;transform-origin:0 0;padding:46px 56px 40px;display:flex;flex-direction:column;background:#fff;overflow:hidden}
+.slide::before{content:"";position:absolute;left:0;top:0;right:0;height:8px;background:var(--red)}
+.s-kicker{color:var(--red);font-size:14px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase}
+.s-title{font-size:36px;font-weight:700;margin:6px 0 4px;line-height:1.15}
+.s-sub{font-size:17px;color:var(--gray);margin:0 0 18px;line-height:1.4}
+.s-body{flex:1;min-height:0;display:flex;flex-direction:column}
+.s-foot{position:absolute;left:56px;right:56px;bottom:14px;display:flex;justify-content:space-between;font-size:11px;color:#8a8d93;border-top:1px solid #eee;padding-top:6px}
+.cover{background:var(--red)!important;color:#fff;justify-content:center}
+.cover::before{display:none}
+.cover .s-kicker{color:#fff;opacity:.9}
+.cover .s-title{font-size:56px}
+.cover .s-sub{color:#fff;font-size:22px;opacity:.95}
+.cover .s-foot{color:#ffffffcc;border-color:#ffffff44}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.kpi{border:1px solid var(--line);border-top:4px solid var(--red);padding:14px 16px;background:#fff}
+.cover .kpi{background:#ffffff14;border-color:#ffffff55;border-top-color:#fff}
+.kpi .v{font-size:40px;font-weight:700;line-height:1}
+.kpi .l{font-size:14px;margin-top:6px;color:var(--gray)}
+.cover .kpi .l{color:#fff}
+.kpi .n{font-size:12px;color:#8a8d93;margin-top:4px}
+.cover .kpi .n{color:#ffffffbb}
+.cols{display:grid;gap:16px;flex:1;min-height:0}
+.uc-card{border:1px solid var(--line);border-top:4px solid var(--red);padding:14px 16px;display:flex;flex-direction:column;gap:8px;cursor:pointer;min-height:0;overflow:hidden}
+.uc-card:hover{box-shadow:0 6px 18px #0002}
+.uc-card h3{margin:0;font-size:19px}
+.uc-card .msg{font-size:15px;line-height:1.35}
+.uc-card .stats{display:flex;gap:14px;margin-top:auto;font-size:13px;color:var(--gray)}
+.uc-card .stats b{display:block;font-size:24px;color:var(--dark)}
+.camp-head{display:flex;gap:16px;align-items:baseline;margin:4px 0 8px}
+.camp-head h2{margin:0;font-size:22px}
+.camp-head span{color:var(--gray);font-size:15px}
+table.cmp{width:100%;border-collapse:collapse;font-size:13.5px;table-layout:fixed}
+table.cmp th{background:var(--red);color:#fff;text-align:left;padding:8px 10px;font-size:14px}
+table.cmp td{border-bottom:1px solid var(--line);padding:7px 10px;vertical-align:top;line-height:1.3}
+table.cmp td:first-child{font-weight:700;color:var(--red);width:150px}
+.wall{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;flex:1;min-height:0;align-content:start}
+.tile{border:1px solid var(--line);display:flex;flex-direction:column;overflow:hidden;background:#fafafa}
+.tile .img{aspect-ratio:1/1;background:#f0f0f2;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.tile .img img{width:100%;height:100%;object-fit:cover;display:block}
+.tile .img.wide{aspect-ratio:16/9}
+.tile .cap{padding:6px 8px;font-size:11.5px;line-height:1.25;height:52px;overflow:hidden}
+.tile .cap b{display:block;color:var(--red);font-size:10px;text-transform:uppercase;letter-spacing:.5px}
+.noimg{font-size:12px;color:var(--gray);padding:10px;text-align:center}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
+.chip{font-size:11.5px;background:var(--light);color:var(--red);padding:3px 7px;font-weight:600}
+.motion{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;flex:1;min-height:0}
+.mcard{display:grid;grid-template-columns:120px 1fr;gap:12px;border:1px solid var(--line);padding:10px;overflow:hidden}
+.mcard .img{width:120px;height:120px;background:#f0f0f2;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.mcard .img img{width:100%;height:100%;object-fit:cover}
+.mcard h4{margin:0 0 6px;font-size:14px;line-height:1.25;max-height:54px;overflow:hidden}
+.mcard .meta{font-size:11.5px;color:var(--gray);margin-bottom:6px}
+.bars{display:flex;flex-direction:column;gap:9px}
+.barrow{display:grid;grid-template-columns:230px 1fr 70px;gap:12px;align-items:center;font-size:15px}
+.bartrack{height:22px;background:#f0f0f2;position:relative}
+.barfill{position:absolute;left:0;top:0;bottom:0;background:var(--red)}
+.barrow .num{font-weight:700;text-align:right}
+.chart{flex:1;min-height:0}
+.list{display:flex;flex-direction:column;gap:6px}
+.li{display:grid;grid-template-columns:110px 92px 1fr 220px;gap:12px;align-items:center;border-bottom:1px solid var(--line);padding:6px 0;font-size:14px}
+.li .d{font-weight:700}
+.li .k{font-size:11px;font-weight:700;text-transform:uppercase;color:#fff;background:var(--dark);padding:3px 6px;text-align:center}
+.li .k.webinar{background:var(--red)}
+.li .k.media{background:#5b2c83}
+.li .u{font-size:12px;color:var(--gray)}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.rcard{border:1px solid var(--line);padding:8px 12px;border-left:5px solid var(--red);height:150px;overflow:hidden}
+.res{grid-auto-rows:150px}
+.rcard h4{margin:0 0 2px;font-size:15px}
+.rcard .p{font-size:12px;color:var(--gray);margin-bottom:8px}
+.rcard .m{display:flex;flex-wrap:wrap;gap:14px}
+.rcard .m div{font-size:12px;color:var(--gray)}
+.rcard .m b{display:block;font-size:20px;color:var(--dark)}
+.rcard .bm{font-size:11.5px;margin-top:8px;color:var(--green)}
+.rcard .bm.warn{color:var(--amber)}
+.note{font-size:13px;color:var(--gray);line-height:1.4}
+.empty{border:1px dashed #c9c9cf;padding:18px;color:var(--gray);font-size:15px;text-align:center}
+.persona{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.pcard{border:1px solid var(--line);padding:12px}
+.pcard b{color:var(--red);font-size:12px;text-transform:uppercase}
+.pcard h4{margin:4px 0;font-size:16px}
+.pcard p{margin:4px 0;font-size:13px;line-height:1.3}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.gap li{margin:4px 0;font-size:14px;line-height:1.35}
+body.present{background:#000;overflow:hidden}
+body.present .header,body.present .toolbar,body.present .slide-bar,body.present .gcrh-shared-footer{display:none}
+body.present #deck{padding:0;gap:0}
+body.present .slide-card{display:none;border:0;box-shadow:none;background:#000}
+body.present .slide-card.on{display:flex;align-items:center;justify-content:center;position:fixed;inset:0;z-index:40;background:#000}
+body.present main,body.present #deck{min-height:0}
+body.present > .gcrh-shared-footer{display:none!important}
+body.present .frame{width:min(100vw,177.78vh);aspect-ratio:16/9}
+.pnav{display:none;position:fixed;right:16px;bottom:12px;z-index:50;gap:6px}
+body.present .pnav{display:flex}
+.pnav button{background:#ffffff22;color:#fff;border:1px solid #ffffff55;padding:6px 10px;cursor:pointer}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--dark);color:#fff;padding:10px 16px;font-size:13px;display:none;z-index:60}
+@media(max-width:700px){.toolbar{position:static}.feeds{display:none}.wrap{padding:0 12px}.header h1{font-size:21px}.field select{min-width:0;width:100%}.field{flex:1 1 45%}.toolbar .btn{flex:1 1 45%}}
+</style>
+</head>
+<body>
+<header class="header"><div class="wrap">
+  <div class="eyebrow">HITACHI VANTARA / GLOBAL CAMPAIGNS</div>
+  <h1>Global Campaigns Executive Briefing</h1>
+  <p>Live slides built from the Content Library, Webinar Hub and Paid Media Hub sources. Present them here or download an editable PowerPoint. <a href="https://hitachivantara.sharepoint.com/sites/To-PartnerCommunicationsFY23/SitePages/Global%20Campaigns.aspx" target="_blank" rel="noopener">Back to Global Campaigns Hub</a></p>
+</div></header>
+<div class="toolbar"><div class="wrap">
+  <label class="field">Campaign<select id="fCamp"><option value="all">All campaigns</option><option value="dmr">Data Modernization &amp; Resilience</option><option value="adf">AI Data Foundation</option></select></label>
+  <label class="field">Use case<select id="fUc"></select></label>
+  <label class="field">Audience<select id="fAud"><option value="all">All audiences</option><option value="ent">Enterprise</option><option value="mid">Midmarket</option></select></label>
+  <label class="field">GEO<select id="fGeo"><option value="all">All GEOs</option><option>AMER</option><option>EMEA</option><option>APAC</option></select></label>
+  <label class="field">Fiscal year<select id="fFy"><option value="all">All fiscal years</option></select></label>
+  <button class="btn" id="reset" type="button">Reset</button>
+  <span class="spacer"></span>
+  <button class="btn" id="share" type="button">Copy link to this view</button>
+  <button class="btn" id="present" type="button">Present</button>
+  <button class="btn primary" id="pptx" type="button" disabled>Download PowerPoint</button>
+  <div style="flex-basis:100%"></div>
+  <div class="feeds" id="feeds"></div>
+  <div class="context" id="context" style="flex-basis:100%"></div>
+</div></div>
+<main class="wrap"><div id="deck"><div class="empty">Loading live campaign data…</div></div></main>
+<div class="pnav"><button id="pPrev" type="button">◀</button><button id="pNext" type="button">▶</button><button id="pExit" type="button">Exit</button></div>
+<div id="toast" role="status"></div>
+<script src="https://cdn.jsdelivr.net/gh/gitbrent/pptxgenjs@3.12.0/dist/pptxgen.bundle.js" onerror="this.onerror=null;this.src='https://unpkg.com/pptxgenjs@3.12.0/dist/pptxgen.bundle.js'"></script>
+<script>
+(function(){'use strict';
+const W_BASE=/(^|\.)emmeeterry\.github\.io$/.test(location.hostname)&&/Webinar-Activation-Hub/.test(location.pathname)?'./':'https://emmeeterry.github.io/Webinar-Activation-Hub/';
+const PMH='https://hitachi-vantara.github.io/paid-media-hub/';
+const HUB={content:W_BASE+'content-hub.html',webinars:W_BASE,paid:'https://hitachivantara.sharepoint.com/sites/To-PartnerCommunicationsFY23/SitePages/Paid-Media-Hub.aspx',looker:'https://datastudio.google.com/s/m-l34zA_NHM',calendar:'https://emmeeterry.github.io/Global-Campaigns-Resource-Hub/global-events-calendar.html'};
+const CAMPS={dmr:'Data Modernization & Resilience',adf:'AI Data Foundation'};
+const UCS=[
+ {id:'dpae',camp:'dmr',name:'Data Platform Architectures & Economics',short:'Data Platform'},
+ {id:'hcpo',camp:'dmr',name:'Hybrid Cloud Platform & Operations',short:'Hybrid Cloud'},
+ {id:'crmr',camp:'dmr',name:'Cyber Risk Mitigation & Recovery',short:'Cyber Resilience'},
+ {id:'dra',camp:'adf',name:'Data Readiness and Activation for AI',short:'Data Readiness for AI'},
+ {id:'hpai',camp:'adf',name:'High Performance AI-Ready Infrastructure',short:'AI-Ready Infrastructure'}];
+const UCMAP={dataplatformarchitecturesandeconomics:'dpae',dataplatformarchitectureandeconomics:'dpae',dataplatformarchitectureeconomics:'dpae',hybridcloudplatformandoperations:'hcpo',cyberriskmitigationandrecovery:'crmr',datareadinessandactivationforai:'dra',highperformanceaireadyinfrastructure:'hpai'};
+const CAMPMAP={datamodernizationandresilience:'dmr',aidatafoundation:'adf'};
+const norm=s=>String(s||'').toLowerCase().replace(/&/g,'and').replace(/[^a-z0-9]/g,'');
+const parts=s=>String(s||'').split(/[,;\n]+/).map(x=>x.trim()).filter(Boolean);
+const toSet=(s,map)=>new Set(parts(s).map(p=>map[norm(p)]).filter(Boolean));
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safe=u=>typeof u==='string'&&/^https:\/\/\S+$/i.test(u.trim())?u.trim():'';
+const today=new Date();today.setHours(0,0,0,0);
+const fyOf=d=>{if(!d)return null;const t=new Date(d+'T00:00:00');if(isNaN(t))return null;const m=t.getMonth(),y=t.getFullYear();const fy=m>=3?y+1:y;const q=m>=3?Math.floor((m-3)/3)+1:4;return{fy:'FY'+String(fy).slice(2),q:'Q'+q}};
+const fmtD=d=>{if(!d)return'';const t=new Date(d+'T00:00:00');return isNaN(t)?d:t.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})};
+const fmtN=n=>n>=1e6?(n/1e6).toFixed(2).replace(/\.?0+$/,'')+'M':n>=1e4?(n/1e3).toFixed(1).replace(/\.0$/,'')+'K':Number(n).toLocaleString('en-US');
+const pct=n=>(n*100).toFixed(2).replace(/\.?0+$/,'')+'%';
+const audSet=s=>{const a=new Set();if(/enterprise/i.test(s||''))a.add('ent');if(/mid/i.test(s||''))a.add('mid');return a};
+
+const feeds={
+ content:{label:'Content Library',url:W_BASE+'content.json'},
+ webinars:{label:'Webinar Hub',url:W_BASE+'webinars.json'},
+ manifest:{label:'Cover art',url:W_BASE+'news-images-manifest.json'},
+ pmh:{label:'Paid Media Hub',url:PMH+'data.json'},
+ metrics:{label:'Campaign results',url:PMH+'metrics.json'},
+ strategy:{label:'Campaign strategy',url:'./campaign-strategy.json'}};
+let DATA={records:[],strategy:null,metrics:null};
+const state={camp:'all',uc:'all',aud:'all',geo:'all',fy:'all'};
+let slides=[];
+
+async function load(){
+ await Promise.all(Object.entries(feeds).map(async([k,f])=>{try{const r=await fetch(f.url,{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);f.data=await r.json();f.ok=true}catch(e){f.ok=false;f.error=e.message}}));
+ build();
+}
+
+function build(){
+ const recs=[];const covers=new Map();
+ if(feeds.manifest.ok)for(const i of feeds.manifest.data.images||[]){if(i.id&&/^news-images\/[a-z0-9-]+\.webp$/i.test(i.path||''))covers.set(i.id,W_BASE+i.path)}
+ const coverFor=id=>{if(covers.has(id))return covers.get(id);for(const[k,v]of covers)if(k.startsWith(id+'-'))return v;return''};
+ // Paid Media Hub rows
+ const media=[];
+ if(feeds.pmh.ok){const d=feeds.pmh.data;const cols={};(d.columns||[]).forEach(c=>cols[c.id]=c.title);
+  for(const row of d.rows||[]){const o={},links={};for(const c of row.cells||[]){const key=String(c.columnId).startsWith('img-')?String(c.columnId):cols[c.columnId];if(!key)continue;o[key]=c.displayValue!=null?c.displayValue:c.value;if(c.hyperlink&&c.hyperlink.url)links[key]=c.hyperlink.url}
+   const rt=String(o['Row Type']||'');const st=String(o['Status']||'');
+   const ucs=toSet(o['Use Case / Sub-campaign'],UCMAP);const camps=toSet(o['Campaign'],CAMPMAP);ucs.forEach(u=>camps.add(UCS.find(x=>x.id===u).camp));
+   const img=o['img-Ad Snapshot']||o['img-Creative Preview']||o['img-Tile']||'';
+   const f=fyOf(o['Launch Date']);
+   let cls='other';if(/^live$|in-process/i.test(st))cls='live';else if(/coming soon/i.test(st))cls='upcoming';else if(/completed/i.test(st))cls='past';else if(/pause/i.test(st))cls='paused';
+   media.push({kind:'media',id:'pm-'+row.id,assetId:o['Asset ID']||'',title:o['Content Name']||o['LI Headline']||'Paid media activity',url:safe(links['Destination URL']||links['Content Name']||''),channel:o['Channel']||'',vendor:o['Vendor']||'',headline:o['LI Headline']||'',camps,ucs,aud:audSet(o['Audience Segment']),region:o['Region']||'',status:st,cls,date:o['Launch Date']||'',end:o['End Date']||'',fy:f&&f.fy,fq:f&&f.q,fiscalLabel:o['Fiscal Half']||'',img:img&&/\.(png|gif|jpe?g|webp)$/i.test(img)?PMH+'Image-Gallery/'+encodeURIComponent(img):'',exec:/execution/i.test(rt),aborted:/abort/i.test(st)||/internal routing/i.test(st)||!st,hub:PMH+'?asset='+encodeURIComponent(o['Asset ID']||'')})}
+ }
+ const mediaByAsset=new Map();media.forEach(m=>{if(!m.assetId)return;(mediaByAsset.get(m.assetId)||mediaByAsset.set(m.assetId,[]).get(m.assetId)).push(m)});
+ if(feeds.content.ok)for(const c of feeds.content.data.items||[]){
+  const ucs=toSet(c.useCase,UCMAP);const camps=toSet(c.campaign,CAMPMAP);ucs.forEach(u=>camps.add(UCS.find(x=>x.id===u).camp));
+  const st=c.status||'';let cls='other';if(/^live$/i.test(st))cls='live';else if(/planned|production|proposed/i.test(st))cls='upcoming';else if(/expired/i.test(st))cls='past';else if(/updates/i.test(st))cls='live';
+  const plans=parts(c.primaryActivation).filter(p=>!/^(no planned promotion|none|n\/?a|tbc|tbd|promoted fy\d+)$/i.test(p));
+  const ch=new Set(plans.map(p=>p.replace(/^Sales Email$/i,'Sales Email').replace(/^SDR Email Cadence$/i,'SDR Email')));
+  if(safe(c.salesEmail))ch.add('Sales Email');if(safe(c.sdrEmail))ch.add('SDR Email');if(safe(c.marketingEmail)||safe(c.outboundEmailEnterprise)||safe(c.marketoPreviewEnterprise))ch.add('Outbound Email');if(c.partnerUse||safe(c.partnerCampaignLink))ch.add('Partner Ready');
+  let pm=[];const a=safe(c.paidSocialAds).match(/[?&]asset=([^&#]+)/);if(a){pm=mediaByAsset.get(decodeURIComponent(a[1]))||[];ch.add('Paid Social')}
+  const f=c.fiscalYear?{fy:c.fiscalYear,q:c.fiscalQuarter}:fyOf(c.publishDate);
+  recs.push({kind:'content',id:c.id,title:c.title||'',url:safe(c.url),type:c.type||'Content',camps,ucs,aud:audSet(c.audience),region:c.region||'',status:st,cls,date:c.publishDate||'',fy:f&&f.fy,fq:f&&f.q,img:(/sharepoint\.com\//i.test(c.approvedNewsImageUrl||'')?'':safe(c.approvedNewsImageUrl))||coverFor(c.id)||(pm.find(m=>m.img)||{}).img||'',channels:[...ch],media:pm,funnel:c.funnelStage||'',deep:HUB.content+'?item='+encodeURIComponent(c.id)})}
+ if(feeds.webinars.ok)for(const w of feeds.webinars.data.webinars||[]){
+  const ucs=toSet(w.useCase,UCMAP);const camps=toSet(w.campaign,CAMPMAP);ucs.forEach(u=>camps.add(UCS.find(x=>x.id===u).camp));
+  const future=w.date&&new Date(w.date+'T00:00:00')>=today;const st=w.status||'';let cls='other';if(/on demand/i.test(st))cls='live';else if(/upcoming|planned/i.test(st))cls=future?'upcoming':'other';
+  const l=w.links||{};const ch=new Set();if(safe(l.marketingEmail))ch.add('Outbound Email');if(safe(l.salesEmail))ch.add('Sales Email');if(safe(l.sdrEmail))ch.add('SDR Email');if(safe(l.paidSocial))ch.add('Paid Social');if(safe(l.social))ch.add('Organic Social');if(safe(l.partnerCampaign)||w.partnerReady)ch.add('Partner Ready');
+  const f=fyOf(w.date);
+  recs.push({kind:'webinar',id:w.id,title:w.title||'',url:safe(l.watch),type:'Webinar',camps,ucs,aud:audSet(w.audience),region:w.region||'',status:st,cls,date:w.date||'',fy:f&&f.fy,fq:f&&f.q,img:safe(w.webinarImage)||coverFor(w.id),channels:[...ch],related:(w.relatedResources||[]).length,deep:HUB.webinars+'?item='+encodeURIComponent(w.id)})}
+ media.filter(m=>m.exec&&!m.aborted).forEach(m=>recs.push(m));
+ DATA.records=recs;DATA.media=media;DATA.strategy=feeds.strategy.ok?feeds.strategy.data:null;DATA.metrics=feeds.metrics.ok?feeds.metrics.data:null;
+ const fys=[...new Set(recs.map(r=>r.fy).filter(Boolean))].sort();
+ const fySel=document.getElementById('fFy');fys.forEach(f=>{const o=document.createElement('option');o.value=o.textContent=f;fySel.appendChild(o)});
+ readURL();fillUc();syncControls();render();
+ document.getElementById('pptx').disabled=!window.PptxGenJS;
+ if(!window.PptxGenJS)setTimeout(()=>{document.getElementById('pptx').disabled=!window.PptxGenJS},2500);
+}
+
+function feedStatus(){
+ const t=x=>x?new Date(x).toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'}):'';
+ const asOf={content:feeds.content.data&&feeds.content.data.lastRefreshed,webinars:feeds.webinars.data&&feeds.webinars.data.lastRefreshed,pmh:feeds.pmh.data&&feeds.pmh.data.modifiedAt,metrics:feeds.metrics.data&&feeds.metrics.data.updated,manifest:feeds.manifest.data&&feeds.manifest.data.generatedAt};
+ document.getElementById('feeds').innerHTML=Object.entries(feeds).map(([k,f])=>`<span class="pill ${f.ok?'ok':'err'}" title="${esc(f.ok?f.url:f.error)}">${esc(f.label)}${f.ok?(asOf[k]?' · '+esc(k==='metrics'?asOf[k]:t(asOf[k])):''):' · unavailable'}</span>`).join('');
+ return asOf;
+}
+
+// ---------- filtering ----------
+function scopeUcs(){return UCS.filter(u=>(state.camp==='all'||u.camp===state.camp)&&(state.uc==='all'||u.id===state.uc))}
+function match(r){
+ if(state.camp!=='all'&&!r.camps.has(state.camp))return false;
+ if(state.uc!=='all'&&!r.ucs.has(state.uc))return false;
+ if(state.aud!=='all'&&r.aud.size&&!r.aud.has(state.aud))return false;
+ if(state.geo!=='all'){const g=String(r.region||'');if(g&&!new RegExp('\\b('+state.geo+'|Global)\\b','i').test(g))return false}
+ if(state.fy!=='all'&&r.fy!==state.fy)return false;
+ return true}
+const inScope=()=>DATA.records.filter(match);
+function fillUc(){const s=document.getElementById('fUc');const cur=state.uc;s.innerHTML='<option value="all">All use cases</option>'+UCS.filter(u=>state.camp==='all'||u.camp===state.camp).map(u=>`<option value="${u.id}">${esc(u.name)}</option>`).join('');if(![...s.options].some(o=>o.value===cur))state.uc='all';s.value=state.uc}
+function syncControls(){document.getElementById('fCamp').value=state.camp;document.getElementById('fUc').value=state.uc;document.getElementById('fAud').value=state.aud;document.getElementById('fGeo').value=state.geo;document.getElementById('fFy').value=state.fy}
+function readURL(){const p=new URLSearchParams(location.search);const ok=(k,v,list)=>list.includes(v)?v:'all';state.camp=ok('c',p.get('campaign'),['dmr','adf']);state.uc=ok('u',p.get('usecase'),UCS.map(u=>u.id));if(state.uc!=='all'&&state.camp==='all')state.camp=UCS.find(u=>u.id===state.uc).camp;state.aud=ok('a',p.get('audience'),['ent','mid']);state.geo=ok('g',p.get('geo'),['AMER','EMEA','APAC']);state.fy=p.get('fy')&&/^FY\d\d$/.test(p.get('fy'))?p.get('fy'):'all'}
+function writeURL(slide){const p=new URLSearchParams();if(state.camp!=='all')p.set('campaign',state.camp);if(state.uc!=='all')p.set('usecase',state.uc);if(state.aud!=='all')p.set('audience',state.aud);if(state.geo!=='all')p.set('geo',state.geo);if(state.fy!=='all')p.set('fy',state.fy);if(slide)p.set('slide',slide);const q=p.toString();history.replaceState(null,'',location.pathname+(q?'?'+q:''));return location.href}
+function contextText(){const bits=[state.camp==='all'?'Both campaigns':CAMPS[state.camp],state.uc==='all'?'all use cases':UCS.find(u=>u.id===state.uc).name,state.aud==='all'?'all audiences':(state.aud==='ent'?'Enterprise':'Midmarket'),state.geo==='all'?'all GEOs':state.geo+' (incl. Global)',state.fy==='all'?'all fiscal years':state.fy];return bits.join(' · ')}
+
+// ---------- helpers for slides ----------
+const by=(arr,fn)=>arr.filter(fn);
+function ucStats(rs,ucId){const r=ucId?rs.filter(x=>x.ucs.has(ucId)):rs;return{live:r.filter(x=>x.kind==='content'&&x.cls==='live').length,upc:r.filter(x=>x.kind!=='media'&&x.cls==='upcoming').length,web:r.filter(x=>x.kind==='webinar').length,flights:r.filter(x=>x.kind==='media'&&x.cls==='live').length,total:r.length}}
+function strat(){return DATA.strategy}
+function campStrat(id){const s=strat();return s&&s.campaigns.find(c=>c.id===id)}
+function ucStrat(id){const s=strat();if(!s)return null;for(const c of s.campaigns)for(const u of c.useCases)if(u.id===id)return u;return null}
+function imgTag(src,alt,link){return src?`<img src="${esc(src)}" alt="${esc(alt)}" crossorigin="anonymous" onerror="var t=this.closest('.tile');if(t){t.remove()}else{this.replaceWith(Object.assign(document.createElement('div'),{className:'noimg',textContent:'Image not available'}))}">`:`<div class="noimg">No image in source${link?` · <a href="${esc(link)}" target="_blank" rel="noopener">open</a>`:''}</div>`}
+const campsInScope=()=>state.camp==='all'?['dmr','adf']:[state.camp];
+function wall(rs,n){
+ const seen=new Set(),out=[];
+ const media=rs.filter(r=>r.kind==='media'&&r.img&&(r.cls==='live'||r.cls==='upcoming'));
+ for(const m of DATA.media.filter(m=>m.img&&!m.aborted&&(m.cls==='live')&&match(m)))if(!media.includes(m))media.push(m);
+ for(const m of media){if(seen.has(m.img))continue;seen.add(m.img);out.push({img:m.img,label:m.channel||'Paid media',title:(m.headline&&!/^n\/?a$/i.test(m.headline.trim())?m.headline:m.title),link:m.hub})}
+ const content=rs.filter(r=>r.kind!=='media'&&r.img&&r.cls!=='past').sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+ const tk=t=>norm(String(t).split('|')[0]).slice(0,40);
+ for(const c of content){if(seen.has(c.img)||seen.has(tk(c.title)))continue;seen.add(c.img);seen.add(tk(c.title));out.push({img:c.img,label:c.kind==='webinar'?'Webinar':c.type,title:c.title,link:c.deep})}
+ const mix=[];const a=out.filter(x=>!/webinar|ebook|blog|report|story|profile|paper|sheet|video|top|infographic|landing|assessment|resource|architecture/i.test(x.label)||/linkedin|syndication|display|multi/i.test(x.label)),b=out.filter(x=>!a.includes(x));
+ while(mix.length<n&&(a.length||b.length)){if(a.length)mix.push(a.shift());if(mix.length<n&&b.length)mix.push(b.shift())}
+ return mix}
+function motions(rs){return rs.filter(r=>r.kind==='content'&&r.cls==='live').map(r=>({r,score:r.channels.length+(r.media.length?1:0)})).sort((a,b)=>b.score-a.score||String(b.r.date).localeCompare(String(a.r.date))).slice(0,6).map(x=>x.r)}
+const CHANNELS=['Sales Enablement','Sales Email','SDR Email','Outbound Email','Nurture Email','Paid Social','Paid Search','Content Syndication','Webinar Syndication','Organic Social','Campaign Landing Page','Partner Ready'];
+function coverage(rs){const live=rs.filter(r=>r.kind==='content'&&r.cls==='live');const n=live.length||1;return{n:live.length,rows:CHANNELS.map(c=>({c,v:live.filter(r=>r.channels.includes(c)).length})).filter(x=>x.v>0).sort((a,b)=>b.v-a.v).map(x=>({...x,p:x.v/n}))}}
+function quarters(rs){const keys=new Map();for(const r of rs){if(!r.fy||!r.fq||r.kind==='media')continue;const k=r.fy+' '+r.fq;if(!keys.has(k))keys.set(k,{k,live:0,upc:0,web:0});const o=keys.get(k);if(r.kind==='webinar')o.web++;else if(r.cls==='upcoming')o.upc++;else o.live++}return[...keys.values()].sort((a,b)=>a.k.localeCompare(b.k)).filter(x=>x.k>='FY26')}
+function nextUp(rs){return rs.filter(r=>r.date&&new Date(r.date+'T00:00:00')>=today&&(r.cls==='upcoming'||(r.kind==='media'))).sort((a,b)=>a.date.localeCompare(b.date)).slice(0,9)}
+function results(){const m=DATA.metrics;if(!m||!m.segments)return[];const out=[];const want=campsInScope();for(const[key,seg]of Object.entries(m.segments)){for(const set of seg.sets||[]){const lbl=set.label||set.channel;let camp=/\bAI\b/.test(lbl)?'adf':/DMR/.test(lbl)?'dmr':'both';if(camp!=='both'&&!want.includes(camp))continue;out.push({group:seg.label||key,partner:/^Partner/.test(key),label:lbl,channel:set.channel,period:set.period,metrics:set.metrics||{},bench:set.benchmark||{},camp})}}return out}
+function benchNote(r){const tags=(r.bench.tags||[]).filter(t=>t.metric&&r.metrics[t.metric]!=null);if(!tags.length)return'';return tags.map(t=>{const v=r.metrics[t.metric];let ok=null;if(t.min!=null)ok=v>=t.min;if(t.max!=null&&ok!==false&&t.metric==='ctr'&&t.min!=null)ok=v>=t.min;return{ok,text:'Benchmark '+t.text}})}
+const MLABEL={impressions:'Impressions',reach:'Reach',clicks:'Clicks',ctr:'CTR',engagements:'Engagements',cpc:'CPC',leads:'Leads',cpl:'CPL',leadsDelivered:'Leads delivered',leadsGoal:'Lead goal',registrations:'Registrations',views:'Views'};
+const mval=(k,v)=>k==='ctr'?pct(v):(k==='cpc'||k==='cpl')?'$'+Number(v).toFixed(2):fmtN(v);
+
+// ---------- slide definitions ----------
+function makeSlides(){
+ const rs=inScope();const asOf=feedStatus();const S=[];
+ const src=(...k)=>'Source: '+k.join(' · ');
+ const asOfLine='Data as of '+[asOf.content&&('Content '+fmtD(String(asOf.content).slice(0,10))),asOf.pmh&&('Paid Media '+fmtD(String(asOf.pmh).slice(0,10)))].filter(Boolean).join(' · ');
+ const st=ucStats(rs);
+ // 1 cover
+ S.push({id:'cover',title:'Cover',cls:'cover',kicker:'Global Campaigns · Executive update',h:state.camp==='all'?'Integrated Global Campaigns':CAMPS[state.camp],sub:(state.uc!=='all'?UCS.find(u=>u.id===state.uc).name+' · ':'')+contextText(),foot:[src('Content Mapping Master List, Webinar Calendar, Global Paid Media Master'),asOfLine],
+  html:()=>`<div class="kpis" style="margin-top:28px">${[[st.live,'Live campaign assets','Content Library, status Live'],[rs.filter(r=>r.kind==='webinar').length,'Webinars','On demand, upcoming and planned'],[st.flights,'Paid media flights live','LinkedIn, syndication, display'],[st.upc,'Assets and webinars coming','Planned, in production, upcoming']].map(k=>`<div class="kpi"><div class="v">${k[0]}</div><div class="l">${k[1]}</div><div class="n">${k[2]}</div></div>`).join('')}</div>`,
+  ppt:(s,p)=>{s.background={color:'CC0000'};s.addText('GLOBAL CAMPAIGNS · EXECUTIVE UPDATE',{x:.6,y:1.2,w:12,h:.4,fontSize:14,bold:true,color:'FFFFFF',charSpacing:2});s.addText(state.camp==='all'?'Integrated Global Campaigns':CAMPS[state.camp],{x:.6,y:1.7,w:12,h:1,fontSize:44,bold:true,color:'FFFFFF'});s.addText(contextText(),{x:.6,y:2.75,w:12,h:.5,fontSize:18,color:'FFFFFF'});const k=[[st.live,'Live campaign assets'],[rs.filter(r=>r.kind==='webinar').length,'Webinars'],[st.flights,'Paid media flights live'],[st.upc,'Assets and webinars coming']];k.forEach((x,i)=>{s.addShape(p.ShapeType.rect,{x:.6+i*3.05,y:3.8,w:2.85,h:1.5,fill:{color:'D63333'},line:{color:'FFFFFF',width:1}});s.addText(String(x[0]),{x:.75+i*3.05,y:3.9,w:2.6,h:.8,fontSize:40,bold:true,color:'FFFFFF'});s.addText(x[1],{x:.75+i*3.05,y:4.7,w:2.6,h:.45,fontSize:13,color:'FFFFFF'})});s.addText(asOfLine+' · Live view: '+writeURL(),{x:.6,y:6.8,w:12.1,h:.35,fontSize:9,color:'FFFFFF',hyperlink:{url:writeURL()}})}});
+ // 2 campaign story
+ S.push({id:'story',title:'Why these campaigns exist',kicker:'The customer conversation',h:'Two global campaigns, five customer conversations',sub:'Each use case is a different entry point into the same campaign narrative. Click a use case to focus every slide on it.',foot:[src('Bynder campaign books (strategy) · Smartsheet feeds (activity counts)'),asOfLine],
+  html:()=>campsInScope().map(cid=>{const cs=campStrat(cid);const ucs=scopeUcs().filter(u=>u.camp===cid);if(!ucs.length)return'';return`<div class="camp-head"><h2>${esc(CAMPS[cid])}</h2><span>${esc(cs?cs.tagline:'')}</span></div><div class="cols" style="grid-template-columns:repeat(${Math.max(ucs.length,2)},1fr);flex:0 0 auto;margin-bottom:14px">${ucs.map(u=>{const us=ucStrat(u.id),x=ucStats(rs,u.id);return`<div class="uc-card" data-uc="${u.id}" role="button" tabindex="0"><h3>${esc(u.name)}</h3><div class="msg">${esc(us?us.message:'Strategy layer not loaded')}</div><div class="stats"><div><b>${x.live}</b>live assets</div><div><b>${x.web}</b>webinars</div><div><b>${x.flights}</b>live flights</div><div><b>${x.upc}</b>coming</div></div></div>`}).join('')}</div>`}).join(''),
+  ppt:(s,p)=>{let y=1.55;campsInScope().forEach(cid=>{const ucs=scopeUcs().filter(u=>u.camp===cid);if(!ucs.length)return;const cs=campStrat(cid);s.addText([{text:CAMPS[cid]+'  ',options:{bold:true,fontSize:18,color:'202124'}},{text:cs?cs.tagline:'',options:{fontSize:13,color:'62656B'}}],{x:.6,y,w:12,h:.4});y+=.45;const w=(12.1-(ucs.length-1)*.2)/ucs.length;ucs.forEach((u,i)=>{const us=ucStrat(u.id),x=ucStats(rs,u.id);const X=.6+i*(w+.2);s.addShape(p.ShapeType.rect,{x:X,y,w,h:2.1,fill:{color:'FFFFFF'},line:{color:'DEDEE2'}});s.addShape(p.ShapeType.rect,{x:X,y,w,h:.07,fill:{color:'CC0000'},line:{color:'CC0000'}});s.addText(u.name,{x:X+.12,y:y+.12,w:w-.24,h:.45,fontSize:14,bold:true,color:'202124'});s.addText(us?us.message:'',{x:X+.12,y:y+.55,w:w-.24,h:.8,fontSize:11,color:'202124',valign:'top'});s.addText(`${x.live} live assets   ${x.web} webinars   ${x.flights} live flights   ${x.upc} coming`,{x:X+.12,y:y+1.55,w:w-.24,h:.4,fontSize:10,bold:true,color:'CC0000'})});y+=2.35});}});
+ // 3 comparison table
+ campsInScope().forEach(cid=>{const cs=campStrat(cid);const ucs=scopeUcs().filter(u=>u.camp===cid);if(!ucs.length)return;
+  const rows=[['What it is','whatItIs'],['Customer problems','problems'],['Customer-facing message','message'],['Use when the customer is focused on','focus'],['Primary stakeholders','stakeholders'],['Business priority','priority']].filter(r=>ucs.some(u=>{const x=ucStrat(u.id);return x&&x[r[1]]}));
+  S.push({id:'compare-'+cid,title:'Use case comparison: '+CAMPS[cid],kicker:CAMPS[cid]+' · Use case guide',h:'How the use cases differ',sub:cs?cs.summary:'',foot:[src('Bynder campaign book, About this Campaign'),'Governed strategy layer'],
+   html:()=>cs?`<table class="cmp"><thead><tr><th></th>${ucs.map(u=>`<th>${esc(u.name)}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr><td>${r[0]}</td>${ucs.map(u=>{const x=ucStrat(u.id);return`<td>${esc(x?x[r[1]]:'')}</td>`}).join('')}</tr>`).join('')}</tbody></table>`:`<div class="empty">The governed strategy layer is not loaded. <a href="https://brand.hitachivantara.com/guidelines/guide/00542d60-e1a7-4da7-9e5f-133c03191dbc" target="_blank" rel="noopener">Open the Bynder campaign book</a>.</div>`,
+   ppt:(s,p)=>{if(!cs)return;const hdr=[{text:'',options:{fill:{color:'CC0000'}}},...ucs.map(u=>({text:u.name,options:{bold:true,color:'FFFFFF',fill:{color:'CC0000'}}}))];const body=rows.map(r=>[{text:r[0],options:{bold:true,color:'CC0000'}},...ucs.map(u=>{const x=ucStrat(u.id);return{text:x?x[r[1]]:''}})]);s.addTable([hdr,...body],{x:.6,y:1.6,w:12.1,colW:[2.1,...ucs.map(()=>10/ucs.length)],fontSize:10.5,color:'202124',border:{type:'solid',color:'DEDEE2',pt:.75},valign:'top'})}})});
+ // 4 use case spotlights
+ scopeUcs().forEach(u=>{const us=ucStrat(u.id);const r=rs.filter(x=>x.ucs.has(u.id));const x=ucStats(rs,u.id);const w=wall(r,4);const top=motions(r).slice(0,3);
+  S.push({id:'uc-'+u.id,title:'Spotlight: '+u.short,kicker:CAMPS[u.camp]+' · Use case spotlight',h:u.name,sub:us?us.message:'',foot:[src('Bynder (message, stakeholders) · Content Library, Webinar Hub, Paid Media Hub (activity)'),asOfLine],
+   html:()=>`<div class="split" style="flex:1;min-height:0"><div style="display:flex;flex-direction:column;gap:12px;min-height:0">${us?`<div class="note" style="font-size:15px;color:var(--dark)"><b style="color:var(--red)">Customer problems.</b> ${esc(us.problems)}</div><div class="note" style="font-size:15px;color:var(--dark)"><b style="color:var(--red)">Use when the customer is focused on.</b> ${esc(us.focus)}</div>`:''}<div class="kpis" style="grid-template-columns:repeat(4,1fr)">${[[x.live,'live assets'],[x.web,'webinars'],[x.flights,'live flights'],[x.upc,'coming']].map(k=>`<div class="kpi" style="padding:10px"><div class="v" style="font-size:30px">${k[0]}</div><div class="l">${k[1]}</div></div>`).join('')}</div><div><div class="s-kicker" style="font-size:12px;margin-bottom:6px">Most activated assets</div>${top.length?top.map(t=>`<div style="font-size:13.5px;margin-bottom:6px"><a href="${esc(t.deep)}" target="_blank" rel="noopener">${esc(t.title)}</a><div class="chips" style="margin-top:3px">${t.channels.slice(0,6).map(c=>`<span class="chip">${esc(c)}</span>`).join('')}</div></div>`).join(''):'<div class="note">No live assets match the current filters.</div>'}</div></div><div><div class="s-kicker" style="font-size:12px;margin-bottom:6px">What customers see</div>${w.length?`<div class="wall" style="grid-template-columns:repeat(2,1fr)">${w.map(t=>`<a class="tile" href="${esc(t.link)}" target="_blank" rel="noopener" style="text-decoration:none;color:inherit"><div class="img" style="aspect-ratio:16/9">${imgTag(t.img,t.title)}</div><div class="cap" style="height:38px"><b>${esc(t.label)}</b>${esc(t.title)}</div></a>`).join('')}</div>`:'<div class="empty">No creative with images in the source feeds for this selection.</div>'}</div></div>`,
+   ppt:async(s,p)=>{let y=1.55;if(us){s.addText([{text:'Customer problems. ',options:{bold:true,color:'CC0000'}},{text:us.problems}],{x:.6,y,w:6.2,h:.7,fontSize:12,color:'202124',valign:'top'});s.addText([{text:'Use when the customer is focused on. ',options:{bold:true,color:'CC0000'}},{text:us.focus||''}],{x:.6,y:y+.75,w:6.2,h:.6,fontSize:12,color:'202124',valign:'top'})}y=3;[[x.live,'live assets'],[x.web,'webinars'],[x.flights,'live flights'],[x.upc,'coming']].forEach((k,i)=>{s.addShape(p.ShapeType.rect,{x:.6+i*1.55,y,w:1.45,h:1,fill:{color:'FFFFFF'},line:{color:'DEDEE2'}});s.addText(String(k[0]),{x:.65+i*1.55,y:y+.05,w:1.35,h:.55,fontSize:24,bold:true,color:'202124'});s.addText(k[1],{x:.65+i*1.55,y:y+.6,w:1.35,h:.3,fontSize:10,color:'62656B'})});y=4.2;s.addText('MOST ACTIVATED ASSETS',{x:.6,y,w:6,h:.3,fontSize:10,bold:true,color:'CC0000'});top.forEach((t,i)=>{s.addText([{text:t.title,options:{bold:true,hyperlink:{url:t.deep}}},{text:'\n'+t.channels.slice(0,6).join(' · '),options:{color:'CC0000',fontSize:9}}],{x:.6,y:y+.35+i*.72,w:6.2,h:.68,fontSize:11,color:'202124',valign:'top'})});await addImages(s,w.map(t=>t.img),{x:7.1,y:1.6,cols:2,w:2.75,h:2.3,gap:.15},w)}})});
+ // 5 in market
+ const W=wall(rs,12);
+ S.push({id:'market',title:'In market now',kicker:'What customers actually see',h:'Campaign creative in market',sub:'Live paid media creative alongside the content and webinars it promotes. Every tile opens the live resource card.',foot:[src('Paid Media Hub Image Gallery · Content Library cover art'),asOfLine],
+  html:()=>W.length?`<div class="wall">${W.map(t=>`<a class="tile" href="${esc(t.link)}" target="_blank" rel="noopener" style="text-decoration:none;color:inherit"><div class="img">${imgTag(t.img,t.title)}</div><div class="cap"><b>${esc(t.label)}</b>${esc(t.title)}</div></a>`).join('')}</div>`:'<div class="empty">No creative with images matches the current filters.</div>',
+  ppt:async s=>{await addImages(s,W.map(t=>t.img),{x:.6,y:1.6,cols:6,w:1.9,h:1.9,gap:.14,caption:true},W)}});
+ // 6 one asset many motions
+ const M=motions(rs);
+ S.push({id:'motions',title:'One asset, many motions',kicker:'How investment is reused',h:'One asset, activated across many channels',sub:'The live assets with the most planned activations and attached resources across marketing, sales, SDR, partner and paid media.',foot:[src('Content Library: Planned Activations and attached resources · Paid Media Hub (asset link)'),asOfLine],
+  html:()=>M.length?`<div class="motion">${M.map(r=>`<div class="mcard"><div class="img">${imgTag(r.img,r.title,r.deep)}</div><div><h4><a href="${esc(r.deep)}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">${esc(r.title)}</a></h4><div class="meta">${esc(r.type)} · ${esc([...r.ucs].map(u=>UCS.find(x=>x.id===u).short).join(', ')||CAMPS[[...r.camps][0]]||'')}${r.media.length?` · ${r.media.length} paid media rows linked`:''}</div><div class="chips">${r.channels.map(c=>`<span class="chip">${esc(c)}</span>`).join('')}</div></div></div>`).join('')}</div>`:'<div class="empty">No live assets match the current filters.</div>',
+  ppt:async(s,p)=>{for(let i=0;i<M.length;i++){const r=M[i],c=i%3,row=Math.floor(i/3),X=.6+c*4.1,Y=1.6+row*2.55;s.addShape(p.ShapeType.rect,{x:X,y:Y,w:3.95,h:2.4,fill:{color:'FFFFFF'},line:{color:'DEDEE2'}});const d=await toPng(r.img);if(d)s.addImage({data:d,x:X+.1,y:Y+.1,w:1.3,h:1.3,sizing:{type:'cover',w:1.3,h:1.3}});s.addText(r.title,{x:X+1.5,y:Y+.1,w:2.35,h:1,fontSize:11,bold:true,color:'202124',valign:'top',hyperlink:{url:r.deep}});s.addText(r.channels.join(' · '),{x:X+.1,y:Y+1.5,w:3.75,h:.8,fontSize:9.5,color:'CC0000',valign:'top'})}}});
+ // 7 coverage
+ const C=coverage(rs);
+ S.push({id:'coverage',title:'Activation coverage',kicker:'How the motions connect',h:`Activation coverage across ${C.n} live assets`,sub:'Share of live campaign assets with each motion planned or a ready-to-use resource attached. Planned is not the same as executed.',foot:[src('Content Library: Planned Activations, sales/SDR/outbound/partner resource links'),asOfLine],
+  html:()=>C.rows.length?`<div class="bars">${C.rows.slice(0,12).map(x=>`<div class="barrow"><div>${esc(x.c)}</div><div class="bartrack"><div class="barfill" style="width:${(x.p*100).toFixed(1)}%"></div></div><div class="num">${x.v} · ${Math.round(x.p*100)}%</div></div>`).join('')}</div>`:'<div class="empty">No live assets match the current filters.</div>',
+  ppt:(s,p)=>{if(!C.rows.length)return;const rows=C.rows.slice(0,12).reverse();s.addChart(p.ChartType.bar,[{name:'Live assets',labels:rows.map(r=>r.c),values:rows.map(r=>r.v)}],{x:.6,y:1.6,w:12.1,h:5.2,barDir:'bar',chartColors:['CC0000'],showValue:true,dataLabelFontSize:10,catAxisLabelFontSize:11,valAxisHidden:true,valGridLine:{style:'none'}})}});
+ // 8 timeline
+ const Q=quarters(rs);
+ S.push({id:'timeline',title:'Momentum by quarter',kicker:'What has happened and what is planned',h:'Campaign content and webinars by fiscal quarter',sub:'Live assets by publish quarter, planned assets by target quarter and webinars by event quarter.',foot:[src('Content Library fiscal year/quarter · Webinar dates (fiscal year starts April)'),asOfLine],
+  html:()=>Q.length?barsSvg(Q):'<div class="empty">No dated activity matches the current filters.</div>',
+  ppt:(s,p)=>{if(!Q.length)return;s.addChart(p.ChartType.bar,[{name:'Live content',labels:Q.map(q=>q.k),values:Q.map(q=>q.live)},{name:'Planned content',labels:Q.map(q=>q.k),values:Q.map(q=>q.upc)},{name:'Webinars',labels:Q.map(q=>q.k),values:Q.map(q=>q.web)}],{x:.6,y:1.6,w:12.1,h:5.2,barGrouping:'stacked',chartColors:['CC0000','F2A0A0','202124'],showLegend:true,legendPos:'b',catAxisLabelFontSize:11,valGridLine:{color:'EEEEEE'}})}});
+ // 9 coming next
+ const N=nextUp(rs);
+ S.push({id:'next',title:'Coming next',kicker:'What is planned',h:'Coming next',sub:'The next dated webinars, content launches and paid media flights from the source calendars.',foot:[src('Webinar Calendar · Content Library · Paid Media Hub'),asOfLine],
+  html:()=>N.length?`<div class="list">${N.map(r=>`<div class="li"><div class="d">${esc(fmtD(r.date))}</div><div class="k ${r.kind}">${r.kind==='media'?'Paid media':r.kind==='webinar'?'Webinar':'Content'}</div><div><a href="${esc(r.kind==='media'?r.hub:r.deep)}" target="_blank" rel="noopener" style="color:inherit">${esc(r.title)}</a></div><div class="u">${esc([...r.ucs].map(u=>UCS.find(x=>x.id===u).short).join(', ')||'Campaign level')} · ${esc(r.status)}</div></div>`).join('')}</div>`:'<div class="empty">Nothing dated after today matches the current filters.</div>',
+  ppt:(s,p)=>{if(!N.length)return;s.addTable([[{text:'Date',options:{bold:true,color:'FFFFFF',fill:{color:'CC0000'}}},{text:'Type',options:{bold:true,color:'FFFFFF',fill:{color:'CC0000'}}},{text:'Activity',options:{bold:true,color:'FFFFFF',fill:{color:'CC0000'}}},{text:'Use case · status',options:{bold:true,color:'FFFFFF',fill:{color:'CC0000'}}}],...N.map(r=>[fmtD(r.date),r.kind==='media'?'Paid media':r.kind==='webinar'?'Webinar':'Content',{text:r.title,options:{hyperlink:{url:r.kind==='media'?r.hub:r.deep}}},([...r.ucs].map(u=>UCS.find(x=>x.id===u).short).join(', ')||'Campaign level')+' · '+r.status])],{x:.6,y:1.6,w:12.1,colW:[1.5,1.3,6.4,2.9],fontSize:11,color:'202124',border:{type:'solid',color:'DEDEE2',pt:.75}})}});
+ // 10 results
+ const R=results();
+ S.push({id:'results',title:'Verified results',kicker:'Business impact we can substantiate',h:'Verified in-market results',sub:'Headline results from the Global Campaign Insights dashboard, as published in the Paid Media Hub. Reported at campaign and channel level, not by use case.',foot:[src('Paid Media Hub metrics (Global Campaign Insights dashboard'+(DATA.metrics?', updated '+DATA.metrics.updated:'')+')'),'Pipeline and revenue: see Looker / Power BI'],
+  html:()=>R.length?`<div class="res">${R.slice(0,9).map(r=>{const b=benchNote(r);return`<div class="rcard"${r.partner?' style="border-left-color:#5b2c83"':''}><h4>${esc(r.group==='Global Paid Media'?r.label:r.group+' · '+r.label)}</h4><div class="p">${esc(r.period||'')}${r.partner?' · Through partners':''}</div><div class="m">${Object.entries(r.metrics).filter(([k])=>MLABEL[k]).slice(0,4).map(([k,v])=>`<div><b>${esc(mval(k,v))}</b>${MLABEL[k]}</div>`).join('')}</div>${b?b.slice(0,1).map(x=>`<div class="bm${x.ok===false?' warn':''}">${x.ok===true?'Above ':x.ok===false?'Below ':''}${esc(x.text)}</div>`).join(''):''}</div>`}).join('')}</div><p class="note" style="margin-top:8px;font-size:12px">Pipeline and revenue impact are not in these feeds: <a href="${HUB.looker}" target="_blank" rel="noopener">open the performance dashboard</a>. Purple cards are through-partner paid media.</p>`:`<div class="empty">Verified results are not available in the connected feeds. <a href="${HUB.looker}" target="_blank" rel="noopener">Open the performance dashboard</a>.</div>`,
+  ppt:(s,p)=>{R.slice(0,9).forEach((r,i)=>{const c=i%3,row=Math.floor(i/3),X=.6+c*4.1,Y=1.6+row*1.75;s.addShape(p.ShapeType.rect,{x:X,y:Y,w:3.95,h:1.6,fill:{color:'FFFFFF'},line:{color:'DEDEE2'}});s.addShape(p.ShapeType.rect,{x:X,y:Y,w:.07,h:1.6,fill:{color:r.partner?'5B2C83':'CC0000'},line:{color:r.partner?'5B2C83':'CC0000'}});s.addText((r.group==='Global Paid Media'?r.label:r.group+' · '+r.label)+'\n'+(r.period||''),{x:X+.15,y:Y+.05,w:3.7,h:.55,fontSize:10,bold:true,color:'202124',valign:'top'});s.addText(Object.entries(r.metrics).filter(([k])=>MLABEL[k]).slice(0,4).map(([k,v])=>({text:mval(k,v)+' '+MLABEL[k]+'   ',options:{}})),{x:X+.15,y:Y+.65,w:3.7,h:.85,fontSize:12,color:'202124',valign:'top'})});s.addText('Pipeline and revenue are reported in the performance dashboard: '+HUB.looker,{x:.6,y:6.85,w:12,h:.3,fontSize:9,color:'62656B',hyperlink:{url:HUB.looker}})}});
+ // 11 audience
+ const audRows=campsInScope().map(cid=>{const cs=campStrat(cid);const live=rs.filter(r=>r.kind==='content'&&r.cls==='live'&&r.camps.has(cid));const media=rs.filter(r=>r.kind==='media'&&r.camps.has(cid)&&r.cls==='live');return{cid,cs,ent:live.filter(r=>r.aud.has('ent')).length,mid:live.filter(r=>r.aud.has('mid')).length,both:live.filter(r=>r.aud.has('ent')&&r.aud.has('mid')).length,n:live.length,mEnt:media.filter(r=>r.aud.has('ent')).length,mMid:media.filter(r=>r.aud.has('mid')).length,mN:media.length}});
+ S.push({id:'audience',title:'Who we reach',kicker:'Audience coverage',h:'Enterprise and Midmarket coverage',sub:'How live content and paid media flights are tagged by audience segment. The persona and buying-group framework is governed in Bynder.',foot:[src('Content Library and Paid Media Hub audience tags'),asOfLine],
+  html:()=>audRows.map(a=>`<div class="camp-head"><h2>${esc(CAMPS[a.cid])}</h2><span>${a.cs&&a.cs.audienceUrl?`<a href="${esc(a.cs.audienceUrl)}" target="_blank" rel="noopener">Audience framework and personas in Bynder</a>`:''}</span></div><div class="bars" style="margin-bottom:18px">${[['Live content · Enterprise',a.ent,a.n],['Live content · Midmarket',a.mid,a.n],['Live content · both segments',a.both,a.n],['Live paid media · Enterprise',a.mEnt,a.mN],['Live paid media · Midmarket',a.mMid,a.mN]].map(([l,v,n])=>`<div class="barrow"><div>${l}</div><div class="bartrack"><div class="barfill" style="width:${n?(v/n*100).toFixed(1):0}%"></div></div><div class="num">${v} of ${n}</div></div>`).join('')}</div>`).join(''),
+  ppt:(s,p)=>{const labels=[],ent=[],mid=[];audRows.forEach(a=>{labels.push(CAMPS[a.cid]+' content',CAMPS[a.cid]+' paid media');ent.push(a.ent,a.mEnt);mid.push(a.mid,a.mMid)});s.addChart(p.ChartType.bar,[{name:'Enterprise',labels,values:ent},{name:'Midmarket',labels,values:mid}],{x:.6,y:1.6,w:12.1,h:4.8,barDir:'bar',chartColors:['CC0000','202124'],showValue:true,showLegend:true,legendPos:'b',valGridLine:{style:'none'}});audRows.forEach((a,i)=>{if(a.cs&&a.cs.audienceUrl)s.addText('Audience framework (Bynder): '+CAMPS[a.cid],{x:.6+i*6,y:6.55,w:5.8,h:.3,fontSize:10,color:'CC0000',hyperlink:{url:a.cs.audienceUrl}})})}});
+ // 12 sources
+ S.push({id:'sources',title:'Sources and gaps',kicker:'How this stays current',h:'Sources, refresh and known gaps',sub:'Every slide is assembled from the governed sources when the page loads. Update the source and the slides follow.',foot:['Global Campaigns · Executive Briefing',asOfLine],
+  html:()=>`<div class="split"><div><div class="s-kicker" style="font-size:12px">Live sources</div><ul class="gap">${Object.values(feeds).map(f=>`<li><b>${esc(f.label)}</b>: ${f.ok?'loaded':'<span style="color:var(--red)">unavailable ('+esc(f.error)+')</span>'}</li>`).join('')}<li>Content and webinars sync from Smartsheet about every two hours; paid media from the Paid Media Hub sync.</li></ul></div><div><div class="s-kicker" style="font-size:12px">Known gaps</div><ul class="gap"><li>Pipeline, opportunity and revenue impact are not in these feeds.</li><li>Results are reported by channel and campaign, not by use case.</li><li>Many paid media rows have no image in the gallery; tiles show only real creative.</li><li>The Paid Media sheet labels fiscal halves differently from the Content sheet; this page derives fiscal periods from dates (fiscal year starts April).</li><li>Records with no audience or GEO stay visible in every filter.</li><li>Global records count toward every GEO.</li></ul></div></div>`,
+  ppt:s=>{s.addText(Object.values(feeds).map(f=>({text:f.label+': '+(f.ok?'loaded':'unavailable'),options:{bullet:true}})),{x:.6,y:1.6,w:5.8,h:3,fontSize:12,color:'202124',valign:'top'});s.addText(['Pipeline and revenue impact are not in these feeds.','Results are reported by channel and campaign, not by use case.','Paid Media and Content sheets label fiscal periods differently; dates are used here.','Global records count toward every GEO.'].map(t=>({text:t,options:{bullet:true}})),{x:6.9,y:1.6,w:5.8,h:3,fontSize:12,color:'202124',valign:'top'});s.addText('Live version: '+writeURL(),{x:.6,y:5,w:12,h:.4,fontSize:11,color:'CC0000',hyperlink:{url:writeURL()}})}});
+ return S}
+
+function barsSvg(Q){const W=1160,H=440,pl=40,pb=40,max=Math.max(...Q.map(q=>q.live+q.upc+q.web),1);const bw=Math.min(70,(W-pl)/Q.length*.6),step=(W-pl)/Q.length;const y=v=>H-pb-(v/max)*(H-pb-20);let g='';for(let t=0;t<=4;t++){const v=Math.round(max*t/4);g+=`<line x1="${pl}" x2="${W}" y1="${y(v)}" y2="${y(v)}" stroke="#eee"/><text x="${pl-6}" y="${y(v)+4}" font-size="12" text-anchor="end" fill="#8a8d93">${v}</text>`}
+ Q.forEach((q,i)=>{const x=pl+i*step+(step-bw)/2;let b=0;[['live','#cc0000'],['upc','#f2a0a0'],['web','#202124']].forEach(([k,c])=>{const v=q[k];if(!v)return;g+=`<rect x="${x}" y="${y(b+v)}" width="${bw}" height="${y(b)-y(b+v)}" fill="${c}"><title>${q.k}: ${v}</title></rect>`;b+=v});g+=`<text x="${x+bw/2}" y="${y(b)-6}" font-size="13" font-weight="700" text-anchor="middle">${b}</text><text x="${x+bw/2}" y="${H-pb+18}" font-size="12" text-anchor="middle" fill="#62656b">${q.k}</text>`});
+ return`<svg viewBox="0 0 ${W} ${H+30}" width="100%" style="max-height:470px">${g}<g font-size="13"><rect x="${pl}" y="${H+12}" width="12" height="12" fill="#cc0000"/><text x="${pl+18}" y="${H+22}">Live content</text><rect x="${pl+130}" y="${H+12}" width="12" height="12" fill="#f2a0a0"/><text x="${pl+148}" y="${H+22}">Planned content</text><rect x="${pl+290}" y="${H+12}" width="12" height="12" fill="#202124"/><text x="${pl+308}" y="${H+22}">Webinars</text></g></svg>`}
+
+// ---------- rendering ----------
+function render(){
+ slides=makeSlides();
+ document.getElementById('context').innerHTML='Showing <b>'+esc(contextText())+'</b>. Filters change the activity on every slide; the strategy text stays the governed campaign narrative.';
+ const deck=document.getElementById('deck');
+ deck.innerHTML=slides.map((s,i)=>`<section class="slide-card" id="s-${s.id}" data-i="${i}"><div class="slide-bar"><b>${i+1}. ${esc(s.title)}</b><span class="spacer"></span><button type="button" data-act="present" data-i="${i}">Present from here</button><button type="button" data-act="one" data-i="${i}">Download this slide</button><button type="button" data-act="link" data-id="${s.id}">Copy link</button></div><div class="frame"><div class="slide ${s.cls||''}"><div class="s-kicker">${esc(s.kicker)}</div><div class="s-title">${esc(s.h)}</div>${s.sub?`<p class="s-sub">${esc(s.sub)}</p>`:''}<div class="s-body">${safeHtml(s)}</div><div class="s-foot"><span>${esc(s.foot[0])}</span><span>${esc(s.foot[1]||'')}</span></div></div></div></section>`).join('');
+ deck.querySelectorAll('.uc-card').forEach(el=>{const go=()=>{state.uc=el.dataset.uc;state.camp=UCS.find(u=>u.id===state.uc).camp;fillUc();syncControls();writeURL();render();toast('Focused on '+UCS.find(u=>u.id===state.uc).name)};el.addEventListener('click',go);el.addEventListener('keydown',e=>{if(e.key==='Enter')go()})});
+ fit();const want=new URLSearchParams(location.search).get('slide');if(want&&!render.done){const el=document.getElementById('s-'+want);if(el)el.scrollIntoView()}render.done=true}
+function safeHtml(s){try{return s.html()}catch(e){console.error(e);return'<div class="empty">This slide could not be built from the current data.</div>'}}
+function fit(){document.querySelectorAll('.frame').forEach(f=>{const sc=f.clientWidth/1280;f.firstElementChild.style.transform='scale('+sc+')'})}
+new ResizeObserver(()=>fit()).observe(document.body);
+
+// ---------- present ----------
+let cur=0;function show(i){const cards=[...document.querySelectorAll('.slide-card')];cur=Math.max(0,Math.min(cards.length-1,i));cards.forEach((c,j)=>c.classList.toggle('on',j===cur));fit()}
+function present(i){document.body.classList.add('present');show(i||0);if(document.documentElement.requestFullscreen)document.documentElement.requestFullscreen().catch(()=>{})}
+function exitPresent(){document.body.classList.remove('present');document.querySelectorAll('.slide-card').forEach(c=>c.classList.remove('on'));if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});fit()}
+document.addEventListener('keydown',e=>{if(!document.body.classList.contains('present'))return;if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();show(cur+1)}else if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();show(cur-1)}else if(e.key==='Escape')exitPresent()});
+document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement&&document.body.classList.contains('present'))exitPresent()});
+document.getElementById('pPrev').onclick=()=>show(cur-1);document.getElementById('pNext').onclick=()=>show(cur+1);document.getElementById('pExit').onclick=exitPresent;
+document.getElementById('present').onclick=()=>present(0);
+
+// ---------- PowerPoint ----------
+const pngCache=new Map();
+function toPng(url,max=700){if(!url)return Promise.resolve(null);if(pngCache.has(url))return pngCache.get(url);const pr=new Promise(res=>{const im=new Image();im.crossOrigin='anonymous';const t=setTimeout(()=>res(null),12000);im.onload=()=>{clearTimeout(t);try{const sc=Math.min(1,max/Math.max(im.naturalWidth,im.naturalHeight));const c=document.createElement('canvas');c.width=Math.max(1,Math.round(im.naturalWidth*sc));c.height=Math.max(1,Math.round(im.naturalHeight*sc));c.getContext('2d').drawImage(im,0,0,c.width,c.height);res(c.toDataURL('image/png'))}catch(e){res(null)}};im.onerror=()=>{clearTimeout(t);res(null)};im.src=url});pngCache.set(url,pr);return pr}
+async function addImages(s,urls0,o,meta0){const ds=await Promise.all(urls0.map(u=>toPng(u)));const keep=ds.map((d,i)=>d?i:-1).filter(i=>i>=0);const urls=keep.map(i=>urls0[i]),meta=meta0&&keep.map(i=>meta0[i]);for(let i=0;i<urls.length;i++){const c=i%o.cols,r=Math.floor(i/o.cols);const X=o.x+c*(o.w+o.gap),Y=o.y+r*(o.h+(o.caption?.55:o.gap));const d=await toPng(urls[i]);const link=meta&&meta[i]&&meta[i].link;if(d)s.addImage({data:d,x:X,y:Y,w:o.w,h:o.h,sizing:{type:'cover',w:o.w,h:o.h},hyperlink:link?{url:link}:undefined});else s.addText('Image unavailable',{x:X,y:Y,w:o.w,h:o.h,fontSize:9,color:'62656B',align:'center',fill:{color:'F0F0F2'}});if(o.caption&&meta&&meta[i])s.addText([{text:(meta[i].label||'').toUpperCase()+'\n',options:{fontSize:7,bold:true,color:'CC0000'}},{text:meta[i].title||'',options:{fontSize:8}}],{x:X,y:Y+o.h,w:o.w,h:.5,color:'202124',valign:'top'})}}
+async function exportDeck(list,name){const btn=document.getElementById('pptx');if(!window.PptxGenJS){toast('PowerPoint library did not load. Check your connection and reload.');return}btn.disabled=true;const old=btn.textContent;btn.textContent='Building…';
+ try{const p=new PptxGenJS();p.layout='LAYOUT_WIDE';p.title='Global Campaigns Executive Briefing';p.company='Hitachi Vantara';
+  for(const sd of list){const s=p.addSlide();if(sd.cls!=='cover'){s.background={color:'FFFFFF'};s.addShape(p.ShapeType.rect,{x:0,y:0,w:13.33,h:.09,fill:{color:'CC0000'},line:{color:'CC0000'}});s.addText(sd.kicker.toUpperCase(),{x:.6,y:.3,w:12,h:.3,fontSize:11,bold:true,color:'CC0000',charSpacing:1.5});s.addText(sd.h,{x:.6,y:.58,w:12.1,h:.55,fontSize:26,bold:true,color:'202124'});if(sd.sub)s.addText(sd.sub,{x:.6,y:1.1,w:12.1,h:.42,fontSize:12,color:'62656B'});s.addText(sd.foot.filter(Boolean).join('   |   '),{x:.6,y:7.08,w:12.1,h:.3,fontSize:8,color:'8A8D93'})}
+   try{await sd.ppt(s,p)}catch(e){console.error('slide',sd.id,e);s.addText('This slide could not be built from the current data.',{x:.6,y:3,w:12,h:.5,fontSize:14,color:'62656B'})}
+   s.addNotes('Live view: '+writeURL(sd.id)+'\nFilters: '+contextText())}
+  writeURL();await p.writeFile({fileName:name});toast('PowerPoint downloaded with today\'s data.')}
+ catch(e){console.error(e);toast('Could not build the PowerPoint: '+e.message)}finally{btn.disabled=false;btn.textContent=old}}
+const fileName=suffix=>'Global-Campaigns-Briefing-'+[state.camp!=='all'?state.camp.toUpperCase():'',state.uc!=='all'?state.uc.toUpperCase():''].filter(Boolean).join('-')+(suffix?'-'+suffix:'')+'-'+new Date().toISOString().slice(0,10)+'.pptx';
+document.getElementById('pptx').onclick=()=>exportDeck(slides,fileName().replace('--','-'));
+document.getElementById('deck').addEventListener('click',e=>{const b=e.target.closest('button[data-act]');if(!b)return;if(b.dataset.act==='present')present(+b.dataset.i);else if(b.dataset.act==='one'){const s=slides[+b.dataset.i];exportDeck([s],fileName(s.id))}else if(b.dataset.act==='link')copy(writeURL(b.dataset.id))});
+
+// ---------- controls ----------
+function copy(t){(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>toast('Link copied. It opens this exact view with live data.'),()=>{prompt('Copy this link:',t)});writeURL()}
+document.getElementById('share').onclick=()=>copy(writeURL());
+const on=(id,k,after)=>document.getElementById(id).addEventListener('change',e=>{state[k]=e.target.value;if(after)after();writeURL();render()});
+on('fCamp','camp',fillUc);on('fUc','uc',()=>{if(state.uc!=='all'){state.camp=UCS.find(u=>u.id===state.uc).camp;fillUc();syncControls()}});on('fAud','aud');on('fGeo','geo');on('fFy','fy');
+document.getElementById('reset').onclick=()=>{Object.assign(state,{camp:'all',uc:'all',aud:'all',geo:'all',fy:'all'});fillUc();syncControls();writeURL();render()};
+let tt;function toast(m){const t=document.getElementById('toast');t.textContent=m;t.style.display='block';clearTimeout(tt);tt=setTimeout(()=>t.style.display='none',3500)}
+window.__briefing={state,get slides(){return slides},get data(){return DATA},feeds,exportDeck,present,show:i=>show(i)};
+load().catch(e=>{console.error(e);document.getElementById('deck').innerHTML='<div class="empty">The briefing could not load its data: '+esc(e.message)+'</div>'});
+})();
+</script>
+<div class="gcrh-shared-footer" style="clear:both;position:relative;display:block;box-sizing:border-box;width:100%;max-width:1200px;margin:30px auto 16px;padding:0 12px;">
+  <iframe title="Global Campaigns Resource Hub — footer" src="https://emmeeterry.github.io/Global-Campaigns-Resource-Hub/news-footer.html" loading="lazy" scrolling="no" style="display:block;width:100%;height:172px;border:0;background:#fff;" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+</body>
+</html>

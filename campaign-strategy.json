@@ -1,0 +1,61 @@
+{
+  "_source": "Customer-facing campaign narrative transcribed from the Bynder campaign books (About this Campaign use case guides), Dec 7, 2026. Owner: Global Campaigns. Update this file when the Bynder book changes; activity data comes from the Smartsheet feeds.",
+  "_scope": "Public-safe fields only. Internal targeting (personas, stakeholder titles, revenue segmentation, operating model) stays in Bynder and is linked, not copied.",
+  "campaigns": [
+    {
+      "id": "dmr",
+      "name": "Data Modernization & Resilience",
+      "tagline": "Modernize data infrastructure. Reduce risk. Strengthen resilience.",
+      "summary": "Helps customers modernize aging, fragmented or inefficient data environments while improving cyber resilience, operational continuity and recovery readiness.",
+      "bynderUrl": "https://brand.hitachivantara.com/guidelines/guide/00542d60-e1a7-4da7-9e5f-133c03191dbc/page/866a1c87-9288-496c-81b3-34b288b00a1f",
+      "audienceUrl": "https://brand.hitachivantara.com/guidelines/guide/00542d60-e1a7-4da7-9e5f-133c03191dbc/page/658c752f-9d10-4a26-b1e4-66edd6364b1e",
+      "useCases": [
+        {"id": "dpae", "name": "Data Platform Architectures & Economics",
+         "whatItIs": "Modernize fragmented infrastructure by consolidating data onto a unified platform that reduces cost, footprint and operational complexity.",
+         "problems": "Data silos, aging infrastructure, rising costs, inefficient operations, underutilized assets, AI readiness challenges.",
+         "message": "Simplify infrastructure, reduce cost, and create a modern data foundation ready for future growth and AI initiatives.",
+         "focus": "Cost optimization, consolidation, storage modernization, sustainability, efficiency, AI readiness.",
+         "priority": "Reduce cost, consolidate infrastructure, simplify operations, prepare for AI.",
+         "bynderUrl": "https://brand.hitachivantara.com/guidelines/guide/00542d60-e1a7-4da7-9e5f-133c03191dbc/page/cc37a87e-5ef8-4597-805d-3293eb994e38"},
+        {"id": "hcpo", "name": "Hybrid Cloud Platform & Operations",
+         "whatItIs": "Create a consistent operating model across on-premises, colocation and cloud using common governance, automation and data services.",
+         "problems": "Hybrid cloud complexity, inconsistent operations, workload mobility, governance gaps, rising cloud costs.",
+         "message": "Operate consistently across hybrid environments while improving agility, governance, and operational efficiency.",
+         "focus": "Hybrid cloud strategy, workload placement, cloud-smart operations, automation, operational consistency.",
+         "priority": "Improve operational consistency, optimize workload placement, increase agility.",
+         "bynderUrl": "https://brand.hitachivantara.com/guidelines/guide/00542d60-e1a7-4da7-9e5f-133c03191dbc/page/a1185887-56d3-4578-8ae6-e6b534593caa"},
+        {"id": "crmr", "name": "Cyber Risk Mitigation & Recovery",
+         "whatItIs": "Strengthen cyber resilience through proactive risk reduction, compliance alignment, data protection and predictable recovery.",
+         "problems": "Cyber threats, ransomware, compliance mandates, audit requirements, continuity concerns, recovery uncertainty.",
+         "message": "Reduce cyber risk, strengthen resilience, and improve confidence in your ability to protect and recover critical data and operations.",
+         "focus": "Cyber resilience, ransomware preparedness, compliance, governance, business continuity, risk reduction.",
+         "priority": "Reduce cyber risk, improve compliance, strengthen resilience and recovery readiness.",
+         "bynderUrl": "https://brand.hitachivantara.com/guidelines/guide/00542d60-e1a7-4da7-9e5f-133c03191dbc/page/70452c31-fbca-4261-9b0a-dd71b7cb9da3"}
+      ]
+    },
+    {
+      "id": "adf",
+      "name": "AI Data Foundation",
+      "tagline": "Prepare your data. Power your AI. Accelerate outcomes.",
+      "summary": "Helps organizations establish the trusted data and infrastructure foundation required to deploy, scale and operationalize AI.",
+      "bynderUrl": "https://brand.hitachivantara.com/guidelines/guide/207608cc-f422-4ffc-93b5-773dcdece4fb/page/dfee33fc-20ed-47b3-9e85-fcfce24b1d03",
+      "audienceUrl": "https://brand.hitachivantara.com/guidelines/guide/207608cc-f422-4ffc-93b5-773dcdece4fb/page/273dae47-cbea-4cab-805b-0f185d6d61ce",
+      "useCases": [
+        {"id": "dra", "name": "Data Readiness and Activation for AI",
+         "whatItIs": "Transform fragmented data into governed, reusable, AI-ready assets for analytics, model development and AI initiatives.",
+         "problems": "Poor data quality, siloed data, inconsistent governance, limited access to trusted data, AI project delays.",
+         "message": "Build trusted, governed, AI-ready data that accelerates successful AI outcomes.",
+         "focus": "Data quality, governance, AI readiness, analytics modernization, data lakehouse initiatives.",
+         "priority": "",
+         "bynderUrl": "https://brand.hitachivantara.com/guidelines/guide/207608cc-f422-4ffc-93b5-773dcdece4fb/page/b8d17586-de1f-4472-a8e9-cdc57845c7b7"},
+        {"id": "hpai", "name": "High Performance AI-Ready Infrastructure",
+         "whatItIs": "Deliver scalable, high-performance infrastructure for enterprise AI training, inference and operational AI workloads.",
+         "problems": "Infrastructure bottlenecks, performance limits, scaling challenges, sovereignty requirements, AI deployment risk.",
+         "message": "Build infrastructure capable of supporting enterprise AI at production scale.",
+         "focus": "AI infrastructure, GPU environments, AI performance, sovereign AI, production AI deployment.",
+         "priority": "",
+         "bynderUrl": "https://brand.hitachivantara.com/guidelines/guide/207608cc-f422-4ffc-93b5-773dcdece4fb/page/01da2f5c-5190-4ba4-b4ae-639cc0a88cba"}
+      ]
+    }
+  ]
+}
