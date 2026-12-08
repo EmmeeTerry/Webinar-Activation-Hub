@@ -1,0 +1,1390 @@
+{
+  "version": 1,
+  "source": "Bynder campaign playbook extraction; customer-facing subject, banner references, sanitized destinations, authenticated source links only. Documented order, not verified live send rules. No internal email body, audience targeting values, tracking tokens or regional draft rules.",
+  "tracks": [
+    {
+      "id": "track-1",
+      "camp": "dmr",
+      "uc": "",
+      "kind": "General nurture",
+      "aud": [],
+      "source": "https://brand.hitachivantara.com/guidelines/guide/00542d60-e1a7-4da7-9e5f-133c03191dbc/page/4bde4ccd-0f2c-4bad-b04e-33f4c33b12b7",
+      "steps": [
+        {
+          "position": 1,
+          "subject": "Your AI’s biggest bottleneck isn’t compute. It’s data.",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3422&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM1%20-%20Intro%20Email%20-%20Variation%2001%20-%20Image%20Light%20Background%20Email%20Header%201200x600.jpg",
+          "cta": [
+            {
+              "label": "See why enterprises choose Hitachi Vantara →",
+              "url": "https://www.hitachivantara.com/en-us/why-choose-hv"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "subject": "Say goodbye to rebuilding another pipeline.",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3423&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM2%20-%20General%20Nurture%20-%20Variation%2001%20-%20Image%20Light%20Background%20Email%20Header%201200x600.jpg",
+          "cta": [
+            {
+              "label": "Read the blog",
+              "url": "https://www.hitachivantara.com/en-us/blog/key-to-automating-cloud-storage-single-unified-platform"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "subject": "The compliance question your data strategy can’t ignore.",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3424&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM3%20-%20General%20Nurture%20-%20Variation%2001%20-%20Image%20Light%20Background%20Email%20Header%201200x600.jpg",
+          "cta": [
+            {
+              "label": "Read the blog",
+              "url": "https://www.hitachivantara.com/en-us/blog/drive-flexible-infrastructure-consumption-automation-orchestration-all-platform-savings-hybrid-cloud"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "subject": "3x faster. 3x more efficient. Zero downtime. This is what modernization looks like.",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3220&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM%204%20-%20Data%20platform%20architectures%20and%20economics%20-%20MID%20-%20Variation%2001%20-%20Email%201200x600%20Button.jpg",
+          "cta": [
+            {
+              "label": "EM 4 - Data platform",
+              "url": "https://www.hitachivantara.com/en-us/company/customer-stories/farmamondo-case-study"
+            },
+            {
+              "label": "Read the FarmaMondo case study →",
+              "url": "https://www.hitachivantara.com/en-us/company/customer-stories/farmamondo-case-study"
+            }
+          ]
+        },
+        {
+          "position": 5,
+          "subject": "Congrats on the AI pilot. Now it’s time to scale.",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3425&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM4%20-%20General%20Nurture%20-%20Variation%2001%20-%20Image%20Light%20Background%20Email%20Header%201200x600.jpg",
+          "cta": [
+            {
+              "label": "Read the blog",
+              "url": "https://www.hitachivantara.com/en-us/blog/cutting-storage-media-costs-and-risks-in-a-supply-chain-crunch"
+            }
+          ]
+        },
+        {
+          "position": 6,
+          "subject": "AI data centres are pushing power grids to the brink.",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3427&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM6%20-%20General%20Nurture%20-%20Variation%2001%20-%20Image%20Light%20Background%20Email%20Header%201200x600.jpg",
+          "cta": [
+            {
+              "label": "Read the blog",
+              "url": "https://www.hitachivantara.com/en-us/blog/ai-data-centers-are-pushing-us-power-grids-to-the-brink"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "track-2",
+      "camp": "dmr",
+      "uc": "dpae",
+      "kind": "Outbound",
+      "aud": [
+        "ent"
+      ],
+      "source": "https://brand.hitachivantara.com/guidelines/guide/00542d60-e1a7-4da7-9e5f-133c03191dbc/page/e1ce0b1f-5759-4c1a-9b0b-3982483807cf",
+      "steps": [
+        {
+          "position": 1,
+          "subject": "Why storage complexity is slowing AI initiatives",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3736&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM01-OUTBOUND-Data%20platform%20architectures%20and%20economics.jpg",
+          "cta": [
+            {
+              "label": "Five essentials for modern enterprise storage",
+              "url": "https://www.hitachivantara.com/en-us/pdfviewer/analyst-content/omdia-ebook-five-new-essentials-for-data-storage-platforms"
+            },
+            {
+              "label": "Omdia outlines the five essentials enterprises",
+              "url": "https://www.hitachivantara.com/en-us/pdfviewer/analyst-content/omdia-ebook-five-new-essentials-for-data-storage-platforms"
+            },
+            {
+              "label": "Get the Omdia eBook",
+              "url": "https://www.hitachivantara.com/en-us/pdfviewer/analyst-content/omdia-ebook-five-new-essentials-for-data-storage-platforms"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "subject": "Modernize mission-critical storage without adding risk",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3741&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM02-OUTBOUND-Data_platform_architectures_and_economics.jpg",
+          "cta": [
+            {
+              "label": "Modernize critical storage without starting over",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/analyst-content/451-research-pathfinder-report-modernizing-mission-critical-storage.pdf"
+            },
+            {
+              "label": "451 Research report",
+              "url": "https://www.hitachivantara.com/en-us/gated-forms/451-research-pathfinder-report-modernizing-mission-critical-storage"
+            },
+            {
+              "label": "Read the Report",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/analyst-content/451-research-pathfinder-report-modernizing-mission-critical-storage.pdf"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "subject": "What eight nines availability really means for the business",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3742&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM03-OUTBOUND.jpg",
+          "cta": [
+            {
+              "label": "Modernize critical storage without starting over",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/analyst-content/451-research-pathfinder-report-modernizing-mission-critical-storage.pdf"
+            },
+            {
+              "label": "This white paper",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/white-paper/how-block-storage-delivers-eight-nines-availability.pdf"
+            },
+            {
+              "label": "Read the Paper",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/white-paper/how-block-storage-delivers-eight-nines-availability.pdf"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "subject": "Is your infrastructure ready for AI?",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME4641&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/Email%20Banner-1200x600%20(2).jpg",
+          "cta": [
+            {
+              "label": "What Modern Data Infrastructure Looks Like in the AI Era",
+              "url": "https://www.brighttalk.com/webcast/12821/675775"
+            },
+            {
+              "label": "Watch Webinar",
+              "url": "https://www.brighttalk.com/webcast/12821/675775"
+            }
+          ]
+        },
+        {
+          "position": 5,
+          "subject": "What if your data platform funded growth instead of overhead?",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3785&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM05-OUTBOUND-Data_platform_architectures_and_economics.jpg",
+          "cta": [
+            {
+              "label": "Stop funding sprawl. Start funding outcomes.",
+              "url": "https://www.brighttalk.com/webcast/12821/669777"
+            },
+            {
+              "label": "This on-demand webinar from CIO.com",
+              "url": "https://www.brighttalk.com/webcast/12821/669777"
+            },
+            {
+              "label": "Watch Now",
+              "url": "https://www.brighttalk.com/webcast/12821/669777"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "track-3",
+      "camp": "dmr",
+      "uc": "dpae",
+      "kind": "Outbound",
+      "aud": [
+        "mid"
+      ],
+      "source": "https://brand.hitachivantara.com/guidelines/guide/00542d60-e1a7-4da7-9e5f-133c03191dbc/page/e1ce0b1f-5759-4c1a-9b0b-3982483807cf",
+      "steps": [
+        {
+          "position": 1,
+          "subject": "Why storage complexity is slowing AI initiatives",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3736&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM01-OUTBOUND-Data%20platform%20architectures%20and%20economics.jpg",
+          "cta": [
+            {
+              "label": "Five essentials for modern enterprise storage",
+              "url": "https://www.hitachivantara.com/en-us/pdfviewer/analyst-content/omdia-ebook-five-new-essentials-for-data-storage-platforms"
+            },
+            {
+              "label": "Omdia outlines the five essentials enterprises",
+              "url": "https://www.hitachivantara.com/en-us/pdfviewer/analyst-content/omdia-ebook-five-new-essentials-for-data-storage-platforms"
+            },
+            {
+              "label": "Get the Omdia eBook",
+              "url": "https://www.hitachivantara.com/en-us/pdfviewer/analyst-content/omdia-ebook-five-new-essentials-for-data-storage-platforms"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "subject": "Why VSP One stands out in primary storage for midsize IT",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3787&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM02-OUTBOUND-Mid_Data_platform_architectures_and_economics.jpg",
+          "cta": [
+            {
+              "label": "A safer storage decision starts here",
+              "url": "https://portal.gigaom.com/reprint/gigaom-radar-for-primary-storage-v6-hitachi-vantara"
+            },
+            {
+              "label": "GigaOm Radar for Primary Storage",
+              "url": "https://portal.gigaom.com/reprint/gigaom-radar-for-primary-storage-v6-hitachi-vantara"
+            },
+            {
+              "label": "See the report",
+              "url": "https://portal.gigaom.com/reprint/gigaom-radar-for-primary-storage-v6-hitachi-vantara"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "subject": "What eight nines availability really means for the business",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3742&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM03-OUTBOUND.jpg",
+          "cta": [
+            {
+              "label": "Modernize critical storage without starting over",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/analyst-content/451-research-pathfinder-report-modernizing-mission-critical-storage.pdf"
+            },
+            {
+              "label": "This white paper",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/white-paper/how-block-storage-delivers-eight-nines-availability.pdf"
+            },
+            {
+              "label": "Read the Paper",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/white-paper/how-block-storage-delivers-eight-nines-availability.pdf"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "subject": "What smarter data platforms do for cost and continuity",
+          "preview": "https://experience.adobe.com/#/@hitachi/so:611-JBK-771/marketo-engage/email/3790/overview/details",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM05-OUTBOUND-Mid_Data_platform_architectures_and_economics.jpg",
+          "cta": [
+            {
+              "label": "Lower risk. Lower overhead. Better outcomes.",
+              "url": "https://www.brighttalk.com/webcast/12821/667466"
+            },
+            {
+              "label": "CIO.com webinar",
+              "url": "https://www.brighttalk.com/webcast/12821/669777"
+            },
+            {
+              "label": "Watch now",
+              "url": "https://www.brighttalk.com/webcast/12821/669777"
+            }
+          ]
+        },
+        {
+          "position": 5,
+          "subject": "Is your infrastructure ready for AI?",
+          "preview": "https://experience.adobe.com/#/@hitachi/so:611-JBK-771/marketo-engage/email/4663/overview/details",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/Email%20Banner-1200x600%20(2).jpg",
+          "cta": [
+            {
+              "label": "What Modern Data Infrastructure Looks Like in the AI Era",
+              "url": "https://www.brighttalk.com/webcast/12821/675775"
+            },
+            {
+              "label": "Watch Webinar",
+              "url": "https://www.brighttalk.com/webcast/12821/675775"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "track-4",
+      "camp": "dmr",
+      "uc": "dpae",
+      "kind": "Use-case nurture",
+      "aud": [
+        "ent"
+      ],
+      "source": "https://brand.hitachivantara.com/guidelines/guide/00542d60-e1a7-4da7-9e5f-133c03191dbc/page/22f0aed8-642a-42fb-8a9f-f0758cd0355c",
+      "steps": [
+        {
+          "position": 1,
+          "subject": "Your data infrastructure is costing you more than your budget shows.",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3428&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM%201%20-%20Data%20platform%20architectures%20and%20economics%20-%20ENT%20-%20Variation%2001%20-%20Email%201200x600%20Button.jpg",
+          "cta": [
+            {
+              "label": "EM 1 - Data platform",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/analyst-content/rise-data-platform-hybrid-cloud.pdf"
+            },
+            {
+              "label": "MIT Technology Review",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/analyst-content/rise-data-platform-hybrid-cloud.pdf"
+            },
+            {
+              "label": "Read the report",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/analyst-content/rise-data-platform-hybrid-cloud.pdf"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "subject": "Your infrastructure spend is predictable. Is your storage?",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3430&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM%202%20-%20Data%20platform%20architectures%20and%20economics%20-%20ENT%20-%20Variation%2001%20-%20Email%201200x600%20Button.jpg",
+          "cta": [
+            {
+              "label": "EM 2 - Data platform",
+              "url": "https://www.hitachivantara.com/en-us/thank-you/gartner-magic-quadrant-for-infrastructure-platform-consumption-services"
+            },
+            {
+              "label": "2025 Gartner® Magic Quadrant™ for Infrastructure Platform Consumption Services",
+              "url": "https://www.hitachivantara.com/en-us/thank-you/gartner-magic-quadrant-for-infrastructure-platform-consumption-services"
+            },
+            {
+              "label": "Read the report",
+              "url": "https://www.hitachivantara.com/en-us/thank-you/gartner-magic-quadrant-for-infrastructure-platform-consumption-services"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "subject": "A bank migrated its data in 51 minutes. Zero downtime. Here’s how.",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3431&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM%203%20-%20Data%20platform%20architectures%20and%20economics%20-%20ENT%20-%20Variation%2001%20-%20Email%201200x600%20Button.jpg",
+          "cta": [
+            {
+              "label": "EM 3 - Data platform",
+              "url": "https://www.brighttalk.com/webcast/12821/653652"
+            },
+            {
+              "label": "Build Modern AI-Ready Infrastructure Without Starting Over",
+              "url": "https://www.brighttalk.com/webcast/12821/653652"
+            },
+            {
+              "label": "Watch Webinar",
+              "url": "https://www.brighttalk.com/webcast/12821/653652"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "subject": "3x faster. 3x more efficient. Zero downtime. This is what modernization looks like.",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3220&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM%204%20-%20Data%20platform%20architectures%20and%20economics%20-%20MID%20-%20Variation%2001%20-%20Email%201200x600%20Button.jpg",
+          "cta": [
+            {
+              "label": "EM 4 - Data platform",
+              "url": "https://www.hitachivantara.com/en-us/company/customer-stories/farmamondo-case-study"
+            },
+            {
+              "label": "Read the FarmaMondo case study →",
+              "url": "https://www.hitachivantara.com/en-us/company/customer-stories/farmamondo-case-study"
+            }
+          ]
+        },
+        {
+          "position": 5,
+          "subject": "Your data foundation needs to do more than store data.",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3437&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM%205%20-%20Data%20platform%20architectures%20and%20economics%20-%20ENT%20-%20Variation%2001%20-%20Email%201200x600%20Button.jpg",
+          "cta": [
+            {
+              "label": "EM 5 - Data platform",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/solution-profile/modernize-data-for-ai-era.pdf"
+            },
+            {
+              "label": "Data Modernization solution",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/solution-profile/modernize-data-for-ai-era.pdf"
+            },
+            {
+              "label": "Read the solution profile",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/solution-profile/modernize-data-for-ai-era.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "track-5",
+      "camp": "dmr",
+      "uc": "dpae",
+      "kind": "Use-case nurture",
+      "aud": [
+        "mid"
+      ],
+      "source": "https://brand.hitachivantara.com/guidelines/guide/00542d60-e1a7-4da7-9e5f-133c03191dbc/page/22f0aed8-642a-42fb-8a9f-f0758cd0355c",
+      "steps": [
+        {
+          "position": 1,
+          "subject": "80% of your IT budget is keeping the lights on. What about the other 20%?",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3214&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM%201%20-%20Data%20platform%20architectures%20and%20economics%20-%20MID%20-%20Variation%2001%20-%20Email%201200x600%20Button.jpg",
+          "cta": [
+            {
+              "label": "EM 1 - Data platform",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/analyst-content/dcig-top-5-midrange-hybrid-cloud-storage-solutions.pdf"
+            },
+            {
+              "label": "VSP One Block as a Top 5 solution",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/analyst-content/dcig-top-5-midrange-hybrid-cloud-storage-solutions.pdf"
+            },
+            {
+              "label": "Download the DCIG Top 5 Midrange Hybrid Cloud Storage Report →",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/analyst-content/dcig-top-5-midrange-hybrid-cloud-storage-solutions.pdf"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "subject": "Your storage has been underperforming. On purpose",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3216&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM%202%20-%20Data%20platform%20architectures%20and%20economics%20-%20MID%20-%20Variation%2001%20-%20Email%201200x600%20Button.jpg",
+          "cta": [
+            {
+              "label": "EM 2 - Data platform",
+              "url": "https://www.hitachivantara.com/en-us/pdf/ebook/buyers-guide-to-virtual-storage-platform-one-block.pdf"
+            },
+            {
+              "label": "Hitachi Vantara’s VSP One Block",
+              "url": "https://www.hitachivantara.com/en-us/pdf/ebook/buyers-guide-to-virtual-storage-platform-one-block.pdf"
+            },
+            {
+              "label": "Download the VSP One Block Buyer’s Guide →",
+              "url": "https://www.hitachivantara.com/en-us/pdf/ebook/buyers-guide-to-virtual-storage-platform-one-block.pdf"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "subject": "The 30% savings hiding in your storage sprawl.",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3218&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM%203%20-%20Data%20platform%20architectures%20and%20economics%20-%20MID%20-%20Variation%2001%20-%20Email%201200x600%20Button.jpg",
+          "cta": [
+            {
+              "label": "EM 3 - Data platform",
+              "url": "https://www.brighttalk.com/webcast/12821/667466"
+            },
+            {
+              "label": "Watch the webinar: Modernize IT with Hitachi VSP One Midrange Block Storage →",
+              "url": "https://www.brighttalk.com/webcast/12821/667466"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "subject": "3x faster. 3x more efficient. Zero downtime. This is what modernization looks like.",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3220&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM%204%20-%20Data%20platform%20architectures%20and%20economics%20-%20MID%20-%20Variation%2001%20-%20Email%201200x600%20Button.jpg",
+          "cta": [
+            {
+              "label": "EM 4 - Data platform",
+              "url": "https://www.hitachivantara.com/en-us/company/customer-stories/farmamondo-case-study"
+            },
+            {
+              "label": "Read the FarmaMondo case study →",
+              "url": "https://www.hitachivantara.com/en-us/company/customer-stories/farmamondo-case-study"
+            }
+          ]
+        },
+        {
+          "position": 5,
+          "subject": "Your data deserves a better foundation. Here’s how to build it.",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3222&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM%205%20-%20Data%20platform%20architectures%20and%20economics%20-%20MID%20-%20Variation%2001%20-%20Email%201200x600%20Button.jpg",
+          "cta": [
+            {
+              "label": "EM 5 - Data platform",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/solution-profile/modernize-data-for-ai-era.pdf"
+            },
+            {
+              "label": "Read the solution profile: Power Your AI Future on a Foundation of Trusted, Modernised Data →",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/solution-profile/modernize-data-for-ai-era.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "track-6",
+      "camp": "dmr",
+      "uc": "hcpo",
+      "kind": "Outbound",
+      "aud": [
+        "ent",
+        "mid"
+      ],
+      "source": "https://brand.hitachivantara.com/guidelines/guide/00542d60-e1a7-4da7-9e5f-133c03191dbc/page/008fb863-b322-42ea-9a15-c17de46341e4",
+      "steps": [
+        {
+          "position": 1,
+          "subject": "AI-ready hybrid cloud starts with simpler operations everywhere.",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3795&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM01-OUTBOUND-Hybrid_Cloud_Platform.jpg",
+          "cta": [
+            {
+              "label": "Scale hybrid operations without the drag",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/white-paper/shared-nothing-architecture-for-ai.pdf"
+            },
+            {
+              "label": "Shared-Nothing Architecture for AI",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/white-paper/shared-nothing-architecture-for-ai.pdf"
+            },
+            {
+              "label": "Read Now",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/white-paper/shared-nothing-architecture-for-ai.pdf"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "subject": "Hybrid cloud gets easier when spending flexes with demand.",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3796&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM02-OUTBOUND-Hybrid_Cloud-Platform.jpg",
+          "cta": [
+            {
+              "label": "More flexibility Less hybrid cloud friction.",
+              "url": "https://www.hitachivantara.com/en-us/pdfviewer/ebook/hitachi-everflex-success-stories-ebook"
+            },
+            {
+              "label": "Customer Story eBook",
+              "url": "https://www.hitachivantara.com/en-us/pdfviewer/ebook/hitachi-everflex-success-stories-ebook"
+            },
+            {
+              "label": "Read eBook",
+              "url": "https://www.hitachivantara.com/en-us/pdfviewer/ebook/hitachi-everflex-success-stories-ebook"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "subject": "Why DCIG ranked VSP One Block a Top 5 hybrid cloud solution.",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3797&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM03-OUTBOUND-Hybrid%20Cloud%20Platform.jpg",
+          "cta": [
+            {
+              "label": "One rulebook for every hybrid environment",
+              "url": "https://www.hitachivantara.com/en-us/pdfviewer/analyst-content/dcig-top-5-midrange-hybrid-cloud-vsp-one-block"
+            },
+            {
+              "label": "Hitachi Vantara VSP One Block",
+              "url": "https://www.hitachivantara.com/en-us/pdfviewer/analyst-content/dcig-top-5-midrange-hybrid-cloud-vsp-one-block"
+            },
+            {
+              "label": "Read Report",
+              "url": "https://www.hitachivantara.com/en-us/pdfviewer/analyst-content/dcig-top-5-midrange-hybrid-cloud-vsp-one-block"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "subject": "Enterprise apps expose every weakness in hybrid operations.",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3798&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM04-OUTBOUND-Hybrid_Cloud_Platform.jpg",
+          "cta": [
+            {
+              "label": "Turn application pressure into operational control",
+              "url": "https://www.hitachivantara.com/en-us/pdfviewer/ebook/enterprise-applications-ebook"
+            },
+            {
+              "label": "Customer Story eBook",
+              "url": "https://www.hitachivantara.com/en-us/pdfviewer/ebook/enterprise-applications-ebook"
+            },
+            {
+              "label": "Read eBook",
+              "url": "https://www.hitachivantara.com/en-us/pdfviewer/ebook/enterprise-applications-ebook"
+            }
+          ]
+        },
+        {
+          "position": 5,
+          "subject": "Why IT professionals rate Hitachi EverFlex 4.9 out of 5 stars.",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3799&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM05-OUTBOUND-Hybrid_Cloud_Platform.jpg",
+          "cta": [
+            {
+              "label": "Trusted service. Flexible hybrid cloud consumption",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/infographic/highest-rated-vendors-on-gartner-peer-insights.pdf"
+            },
+            {
+              "label": "See Infographic",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/infographic/highest-rated-vendors-on-gartner-peer-insights.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "track-7",
+      "camp": "dmr",
+      "uc": "hcpo",
+      "kind": "Use-case nurture",
+      "aud": [
+        "ent"
+      ],
+      "source": "https://brand.hitachivantara.com/guidelines/guide/00542d60-e1a7-4da7-9e5f-133c03191dbc/page/61f2a288-1e52-4cde-9bce-cdc15e8258b0",
+      "steps": [
+        {
+          "position": 1,
+          "subject": "Your hybrid cloud isn’t complex. Your operations are.",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3439&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM1%20-%20Hybrid%20Cloud%20Platform%20_%20Operations%20-%20ENT%20-%20Variation%2001%20-%20Email%201200x600%20-%20No%20Subtext.jpg",
+          "cta": [
+            {
+              "label": "MIT Technology Review",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/analyst-content/rise-data-platform-hybrid-cloud.pdf"
+            },
+            {
+              "label": "Read Now",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/analyst-content/rise-data-platform-hybrid-cloud.pdf"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "subject": "Your hybrid cloud platform choice will define your next decade.",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3441&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM2%20-%20Hybrid%20Cloud%20Platform%20_%20Operations%20-%20ENT%20-%20Variation%2001%20-%20Email%201200x600%20-%20No%20Subtext.jpg",
+          "cta": [
+            {
+              "label": "Hybrid Cloud Buyer's Guide",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/ebook/hybrid-cloud-buyers-guide.pdf"
+            },
+            {
+              "label": "Read Now",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/ebook/hybrid-cloud-buyers-guide.pdf"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "subject": "What breaks hybrid cloud operations at enterprise scale",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3443&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM3%20-%20Hybrid%20Cloud%20Platform%20_%20Operations%20-%20ENT%20-%20Variation%2001%20-%20Email%201200x600%20-%20No%20Subtext.jpg",
+          "cta": [
+            {
+              "label": "Why is software defined storage critical for unlocking the power of data?",
+              "url": "https://www.brighttalk.com/webcast/12821/636063"
+            },
+            {
+              "label": "Watch Now",
+              "url": "https://www.brighttalk.com/webcast/12821/636063"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "subject": "How one government agency standardized hybrid operations",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3444&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM4%20-%20Hybrid%20Cloud%20Platform%20_%20Operations%20-%20ENT%20-%20Variation%2001%20-%20Email%201200x600%20-%20No%20Subtext.jpg",
+          "cta": [
+            {
+              "label": "customer story",
+              "url": "https://www.hitachivantara.com/en-us/company/customer-stories/government-agency-case-study"
+            },
+            {
+              "label": "Read the customer story →",
+              "url": "https://www.hitachivantara.com/en-us/company/customer-stories/government-agency-case-study"
+            }
+          ]
+        },
+        {
+          "position": 5,
+          "subject": "Hybrid cloud modernization doesn’t require ripping everything out.",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3456&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM5%20-%20Hybrid%20Cloud%20Platform%20_%20Operations%20-%20ENT%20-%20Variation%2001%20-%20Email%201200x600%20-%20No%20Subtext.jpg",
+          "cta": [
+            {
+              "label": "Hybrid Cloud 2.0: Evolution & Modernization",
+              "url": "https://www.hitachivantara.com/en-us/pdf/white-paper/hybrid-cloud-evolution-modernization.pdf"
+            },
+            {
+              "label": "Download the white paper",
+              "url": "https://www.hitachivantara.com/en-us/pdf/white-paper/hybrid-cloud-evolution-modernization.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "track-8",
+      "camp": "dmr",
+      "uc": "hcpo",
+      "kind": "Use-case nurture",
+      "aud": [
+        "mid"
+      ],
+      "source": "https://brand.hitachivantara.com/guidelines/guide/00542d60-e1a7-4da7-9e5f-133c03191dbc/page/61f2a288-1e52-4cde-9bce-cdc15e8258b0",
+      "steps": [
+        {
+          "position": 1,
+          "subject": "Running hybrid cloud with a small team is hard enough",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3457&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM1%20-%20Hybrid%20Cloud%20Platform%20_%20Operations%20-MIDSIZE%20-%20Variation%2001%20-%20Email%201200x600%20-%20No%20Subtext.jpg",
+          "cta": [
+            {
+              "label": "Read Now",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/analyst-content/rise-data-platform-hybrid-cloud.pdf"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "subject": "Avoid hybrid platform decisions you’ll regret later",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3458&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM2%20-%20Hybrid%20Cloud%20Platform%20_%20Operations%20-MIDSIZE%20-%20Variation%2001%20-%20Email%201200x600%20-%20No%20Subtext.jpg",
+          "cta": [
+            {
+              "label": "Read Now",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/ebook/hybrid-cloud-buyers-guide.pdf"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "subject": "Why hybrid cloud becomes harder as you grow",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3466&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM3%20-%20Hybrid%20Cloud%20Platform%20_%20Operations%20-MIDSIZE%20-%20Variation%2001%20-%20Email%201200x600%20-%20No%20Subtext.jpg",
+          "cta": [
+            {
+              "label": "Watch Webinar",
+              "url": "https://www.brighttalk.com/webcast/12821/636063"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "subject": "How one organisation simplified hybrid operations",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3467&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM4%20-%20Hybrid%20Cloud%20Platform%20_%20Operations%20-MIDSIZE%20-%20Variation%2001%20-%20Email%201200x600%20-%20No%20Subtext.jpg",
+          "cta": [
+            {
+              "label": "Read the customer story →",
+              "url": "https://www.hitachivantara.com/en-us/company/customer-stories/government-agency-case-study"
+            }
+          ]
+        },
+        {
+          "position": 5,
+          "subject": "Modernizing hybrid cloud doesn’t have to be disruptive",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3468&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM5%20-%20Hybrid%20Cloud%20Platform%20_%20Operations%20-MIDSIZE%20-%20Variation%2001%20-%20Email%201200x600%20-%20No%20Subtext.jpg",
+          "cta": [
+            {
+              "label": "Download the white paper",
+              "url": "https://www.hitachivantara.com/en-us/pdf/white-paper/hybrid-cloud-evolution-modernization.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "track-9",
+      "camp": "dmr",
+      "uc": "crmr",
+      "kind": "Outbound",
+      "aud": [
+        "ent",
+        "mid"
+      ],
+      "source": "https://brand.hitachivantara.com/guidelines/guide/00542d60-e1a7-4da7-9e5f-133c03191dbc/page/e5dcf9d5-8b2a-4907-86cf-6a7658fc8e08",
+      "steps": [
+        {
+          "position": 1,
+          "subject": "Could you prove recovery before your next board review?",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3771&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM01%20-%20OUTBOUND%20-%20Cyber%20Risk%20Mitigation%20_%20Recovery%20-%20Variation%2001%20-%20Email%201200x600%20Button.png",
+          "cta": [
+            {
+              "label": "Cyber Resilience for Dummies",
+              "url": "https://www.hitachivantara.com/en-us/pdfviewer/ebook/cyber-resilience-for-dummies"
+            },
+            {
+              "label": "Read the Ebook",
+              "url": "https://www.hitachivantara.com/en-us/pdfviewer/ebook/cyber-resilience-for-dummies"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "subject": "Buying cyber resilience? Start with the recovery architecture",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3772&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM02%20-%20OUTBOUND%20-%20Cyber%20Risk%20Mitigation%20_%20Recovery%20-%20Variation%2001%20-%20Email%201200x600%20Button.png",
+          "cta": [
+            {
+              "label": "Buyer’s Guide for Cyber-Resilient Data Infrastructure",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/ebook/cyber-resilient-data-infrastructure-buyers-guide.pdf"
+            },
+            {
+              "label": "Get the guide",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/ebook/cyber-resilient-data-infrastructure-buyers-guide.pdf"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "subject": "Backup is not recovery. See what validated recovery needs.",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3773&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM03%20-%20OUTBOUND%20-%20Cyber%20Risk%20Mitigation%20_%20Recovery%20-%20Variation%2001%20-%20Email%201200x600%20Button.png",
+          "cta": [
+            {
+              "label": "Resilient by Design",
+              "url": "https://www.brighttalk.com/webcast/12821/669090"
+            },
+            {
+              "label": "Watch now",
+              "url": "https://www.brighttalk.com/webcast/12821/669090"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "subject": "Cyber threats evolved. Has your recovery strategy kept pace?",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3774&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM04%20-%20OUTBOUND%20-%20Cyber%20Risk%20Mitigation%20_%20Recovery%20-%20Variation%2001%20-%20Email%201200x600%20Button.png",
+          "cta": [
+            {
+              "label": "CIO.com webinar: “From Reactive to Resilient",
+              "url": "https://www.brighttalk.com/webcast/12821/641032"
+            },
+            {
+              "label": "Watch webinar",
+              "url": "https://www.brighttalk.com/webcast/12821/641032"
+            }
+          ]
+        },
+        {
+          "position": 5,
+          "subject": "Quantum threats are advancing. Is your encryption strategy ready?",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3775&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM05%20-%20OUTBOUND%20-%20Cyber%20Risk%20Mitigation%20_%20Recovery%20-%20Variation%2001%20-%20Email%201200x600%20Button.png",
+          "cta": [
+            {
+              "label": "Dark Reading webinar",
+              "url": "https://www.brighttalk.com/webcast/12821/663901"
+            },
+            {
+              "label": "Watch now",
+              "url": "https://www.brighttalk.com/webcast/12821/663901"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "track-10",
+      "camp": "dmr",
+      "uc": "crmr",
+      "kind": "Use-case nurture",
+      "aud": [
+        "ent"
+      ],
+      "source": "https://brand.hitachivantara.com/guidelines/guide/00542d60-e1a7-4da7-9e5f-133c03191dbc/page/d34850a0-ec38-47c9-b05f-ec92800293b1",
+      "steps": [
+        {
+          "position": 1,
+          "subject": "Your board wants recovery proof. Do you have it?",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3469&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM1%20-%20Cyber%20Risk%20Mitigation%20_%20Recovery%20-%20ENT%20-%20Variation%2001%20-%20Email%201200x600%20Button.jpg",
+          "cta": [
+            {
+              "label": "MIT Technology Review Insights report",
+              "url": "https://www.hitachivantara.com/en-us/pdfviewer/analyst-content/adapting-to-new-threats-with-proactive-risk-management"
+            },
+            {
+              "label": "Download the MIT Tech Review",
+              "url": "https://www.hitachivantara.com/en-us/pdfviewer/analyst-content/adapting-to-new-threats-with-proactive-risk-management"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "subject": "Your resilience strategy has a gap. (It’s your backups)",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3470&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM2%20-%20Cyber%20Risk%20Mitigation%20_%20Recovery%20-%20ENT%20-%20Variation%2001%20-%20Email%201200x600%20Button.jpg",
+          "cta": [
+            {
+              "label": "Data Protection as a Service (DPaaS)",
+              "url": "https://www.hitachivantara.com/en-us/pdfviewer/ebook/protect-smarter-recover-faster-your-guide-to-data-protection-as-a-service"
+            },
+            {
+              "label": "Download the DPaaS Guide: Protect Smarter, Recover Faster →",
+              "url": "https://www.hitachivantara.com/en-us/pdfviewer/ebook/protect-smarter-recover-faster-your-guide-to-data-protection-as-a-service"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "subject": "Resilience at the source. Data.",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3471&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM3%20-%20Cyber%20Risk%20Mitigation%20_%20Recovery%20-%20ENT%20-%20Variation%2001%20-%20Email%201200x600%20Button.jpg",
+          "cta": [
+            {
+              "label": "Cyberattacks: Is Predictable Business Continuity Possible?",
+              "url": "https://www.brighttalk.com/webcast/12821/641032"
+            },
+            {
+              "label": "Watch the webinar",
+              "url": "https://www.brighttalk.com/webcast/12821/641032"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "subject": "From unknown cyber recovery time to one hour RTO",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3472&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM4%20-%20Cyber%20Risk%20Mitigation%20_%20Recovery%20-%20ENT%20-%20Variation%2001%20-%20Email%201200x600%20Button.jpg",
+          "cta": [
+            {
+              "label": "Read case study",
+              "url": "https://www.hitachivantara.com/en-us/company/customer-stories/large-utility-company-case-study"
+            }
+          ]
+        },
+        {
+          "position": 5,
+          "subject": "Consolidate. Automate. Recover. Repeat.",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3473&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM5%20-%20Cyber%20Risk%20Mitigation%20_%20Recovery%20-%20ENT%20-%20Variation%2001%20-%20Email%201200x600%20Button.jpg",
+          "cta": [
+            {
+              "label": "Hitachi Vantara’s Cyber Resilience solution",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/solution-profile/cyber-resilience-solution-profile.pdf"
+            },
+            {
+              "label": "Read Solution Profile",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/solution-profile/cyber-resilience-solution-profile.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "track-11",
+      "camp": "dmr",
+      "uc": "crmr",
+      "kind": "Use-case nurture",
+      "aud": [
+        "mid"
+      ],
+      "source": "https://brand.hitachivantara.com/guidelines/guide/00542d60-e1a7-4da7-9e5f-133c03191dbc/page/d34850a0-ec38-47c9-b05f-ec92800293b1",
+      "steps": [
+        {
+          "position": 1,
+          "subject": "Your business is growing — but so are your cyber risks.",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3474&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM1%20-%20Cyber%20Risk%20Mitigation%20_%20Recovery%20-%20MIDSIZE%20-%20Variation%2001%20-%20Email%201200x600%20Button.jpg",
+          "cta": [
+            {
+              "label": "MIT Technology Review Insights report",
+              "url": "https://www.hitachivantara.com/en-us/pdfviewer/analyst-content/adapting-to-new-threats-with-proactive-risk-management"
+            },
+            {
+              "label": "Read Now",
+              "url": "https://www.hitachivantara.com/en-us/pdfviewer/analyst-content/adapting-to-new-threats-with-proactive-risk-management"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "subject": "Your resilience strategy has a gap. (It’s your backups)",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3475&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM2%20-%20Cyber%20Risk%20Mitigation%20_%20Recovery%20-%20MID%20-%20Variation%2001%20-%20Email%201200x600%20Button.jpg",
+          "cta": [
+            {
+              "label": "Data Protection as a Service (DPaaS)",
+              "url": "https://www.hitachivantara.com/en-us/pdfviewer/ebook/protect-smarter-recover-faster-your-guide-to-data-protection-as-a-service"
+            },
+            {
+              "label": "Read Now",
+              "url": "https://www.hitachivantara.com/en-us/pdfviewer/ebook/protect-smarter-recover-faster-your-guide-to-data-protection-as-a-service"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "subject": "Resilience at the source. Data.",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3476&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM3%20-%20Cyber%20Risk%20Mitigation%20_%20Recovery%20-%20MIDSIZE%20-%20Variation%2001%20-%20Email%201200x600%20Button.jpg",
+          "cta": [
+            {
+              "label": "Watch the webinar",
+              "url": "https://www.brighttalk.com/webcast/12821/641032"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "subject": "We can now recover our production systems around 80% faster.",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3477&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM4%20-%20Cyber%20Risk%20Mitigation%20_%20Recovery%20-%20MIDSIZE%20-%20Variation%2001%20-%20Email%201200x600%20Button.jpg",
+          "cta": [
+            {
+              "label": "Read the University of Kent case study →",
+              "url": "https://www.hitachivantara.com/en-us/company/customer-stories/university-of-kent-customer-story"
+            }
+          ]
+        },
+        {
+          "position": 5,
+          "subject": "Consolidate. Automate. Recover. Repeat.",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3479&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM5%20-%20Cyber%20Risk%20Mitigation%20_%20Recovery%20-%20MIDSIZE%20-%20Variation%2001%20-%20Email%201200x600%20Button.jpg",
+          "cta": [
+            {
+              "label": "Read the Cyber Resilience Solution Profile →",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/solution-profile/cyber-resilience-solution-profile.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "track-12",
+      "camp": "adf",
+      "uc": "dra",
+      "kind": "Outbound",
+      "aud": [
+        "ent"
+      ],
+      "source": "https://brand.hitachivantara.com/guidelines/guide/207608cc-f422-4ffc-93b5-773dcdece4fb/page/7a2ed2c6-3b66-4ad4-ac47-e300d6d10135",
+      "steps": [
+        {
+          "position": 1,
+          "subject": "Your AI strategy is only as strong as your data foundation",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3764&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM01%20-%20OUTBOUND%20Data%20Readiness%20and%20Activation%20for%20AI%20-%20Variation%2001%20-%20Email%201200x600%20Button.png",
+          "cta": [
+            {
+              "label": "A modern data lakehouse",
+              "url": "https://www.hitachivantara.com/en-us/pdfviewer/ebook/from-data-chaos-to-ai-clarity-data-readiness-modern-lakehouse"
+            },
+            {
+              "label": "Read the eBook",
+              "url": "https://www.hitachivantara.com/en-us/pdfviewer/ebook/from-data-chaos-to-ai-clarity-data-readiness-modern-lakehouse"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "subject": "For the 2nd year, GigaOm names Hitachi a Leader and Fast Mover",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3767&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM02%20-%20OUTBOUND%20-%20Data%20Readiness%20and%20Activation%20for%20AI%20-%20Variation%2001%20-%20Email%201200x600%20Button.png",
+          "cta": [
+            {
+              "label": "GigaOm Radar for Object Storage",
+              "url": "https://www.hitachivantara.com/en-us/pdfviewer/ebook/gigaom-radar-for-object-storage"
+            },
+            {
+              "label": "Read the report",
+              "url": "https://www.hitachivantara.com/en-us/pdfviewer/ebook/gigaom-radar-for-object-storage"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "subject": "Is your object storage ready to become your AI foundation?",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3770&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM03%20-%20OUTBOUND%20-%20Data%20Readiness%20and%20Activation%20for%20AI%20-%20Variation%2001%20-%20Email%201200x600%20Button.png",
+          "cta": [
+            {
+              "label": "Is Object Storage the New AI Foundation? (Spoiler: Yes.)",
+              "url": "https://www.brighttalk.com/webcast/12821/665302"
+            },
+            {
+              "label": "Watch Now",
+              "url": "https://www.brighttalk.com/webcast/12821/665302"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "track-13",
+      "camp": "adf",
+      "uc": "dra",
+      "kind": "Use-case nurture",
+      "aud": [
+        "ent"
+      ],
+      "source": "https://brand.hitachivantara.com/guidelines/guide/207608cc-f422-4ffc-93b5-773dcdece4fb/page/884ea687-f324-497d-8ee3-107dcb9424cd",
+      "steps": [
+        {
+          "position": 1,
+          "subject": "Your AI’s biggest bottleneck isn’t compute. It’s data.",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3481&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM1%20-%20Data%20Readiness%20and%20Activation%20for%20AI%20-%20Variation%2001%20-%20Email%201200x600%20Button.jpg",
+          "cta": [
+            {
+              "label": "Hitachi Vantara’s Data Lakehouse",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/datasheet/data-lakehouse-top-10-reasons-why.pdf"
+            },
+            {
+              "label": "Download the datasheet",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/datasheet/data-lakehouse-top-10-reasons-why.pdf"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "subject": "Say goodbye to rebuilding another pipeline.",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3482&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM2%20-%20Data%20Readiness%20and%20Activation%20for%20AI%20-%20Variation%2001%20-%20Email%201200x600%20Button.jpg",
+          "cta": [
+            {
+              "label": "2026 GigaOm Radar for Unstructured Data Management",
+              "url": "https://www.hitachivantara.com/en-us/pdfviewer/analyst-content/gigaom-unstructured-data-management-2026"
+            },
+            {
+              "label": "Read the Report →",
+              "url": "https://www.hitachivantara.com/en-us/pdfviewer/analyst-content/gigaom-unstructured-data-management-2026"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "subject": "AI at scale. Data under your roof.",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3483&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM3%20-%20Data%20Readiness%20and%20Activation%20for%20AI%20-%20Variation%2001%20-%20Email%201200x600%20Button.jpg",
+          "cta": [
+            {
+              "label": "Modernise Your Data Lakehouse with Object Storage — Trends, Tech, and the Road Ahead",
+              "url": "https://www.brighttalk.com/webcast/12821/647941"
+            },
+            {
+              "label": "Watch the Webinar",
+              "url": "https://www.brighttalk.com/webcast/12821/647941"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "subject": "Congrats on the AI pilot. Now it’s time to scale.",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3484&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM4%20-%20Data%20Readiness%20and%20Activation%20for%20AI%20-%20Variation%2001%20-%20Email%201200x600%20Button.jpg",
+          "cta": [
+            {
+              "label": "Hitachi Vantara’s Data Lakehouse",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/solution-profile/data-lakehouse-powering-trusted-ai-analytics-at-scale.pdf"
+            },
+            {
+              "label": "Read Now",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/solution-profile/data-lakehouse-powering-trusted-ai-analytics-at-scale.pdf"
+            }
+          ]
+        },
+        {
+          "position": 5,
+          "subject": "Your object storage should be doing more than storing.",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3485&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM5%20-%20Data%20Readiness%20and%20Activation%20for%20AI%20-%20Variation%2001%20-%20Email%201200x600%20Button.jpg",
+          "cta": [
+            {
+              "label": "Hitachi Vantara’s VSP One Object",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/datasheet/vsp-one-object.pdf"
+            },
+            {
+              "label": "Read Now",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/datasheet/vsp-one-object.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "track-14",
+      "camp": "adf",
+      "uc": "hpai",
+      "kind": "Outbound",
+      "aud": [
+        "ent"
+      ],
+      "source": "https://brand.hitachivantara.com/guidelines/guide/207608cc-f422-4ffc-93b5-773dcdece4fb/page/f6abdf2a-57f0-441b-a758-be27074d3e7f",
+      "steps": [
+        {
+          "position": 1,
+          "subject": "Your AI roadmap starts with the right data foundation",
+          "preview": "https://experience.adobe.com/#/@hitachi/so:611-JBK-771/marketo-engage/email/3751",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM01%20-%20OUTBOUND%20-%20High%20performance%20AI-ready%20infrastructure%20-%20Variation%2001%20-%20Email%201200x600.png",
+          "cta": [
+            {
+              "label": "Five essentials for modern enterprise storage",
+              "url": "https://www.hitachivantara.com/en-us/pdfviewer/ebook/thrive-in-ai-driven-future-eBook"
+            },
+            {
+              "label": "Thrive in an AI-driven Future",
+              "url": "https://www.hitachivantara.com/en-us/pdfviewer/ebook/thrive-in-ai-driven-future-eBook"
+            },
+            {
+              "label": "Read the Ebook",
+              "url": "https://www.hitachivantara.com/en-us/pdfviewer/ebook/thrive-in-ai-driven-future-eBook"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "subject": "Most AI projects stall at the data layer. Here’s why.",
+          "preview": "https://experience.adobe.com/#/@hitachi/so:611-JBK-771/marketo-engage/email/3752/overview/details",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM02%20-%20OUTBOUND%20-%20High%20performance%20AI-ready%20infrastructure%20-%20Variation%2001%20-%20Email%201200x600.png",
+          "cta": [
+            {
+              "label": "Five essentials for modern enterprise storage",
+              "url": "https://www.hitachivantara.com/en-us/pdfviewer/analyst-content/ai-based-data-analytics-enable-business-insight"
+            },
+            {
+              "label": "MIT Technology Review",
+              "url": "https://www.hitachivantara.com/en-us/pdfviewer/analyst-content/ai-based-data-analytics-enable-business-insight"
+            },
+            {
+              "label": "Read the Ebook",
+              "url": "https://www.hitachivantara.com/en-us/pdfviewer/analyst-content/ai-based-data-analytics-enable-business-insight"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "subject": "Your AI pilot proved the idea. Can your infrastructure scale?",
+          "preview": "https://experience.adobe.com/#/@hitachi/so:611-JBK-771/marketo-engage/email/3754/overview/details",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM03%20-%20OUTBOUND%20-%20High%20performance%20AI-ready%20infrastructure%20-%20Variation%2001%20-%20Email%201200x600.png",
+          "cta": [
+            {
+              "label": "Five essentials for modern enterprise storage",
+              "url": "https://www.brighttalk.com/webcast/12821/669778"
+            },
+            {
+              "label": "AI Success Starts with the Right Data Foundation - How to Improve AI Outcomes and Reduce Failure Rates",
+              "url": "https://www.brighttalk.com/webcast/12821/669778"
+            },
+            {
+              "label": "Watch now",
+              "url": "https://www.brighttalk.com/webcast/12821/669778"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "subject": "How to accelerate AI outcomes without increasing risk",
+          "preview": "https://experience.adobe.com/#/@hitachi/so:611-JBK-771/marketo-engage/email/3763/overview/details",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM05%20-%20OUTBOUND%20-%20High%20performance%20AI-ready%20infrastructure%20-%20Variation%2001%20-%20Email%201200x600.png",
+          "cta": [
+            {
+              "label": "Five essentials for modern enterprise storage",
+              "url": "https://www.hitachivantara.com/en-us/pdfviewer/ebook/accelerate-your-ai-success"
+            },
+            {
+              "label": "AI Use Case and Accelerated ROI Guide",
+              "url": "https://www.hitachivantara.com/en-us/pdfviewer/ebook/accelerate-your-ai-success"
+            },
+            {
+              "label": "Get the guide",
+              "url": "https://www.hitachivantara.com/en-us/pdfviewer/ebook/accelerate-your-ai-success"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "track-15",
+      "camp": "adf",
+      "uc": "hpai",
+      "kind": "Use-case nurture",
+      "aud": [
+        "ent"
+      ],
+      "source": "https://brand.hitachivantara.com/guidelines/guide/207608cc-f422-4ffc-93b5-773dcdece4fb/page/39b2801b-a475-4736-8adc-eff5a1ccf488",
+      "steps": [
+        {
+          "position": 1,
+          "subject": "Why enterprise AI needs storage built for speed—and recovery",
+          "preview": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3757&isPreview",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM04%20-%20OUTBOUND%20-%20High%20performance%20AI-ready%20infrastructure%20-%20Variation%2001%20-%20Email%201200x600.jpg",
+          "cta": [
+            {
+              "label": "Five essentials for modern enterprise storage",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/analyst-content/iq-increases-ai-storage-momentum-adds-ai-recovery-capabilities.pdf"
+            },
+            {
+              "label": "451 Research Market Insight Report",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/analyst-content/iq-increases-ai-storage-momentum-adds-ai-recovery-capabilities.pdf"
+            },
+            {
+              "label": "Get the report",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/analyst-content/iq-increases-ai-storage-momentum-adds-ai-recovery-capabilities.pdf"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "subject": "Say goodbye to rebuilding another pipeline.",
+          "preview": "https://experience.adobe.com/#/@hitachi/so:611-JBK-771/marketo-engage/email/3196/overview/details",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM02%20-%20NURTURE%20-%20High%20performance%20AI-ready%20infrastructure%20-%20Variation%2001%20-%20Email%201200x600.jpg",
+          "cta": [
+            {
+              "label": "Hitachi's AI Data Hub as a Service",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/ebook/inject-agility-into-your-infrastructure.pdf"
+            },
+            {
+              "label": "Read the full guide",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/ebook/inject-agility-into-your-infrastructure.pdf"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "subject": "AI at scale. Data under your roof.",
+          "preview": "https://experience.adobe.com/#/@hitachi/so:611-JBK-771/marketo-engage/email/3197/overview/details",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM03%20-%20NURTURE%20-%20High%20performance%20AI-ready%20infrastructure%20-%20Variation%2001%20-%20Email%201200x600.jpg",
+          "cta": [
+            {
+              "label": "Master the Art of AI Implementation",
+              "url": "https://www.brighttalk.com/webcast/12821/645010"
+            },
+            {
+              "label": "Watch now",
+              "url": "https://www.brighttalk.com/webcast/12821/645010"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "subject": "Congrats on the AI pilot. Now it's time to scale.",
+          "preview": "https://experience.adobe.com/#/@hitachi/so:611-JBK-771/marketo-engage/email/3198/overview/details",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM04%20-%20NURTURE%20-%20High%20performance%20AI-ready%20infrastructure%20-%20Variation%2001%20-%20Email%201200x600.jpg",
+          "cta": [
+            {
+              "label": "Hitachi iQ",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/solution-profile/iq-ai-solution-suite-tailored-industry-needs-ideal-organizations-investing-in-ai-ml-workloads.pdf"
+            },
+            {
+              "label": "Explore our solution",
+              "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/solution-profile/iq-ai-solution-suite-tailored-industry-needs-ideal-organizations-investing-in-ai-ml-workloads.pdf"
+            }
+          ]
+        },
+        {
+          "position": 5,
+          "subject": "We build what your AI runs on.",
+          "preview": "https://experience.adobe.com/#/@hitachi/so:611-JBK-771/marketo-engage/email/3199/overview/details",
+          "banner": "https://go.hitachivantara.com/rs/611-JBK-771/images/EM05%20-%20NURTURE%20-%20High%20performance%20AI-ready%20infrastructure%20-%20Variation%2001%20-%20Email%201200x600.jpg",
+          "cta": [
+            {
+              "label": "Talk to the Hitachi iQ team today",
+              "url": "https://www.hitachivantara.com/en-us/company/contact-sales"
+            },
+            {
+              "label": "Start your AI discovery today",
+              "url": "https://www.hitachivantara.com/en-us/company/contact-sales"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
