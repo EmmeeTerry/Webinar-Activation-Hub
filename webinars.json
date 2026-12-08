@@ -1,5 +1,5 @@
 {
-  "lastRefreshed": "2026-12-07T10:51:24.500441+00:00",
+  "lastRefreshed": "2026-12-08T01:04:02.916105+00:00",
   "webinars": [
     {
       "id": "the-economics-of-modern-storage-infrastructure-lower-risk-faster-ai-value-better-roi",
@@ -45,7 +45,7 @@
           "type": "Analyst Report",
           "campaign": "Data Modernization & Resilience",
           "useCase": "Data Platform Architectures & Economics",
-          "url": "451 Research - VSP 360 AIOps",
+          "url": "451 Research by S&P Global: Storage Pain Points Drive the Need for AIOps-Powered Management",
           "score": 6
         },
         {
@@ -305,7 +305,7 @@
           "type": "Analyst Report",
           "campaign": "Data Modernization & Resilience",
           "useCase": "Data Platform Architectures & Economics",
-          "url": "451 Research - VSP 360 AIOps",
+          "url": "451 Research by S&P Global: Storage Pain Points Drive the Need for AIOps-Powered Management",
           "score": 6
         },
         {
@@ -370,7 +370,7 @@
           "type": "Analyst Report",
           "campaign": "Data Modernization & Resilience",
           "useCase": "Data Platform Architectures & Economics",
-          "url": "451 Research - VSP 360 AIOps",
+          "url": "451 Research by S&P Global: Storage Pain Points Drive the Need for AIOps-Powered Management",
           "score": 6
         },
         {
@@ -565,7 +565,7 @@
           "type": "Analyst Report",
           "campaign": "Data Modernization & Resilience",
           "useCase": "Data Platform Architectures & Economics",
-          "url": "451 Research - VSP 360 AIOps",
+          "url": "451 Research by S&P Global: Storage Pain Points Drive the Need for AIOps-Powered Management",
           "score": 6
         },
         {
@@ -695,7 +695,7 @@
           "type": "Analyst Report",
           "campaign": "Data Modernization & Resilience",
           "useCase": "Data Platform Architectures & Economics",
-          "url": "451 Research - VSP 360 AIOps",
+          "url": "451 Research by S&P Global: Storage Pain Points Drive the Need for AIOps-Powered Management",
           "score": 3
         },
         {
@@ -847,26 +847,26 @@
       ]
     },
     {
-      "id": "influencer-fireside-chat",
-      "title": "Influencer Fireside chat",
-      "date": "2026-12-03",
-      "dateDisplay": "Dec 03, 2026",
-      "status": "Planned",
+      "id": "avoiding-technology-cul-de-sacs-building-an-adaptable-foundation-for-ai",
+      "title": "Avoiding Technology Cul-de-Sacs: Building an Adaptable Foundation for AI",
+      "date": "2026-11-27",
+      "dateDisplay": "Nov 27, 2026",
+      "status": "On Demand",
       "campaign": "Data Modernization & Resilience",
       "useCase": "Data Platform Architectures & Economics",
-      "audience": "",
+      "audience": "Enterprise, Midmarket",
       "region": "AMER",
       "owner": "Sakina Peshawarwala",
       "quarter": "Q3",
       "partnerReady": false,
-      "activationStatus": "Not Started",
-      "readiness": "Planning",
-      "whyUse": "Use this for enterprise conversations around data platform architectures & economics.",
-      "abstract": "",
+      "activationStatus": "Partial",
+      "readiness": "Partially ready",
+      "whyUse": "Use this for enterprise, midmarket conversations around data platform architectures & economics.",
+      "abstract": "The discussion focuses on six areas: AI infrastructure planning, avoiding technology cul-de-sacs, architecting for flexibility, making information accessible across mainframe/open-systems/cloud environments, adapting to changing workloads, and practical questions to consider before major infrastructure investments.",
       "webinarImage": null,
       "marketoOutboundImage": null,
       "links": {
-        "watch": null,
+        "watch": "https://www.brighttalk.com/webcast/12821/680636",
         "marketingEmail": null,
         "salesEmail": null,
         "sdrEmail": null,
@@ -890,7 +890,7 @@
           "type": "Analyst Report",
           "campaign": "Data Modernization & Resilience",
           "useCase": "Data Platform Architectures & Economics",
-          "url": "451 Research - VSP 360 AIOps",
+          "url": "451 Research by S&P Global: Storage Pain Points Drive the Need for AIOps-Powered Management",
           "score": 6
         },
         {
@@ -977,71 +977,6 @@
       ]
     },
     {
-      "id": "data-resilience-attack-ready-ai-ready",
-      "title": "Data Resilience: Attack-Ready. AI-Ready.",
-      "date": "2026-12-10",
-      "dateDisplay": "Dec 10, 2026",
-      "status": "Planned",
-      "campaign": "AI Data Foundation",
-      "useCase": "Cyber Risk Mitigation & Recovery",
-      "audience": "Enterprise, Midmarket",
-      "region": "Global",
-      "owner": "Macey Jones, Stephanie Thompson",
-      "quarter": "Q3",
-      "partnerReady": true,
-      "activationStatus": "Not Started",
-      "readiness": "Planning",
-      "whyUse": "Use this for enterprise, midmarket conversations around cyber risk mitigation & recovery.",
-      "abstract": "The data you recover after an attack and the data your AI depends on are the same data. Can you prove it can be trusted?\n\nEnterprise data is under pressure from two directions. Cyberattacks are moving faster, making recovery to a known-clean state as critical as prevention. At the same time, AI is consuming more enterprise data, increasing the need for strong governance, integrity and trust.\n\nDifferent challenges. Same fundamental question: Can you trust your data when it matters most?\n\nJoin Hitachi Vantara, Index Engines and VM2020 Solutions to explore how a common approach to Integrated Data Resilience can help organisations:\n\n- Recover complete business services to a point they can prove is clean\n- Demonstrate recovery readiness and resilience with confidence\n- Understand and govern the data AI systems depend on\n- Build a trusted data foundation for both cyber resilience and AI\n\nWalk away with a practical view of the architecture, the measures that matter beyond RPO and RTO, and the questions to ask of your own environment.",
-      "webinarImage": null,
-      "marketoOutboundImage": null,
-      "links": {
-        "watch": null,
-        "marketingEmail": null,
-        "salesEmail": null,
-        "sdrEmail": null,
-        "paidSocial": null,
-        "social": null,
-        "attendance": null,
-        "partnerCampaign": null
-      },
-      "sourceRow": 16,
-      "relatedResources": [
-        {
-          "title": "Data Resilience: Attack-Ready. AI-Ready. | Webinar",
-          "type": "Webinar",
-          "campaign": "AI Data Foundation",
-          "useCase": "Cyber Risk Mitigation & Recovery",
-          "url": "Data Resilience: Attack-Ready. AI-Ready.",
-          "score": 6
-        },
-        {
-          "title": "HV / IDC / Equinix Sovereign Cyber Resilience Launch Webinar | Webinar",
-          "type": "Webinar",
-          "campaign": "AI Data Foundation",
-          "useCase": "Cyber Risk Mitigation & Recovery",
-          "url": "HV / IDC / Equinix Sovereign Cyber Resilience Launch Webinar",
-          "score": 6
-        },
-        {
-          "title": "The Threats We See. The Risks We Don\u2019t. | Blog",
-          "type": "Blog",
-          "campaign": "AI Data Foundation",
-          "useCase": "Cyber Risk Mitigation & Recovery",
-          "url": "https://www.hitachivantara.com/en-us/blog/threats-we-see-risks-we-dont",
-          "score": 6
-        },
-        {
-          "title": "VSP One Object: Cohasset Compliance Assessment Paper | Analyst Report",
-          "type": "Analyst Report",
-          "campaign": "AI Data Foundation",
-          "useCase": "Cyber Risk Mitigation & Recovery",
-          "url": "VSP One Object: Cohasset Compliance Assessment Paper",
-          "score": 6
-        }
-      ]
-    },
-    {
       "id": "from-ai-pilots-to-production-why-your-storage-strategy-matters",
       "title": "From AI Pilots to Production: Why Your Storage Strategy Matters",
       "date": "2027-01-21",
@@ -1070,7 +1005,7 @@
         "attendance": null,
         "partnerCampaign": null
       },
-      "sourceRow": 17,
+      "sourceRow": 16,
       "relatedResources": [
         {
           "title": "10 Reasons to Buy, Build, or Borrow AI Implementation | eBook",
@@ -1135,7 +1070,7 @@
         "attendance": null,
         "partnerCampaign": null
       },
-      "sourceRow": 18,
+      "sourceRow": 17,
       "relatedResources": [
         {
           "title": "Data Resilience: Attack-Ready. AI-Ready. | Webinar",
@@ -1200,7 +1135,7 @@
         "attendance": null,
         "partnerCampaign": null
       },
-      "sourceRow": 19,
+      "sourceRow": 18,
       "relatedResources": [
         {
           "title": "2026 Magic Quadrant for Infrastructure Platform Consumption Services | Analyst Report",
@@ -1215,7 +1150,7 @@
           "type": "Analyst Report",
           "campaign": "Data Modernization & Resilience",
           "useCase": "Data Platform Architectures & Economics",
-          "url": "451 Research - VSP 360 AIOps",
+          "url": "451 Research by S&P Global: Storage Pain Points Drive the Need for AIOps-Powered Management",
           "score": 6
         },
         {
@@ -1265,7 +1200,7 @@
         "attendance": null,
         "partnerCampaign": null
       },
-      "sourceRow": 20,
+      "sourceRow": 19,
       "relatedResources": [
         {
           "title": "2026 Magic Quadrant for Infrastructure Platform Consumption Services | Analyst Report",
@@ -1280,7 +1215,7 @@
           "type": "Analyst Report",
           "campaign": "Data Modernization & Resilience",
           "useCase": "Data Platform Architectures & Economics",
-          "url": "451 Research - VSP 360 AIOps",
+          "url": "451 Research by S&P Global: Storage Pain Points Drive the Need for AIOps-Powered Management",
           "score": 6
         },
         {
@@ -1330,7 +1265,7 @@
         "attendance": null,
         "partnerCampaign": null
       },
-      "sourceRow": 21,
+      "sourceRow": 20,
       "relatedResources": [
         {
           "title": "2026 Magic Quadrant for Infrastructure Platform Consumption Services | Analyst Report",
@@ -1345,7 +1280,7 @@
           "type": "Analyst Report",
           "campaign": "Data Modernization & Resilience",
           "useCase": "Data Platform Architectures & Economics",
-          "url": "451 Research - VSP 360 AIOps",
+          "url": "451 Research by S&P Global: Storage Pain Points Drive the Need for AIOps-Powered Management",
           "score": 6
         },
         {
@@ -1395,7 +1330,7 @@
         "attendance": null,
         "partnerCampaign": null
       },
-      "sourceRow": 22,
+      "sourceRow": 21,
       "relatedResources": [
         {
           "title": "2025 GigaOm Rader for High-Perfomance Storage Optimized for AI Workloads | Analyst Report",
@@ -1427,6 +1362,71 @@
           "campaign": "AI Data Foundation",
           "useCase": "Data Readiness and Activation for AI",
           "url": "2027 GigaOm for Unstructured Data Management (UDM)",
+          "score": 6
+        }
+      ]
+    },
+    {
+      "id": "data-resilience-attack-ready-ai-ready",
+      "title": "Data Resilience: Attack-Ready. AI-Ready.",
+      "date": "2027-06-24",
+      "dateDisplay": "Jun 24, 2027",
+      "status": "Planned",
+      "campaign": "AI Data Foundation",
+      "useCase": "Cyber Risk Mitigation & Recovery",
+      "audience": "Enterprise, Midmarket",
+      "region": "Global",
+      "owner": "Macey Jones, Stephanie Thompson",
+      "quarter": "Q1",
+      "partnerReady": true,
+      "activationStatus": "Not Started",
+      "readiness": "Planning",
+      "whyUse": "Use this for enterprise, midmarket conversations around cyber risk mitigation & recovery.",
+      "abstract": "The data you recover after an attack and the data your AI depends on are the same data. Can you prove it can be trusted?\n\nEnterprise data is under pressure from two directions. Cyberattacks are moving faster, making recovery to a known-clean state as critical as prevention. At the same time, AI is consuming more enterprise data, increasing the need for strong governance, integrity and trust.\n\nDifferent challenges. Same fundamental question: Can you trust your data when it matters most?\n\nJoin Hitachi Vantara, Index Engines and VM2020 Solutions to explore how a common approach to Integrated Data Resilience can help organisations:\n\n- Recover complete business services to a point they can prove is clean\n- Demonstrate recovery readiness and resilience with confidence\n- Understand and govern the data AI systems depend on\n- Build a trusted data foundation for both cyber resilience and AI\n\nWalk away with a practical view of the architecture, the measures that matter beyond RPO and RTO, and the questions to ask of your own environment.",
+      "webinarImage": null,
+      "marketoOutboundImage": null,
+      "links": {
+        "watch": null,
+        "marketingEmail": null,
+        "salesEmail": null,
+        "sdrEmail": null,
+        "paidSocial": null,
+        "social": null,
+        "attendance": null,
+        "partnerCampaign": null
+      },
+      "sourceRow": 22,
+      "relatedResources": [
+        {
+          "title": "Data Resilience: Attack-Ready. AI-Ready. | Webinar",
+          "type": "Webinar",
+          "campaign": "AI Data Foundation",
+          "useCase": "Cyber Risk Mitigation & Recovery",
+          "url": "Data Resilience: Attack-Ready. AI-Ready.",
+          "score": 6
+        },
+        {
+          "title": "HV / IDC / Equinix Sovereign Cyber Resilience Launch Webinar | Webinar",
+          "type": "Webinar",
+          "campaign": "AI Data Foundation",
+          "useCase": "Cyber Risk Mitigation & Recovery",
+          "url": "HV / IDC / Equinix Sovereign Cyber Resilience Launch Webinar",
+          "score": 6
+        },
+        {
+          "title": "The Threats We See. The Risks We Don\u2019t. | Blog",
+          "type": "Blog",
+          "campaign": "AI Data Foundation",
+          "useCase": "Cyber Risk Mitigation & Recovery",
+          "url": "https://www.hitachivantara.com/en-us/blog/threats-we-see-risks-we-dont",
+          "score": 6
+        },
+        {
+          "title": "VSP One Object: Cohasset Compliance Assessment Paper | Analyst Report",
+          "type": "Analyst Report",
+          "campaign": "AI Data Foundation",
+          "useCase": "Cyber Risk Mitigation & Recovery",
+          "url": "VSP One Object: Cohasset Compliance Assessment Paper",
           "score": 6
         }
       ]
