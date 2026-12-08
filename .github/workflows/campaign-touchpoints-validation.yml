@@ -1,0 +1,35 @@
+name: Campaign customer journey validation
+on:
+  push:
+    branches: ['feature/customer-touchpoint-maps']
+    paths: ['living-playbook.html','campaign-touchpoints.js','campaign-sequence-references.json','sync_sequence_images.py','tests/campaign-touchpoints-e2e.mjs','.github/workflows/campaign-touchpoints-validation.yml']
+  pull_request:
+    branches: [main]
+    paths: ['living-playbook.html','campaign-touchpoints.js','campaign-sequence-references.json','sync_sequence_images.py','tests/campaign-touchpoints-e2e.mjs','.github/workflows/campaign-touchpoints-validation.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pillow
+      - run: python sync_sequence_images.py
+      - run: node --check campaign-touchpoints.js
+      - run: npm install --no-save playwright@1.56.1 pptxgenjs@3.12.0
+      - run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/playbook-server.log 2>&1 &
+          node tests/campaign-touchpoints-e2e.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: campaign-touchpoint-browser-screenshots
+          path: test-artifacts/
+          if-no-files-found: ignore
