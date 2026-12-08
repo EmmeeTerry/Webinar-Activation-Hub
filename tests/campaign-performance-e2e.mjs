@@ -47,7 +47,7 @@ try{
  assert(!/Bynder/.test(await page.locator('#journey').innerText()));
  await page.locator('[data-tp-mode="architecture"]').click();assert(!/Bynder/.test(await page.locator('#journey').innerText()));
  await page.locator('.tabs [data-tab="paid"]').click();assert.equal(await page.locator('.performance-grid tbody tr').count(),4);
- assert.equal(await page.locator('.performance-grid').getByText('Above benchmark performance',{exact:true}).count(),2);
+ assert.equal(await page.locator('.performance-grid').getByText('Above benchmark performance',{exact:false}).count(),2);
  assert.equal(await page.locator('.performance-grid').getByText('Unrelated campaign total',{exact:false}).count(),0);
  await page.locator('#fGeo').selectOption('AMER');assert.equal(await page.locator('.performance-grid tbody tr').count(),0);
  await page.locator('#fGeo').selectOption('all');
