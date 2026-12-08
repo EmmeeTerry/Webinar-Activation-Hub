@@ -6,9 +6,9 @@ const ctx={URL};vm.createContext(ctx);for(const f of ['campaign-search.js','camp
 const TP=ctx.CampaignTouchpoints,CS=ctx.CampaignSearch;
 assert.equal(TP.relation({id:'a',url:'https://example.org/w?commid=1'},{id:'b',url:'https://example.org/w?commid=2'},CS.canonical),'');
 assert.equal(TP.relation({id:'a',url:'https://example.org/a'},{id:'b',destinations:['https://example.org/a?utm_source=x']},CS.canonical),'Email CTA matches destination');
-const names=['content.json','webinars.json','news-images-manifest.json','pam-uploaded-emails.json','campaign-strategy.json','pam-email-repository.json','sales-partner-email-catalog.json','paid-media.json','campaign-sequence-references.json'];
+const names=['content.json','webinars.json','news-images-manifest.json','pam-uploaded-emails.json','campaign-strategy.json','pam-email-repository.json','sales-partner-email-catalog.json','paid-media.json','campaign-sequence-references.json','campaign-sequence-image-manifest.json'];
 const fixtures=Object.fromEntries(await Promise.all(names.map(async n=>[n,await readFile(n,'utf8')])));
-const ref=JSON.parse(fixtures['campaign-sequence-references.json']);
+const ref=JSON.parse(fixtures['campaign-sequence-references.json']);const cache=JSON.parse(fixtures['campaign-sequence-image-manifest.json']);assert(Object.keys(cache.images).length>0,'actual public artwork cached');
 assert.equal(ref.tracks.length,15);assert.equal(ref.tracks.flatMap(t=>t.steps).length,73);
 assert(ref.tracks.every(t=>t.steps.every((e,i)=>e.position===i+1&&e.subject&&e.preview&&e.banner)));
 let media=null;try{const r=await fetch('https://hitachi-vantara.github.io/paid-media-hub/data.json',{signal:AbortSignal.timeout(15000)});if(r.ok)media=await r.text()}catch{}
@@ -17,7 +17,7 @@ const page=await browser.newPage({viewport:{width:1440,height:1000},acceptDownlo
 const errors=[];page.on('pageerror',e=>errors.push(e.message));
 const pptx=await readFile('node_modules/pptxgenjs/dist/pptxgen.bundle.js','utf8');
 await page.route('https://cdn.jsdelivr.net/**',r=>r.fulfill({contentType:'application/javascript',body:pptx}));await page.route('https://unpkg.com/**',r=>r.fulfill({contentType:'application/javascript',body:pptx}));
-await page.route('https://emmeeterry.github.io/Webinar-Activation-Hub/**',r=>{const p=new URL(r.request().url()).pathname.split('/').pop();return fixtures[p]?r.fulfill({contentType:'application/json',headers:{'access-control-allow-origin':'*'},body:fixtures[p]}):r.abort()});
+await page.route('https://emmeeterry.github.io/Webinar-Activation-Hub/**',async r=>{const p=new URL(r.request().url()).pathname.split('/').pop();if(/^[a-f0-9]{20}\.jpg$/.test(p))return r.fulfill({contentType:'image/jpeg',headers:{'access-control-allow-origin':'*'},body:await readFile('campaign-sequence-images/'+p)});return fixtures[p]?r.fulfill({contentType:'application/json',headers:{'access-control-allow-origin':'*'},body:fixtures[p]}):r.abort()});
 await page.route('https://hitachi-vantara.github.io/paid-media-hub/**',r=>r.request().url().endsWith('/data.json')&&media?r.fulfill({contentType:'application/json',headers:{'access-control-allow-origin':'*'},body:media}):r.abort());
 await page.route('https://emmeeterry.github.io/Global-Campaigns-Resource-Hub/**',r=>r.abort());
 // Verify actual public artwork URLs and use the real downloaded bytes for representative screenshots.
@@ -58,7 +58,7 @@ try{
  await page.locator('.tabs [data-tab="slides"]').click();
  for(const k of ['flow','alignment','comparison'])await page.locator('[data-tp-slide="'+k+'"]').check();
  const specs=await page.evaluate(()=>window.__playbook.touchpoints.slides);assert(specs.some(s=>s.name==='First & next touch map'));assert(specs.some(s=>s.name==='Campaign orchestration'));assert(specs.some(s=>s.name.includes('Messaging sequence')));assert(specs.some(s=>s.name==='Enterprise vs. Midmarket'));
- const deck=await page.evaluate(async()=>{const p=await window.__playbook.buildDeck();return {n:p._slides.length,text:p._slides.map(s=>JSON.stringify(s._slideObjects||[])).join(' ')}});assert(deck.n>specs.length);for(const s of ['First & next touches','Campaign orchestration','Use-case messaging and activity coverage'])assert(deck.text.includes(s),s+' in PPTX');
+ const deck=await page.evaluate(async()=>{const p=await window.__playbook.buildDeck();return {n:p._slides.length,text:p._slides.map(s=>JSON.stringify(s._slideObjects||[])).join(' '),visualSequence:p._slides.some(s=>JSON.stringify(s._slideObjects||[]).includes('Touch 1')&&s._slideObjects.some(o=>o._type==='image'||o._type==='Image'||o.data?.startsWith?.('image/png')||o.data?.startsWith?.('data:image/')))}});assert(deck.visualSequence,'actual email artwork embedded in a sequence PowerPoint slide');assert(deck.n>specs.length);for(const s of ['First & next touches','Campaign orchestration','Use-case messaging and activity coverage'])assert(deck.text.includes(s),s+' in PPTX');
  await page.screenshot({path:'test-artifacts/slide-preview.png',fullPage:true});
  // Regression: existing search and original slide selection remain accessible.
  await page.locator('#csQuery').fill(ref.tracks[0].steps[0].subject);await page.locator('#csQuery').press('Enter');await page.locator('#csDates').check();await page.locator('#csAll').check();assert(await page.locator('.cs-card').count()>0);
