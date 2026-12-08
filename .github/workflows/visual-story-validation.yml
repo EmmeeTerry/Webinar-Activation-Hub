@@ -1,0 +1,34 @@
+name: Visual use-case story validation
+on:
+  push:
+    branches: ['feature/visual-usecase-story']
+    paths: ['living-playbook.html','campaign-visual-story.js','tests/campaign-visual-story-e2e.mjs','.github/workflows/visual-story-validation.yml']
+  pull_request:
+    branches: [main]
+    paths: ['living-playbook.html','campaign-visual-story.js','tests/campaign-visual-story-e2e.mjs','.github/workflows/visual-story-validation.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: node --check campaign-visual-story.js
+      - run: npm install --no-save playwright@1.56.1 pptxgenjs@3.12.0
+      - run: |
+          if [ ! -f campaign-sequence-image-manifest.json ]; then python -m pip install pillow && python sync_sequence_images.py; fi
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/playbook-server.log 2>&1 &
+          node tests/campaign-visual-story-e2e.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: visual-usecase-story-screenshots
+          path: test-artifacts/
+          if-no-files-found: ignore
