@@ -19,12 +19,49 @@ button,select{font:inherit}
 .header .back{color:#fff;font-size:13px}
 .intro{background:#fff;border-bottom:1px solid var(--line)}
 .intro .wrap{padding-top:18px;padding-bottom:18px}
-.lead{font-size:18px;line-height:1.5;margin:0 0 14px;max-width:1050px}
-.how{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:14px}
-.how>div{border:1px solid var(--line);border-top:4px solid var(--red);padding:12px 14px;background:#fff}
-.how h3{margin:0 0 4px;font-size:15px}
-.how p,.how ol{margin:0;font-size:14px;color:var(--gray)}
-.how ol{padding-left:18px}
+.lead{font-size:16px;line-height:1.5;margin:0 0 10px;max-width:1100px}
+.steps{display:flex;flex-wrap:wrap;gap:8px 28px;margin:0 0 14px;padding:0;list-style:none;counter-reset:s;font-size:16px}
+.steps li{counter-increment:s;display:flex;align-items:center;gap:8px}
+.steps li::before{content:counter(s);display:inline-flex;width:24px;height:24px;border-radius:50%;background:var(--red);color:#fff;font-weight:700;font-size:13px;align-items:center;justify-content:center;flex:0 0 auto}
+.tabs{display:flex;flex-wrap:wrap;gap:2px;flex-basis:100%;border-bottom:2px solid var(--line)}
+.tabs button{border:0;background:none;padding:8px 12px;font-weight:700;font-size:13px;color:var(--gray);cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-2px}
+.tabs button:hover{color:var(--dark)}
+.tabs button.on{color:var(--red);border-bottom-color:var(--red)}
+.sec{display:none}.sec.on{display:block}
+.deckbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 14px}
+.slides{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.scard{border:1px solid var(--line);background:#fff;cursor:pointer}
+.scard .cap{font-size:12.5px;color:var(--gray);padding:6px 10px;border-top:1px solid var(--line)}
+.frame{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;background:#fff}
+.slide{position:absolute;left:0;top:0;width:1280px;height:720px;transform-origin:0 0;padding:40px 56px 36px;display:flex;flex-direction:column;background:#fff;overflow:hidden;font-size:15px;line-height:1.35}
+.slide::before{content:"";position:absolute;left:0;top:0;right:0;height:8px;background:var(--red)}
+.slide .k{color:var(--red);font-size:13px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase}
+.slide .t{font-size:32px;font-weight:700;margin:4px 0 2px;line-height:1.15}
+.slide .s{font-size:16px;color:var(--gray);margin:0 0 14px}
+.slide .b{flex:1;min-height:0;overflow:hidden}
+.slide .f{position:absolute;left:56px;right:56px;bottom:12px;font-size:11px;color:#8a8d93}
+.slide.cover{background:var(--red);color:#fff;justify-content:center}
+.slide.cover::before{display:none}
+.slide.cover .k,.slide.cover .s{color:#fff}
+.slide.cover .t{font-size:52px}
+.sg{display:grid;gap:14px;height:100%}
+.sh{font-size:12px;font-weight:800;color:var(--red);text-transform:uppercase;letter-spacing:.6px;margin:0 0 4px}
+.sbox{border:1px solid var(--line);padding:10px 12px;overflow:hidden}
+.sli{margin:0 0 8px;font-size:13px;line-height:1.3}
+.sli b{display:block;font-size:13.5px}
+.sli span{font-size:11px;font-weight:800;text-transform:uppercase;margin-right:6px}
+.schev{color:#fff;padding:8px 14px;font-weight:700;font-size:15px;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%);margin-bottom:8px}
+.simg{width:100%;height:120px;object-fit:cover;display:block;margin-bottom:8px;background:#eee}
+.swall{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.swall img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;background:#eee}
+.swall div{font-size:11px;line-height:1.2;height:40px;overflow:hidden}
+body.presenting{overflow:hidden}
+#stage{display:none;position:fixed;inset:0;z-index:100;background:#000;align-items:center;justify-content:center}
+body.presenting #stage{display:flex}
+#stage .frame{width:min(100vw,177.78vh)}
+#stage .pnav{position:fixed;right:14px;bottom:12px;display:flex;gap:6px}
+#stage .pnav button{background:#ffffff22;color:#fff;border:1px solid #ffffff55;padding:6px 10px;cursor:pointer}
+#stage .pcount{position:fixed;left:14px;bottom:14px;color:#fff9;font-size:12px}
 .actions{display:flex;flex-wrap:wrap;gap:8px}
 .btn{display:inline-block;border:1px solid var(--red);background:#fff;color:var(--red);padding:9px 14px;font-weight:700;font-size:13px;cursor:pointer;text-decoration:none}
 .btn.primary{background:var(--red);color:#fff}
@@ -137,22 +174,26 @@ dialog iframe{border:0;width:100%;height:calc(100% - 84px);background:#fff}
 #toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--dark);color:#fff;padding:10px 16px;font-size:13px;display:none;z-index:60}
 @media(max-width:1000px){.journey{grid-template-columns:1fr 1fr;row-gap:14px}.stage:nth-child(3){border-left:0;padding-left:0}.wall{grid-template-columns:repeat(4,1fr)}.exec{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:760px){.how,.grid2,.grid3,.qcols,.res{grid-template-columns:1fr}.journey{grid-template-columns:1fr}.stage{border-left:0;padding:0}.toolbar{position:static}.field{flex:1 1 45%}.field select{min-width:0;width:100%}.wrap{padding:0 12px}main{padding:12px}.sec{padding:14px}.header h1{font-size:22px}.exec{grid-template-columns:1fr 1fr}table.mat{display:block;overflow-x:auto}}
-.sec[hidden]{display:none}.toc{font-size:14px;gap:6px}.toc a{padding:6px 9px}.toc a[aria-current]{background:#28282a;color:white;border-radius:4px}.brief-actions{display:flex;gap:6px;flex-wrap:wrap}
-#brief{width:min(1040px,96vw);height:auto;max-height:94vh}#briefPage{padding:clamp(20px,4vw,58px);border-top:6px solid var(--red)}#briefPage h2{font-size:clamp(23px,3vw,42px);line-height:1.12}#briefPage li{font-size:clamp(16px,1.6vw,22px);margin:12px 0}#brief .dlg-h{justify-content:flex-end}.ex .a a,.ex .a button,table.mat td.acts a,table.mat td.acts button,.mfilter button{font-size:14px}
-.brief-route{display:flex;gap:12px;flex-wrap:wrap}.brief-route>div{flex:1 1 190px;border-top:3px solid #bc0016;background:#f5f5f6;padding:14px}.brief-route b{color:#9e0016}.brief-route img{display:block;width:100%;height:115px;object-fit:contain;margin-top:10px}.brief-route p{font-size:18px;line-height:1.3}.brief-route small{font-size:14px}</style>
+.ex .a a,.ex .a button,table.mat td.acts a,table.mat td.acts button,.mfilter button{font-size:14px}</style>
 </head>
 <body>
 <header class="header"><div class="wrap">
-  <div class="eyebrow">HITACHI VANTARA / GLOBAL CAMPAIGNS <span class="dev">DEVELOPMENT PREVIEW</span></div>
-  <h1>Living Global Campaign Playbook</h1>
+  <div class="eyebrow">HITACHI VANTARA / INTEGRATED CAMPAIGNS <span class="dev">DEVELOPMENT PREVIEW</span></div>
+  <h1>Integrated Campaign View</h1>
   <a class="back" href="https://emmeeterry.github.io/Global-Campaigns-Resource-Hub/" target="_blank" rel="noopener">Global Campaigns Resource Hub ↗</a>
 </div></header>
 
 <section class="intro" id="intro"><div class="wrap">
-  <p class="lead">Choose a campaign, use case and quarter. Follow the customer journey, see what is running, and open the content and outreach your team can use.</p>
+  <p class="lead">Everything you need to activate our integrated campaigns. Pick a campaign and use case to see who we’re reaching, how paid, email, webinars, content, partners and Sales work together across the customer journey, what’s in market this quarter, and the approved materials to run it in your region or with your partners.</p>
+  <ol class="steps">
+    <li><b>Choose</b> a campaign, use case and quarter.</li>
+    <li><b>See</b> how the activities connect for that audience.</li>
+    <li><b>Activate</b> with ready-to-use materials, or <b>present</b> the view as slides.</li>
+  </ol>
   <div class="actions">
-    <a class="btn primary" href="#journey">Explore the customer journey</a>
-    <a class="btn" href="#teams">Activate with your team</a>
+    <button class="btn primary" type="button" data-go="journey">See the campaign journey</button>
+    <button class="btn" type="button" data-go="materials">Get activation materials</button>
+    <button class="btn" type="button" data-go="slides">View as slides</button>
     <button class="btn" id="share" type="button">Copy link to this view</button>
   </div>
 </div></section>
@@ -165,15 +206,17 @@ dialog iframe{border:0;width:100%;height:calc(100% - 84px);background:#fff}
   <label class="field">Audience<select id="fAud"><option value="all">All audiences</option><option value="ent">Enterprise</option><option value="mid">Midmarket</option></select></label>
   <label class="field">GEO<select id="fGeo"><option value="all">All GEOs</option><option>AMER</option><option>EMEA</option><option>APAC</option></select></label>
   <button class="btn" id="reset" type="button">Reset</button>
-  <div class="brief-actions"><button class="btn" id="present" disabled>Present briefing</button> <button class="btn" id="pptx" disabled>Download PowerPoint</button></div>
-  <nav class="toc" aria-label="Sections"><a href="#story">Campaign overview</a><a href="#journey">Campaign journey</a><a href="#quarter">Quarter activity</a><a href="#teams">Activate by team</a><a href="#materials">Activation materials</a><a href="#paid">Paid media</a><a href="#impact">Impact</a></nav>
+  <span class="spacer"></span>
+  <button class="btn" id="present" type="button" disabled>Present</button>
+  <button class="btn primary" id="pptx" type="button" disabled>Download PowerPoint</button>
+  <nav class="tabs" role="tablist" aria-label="Sections"><button type="button" data-tab="story">The campaign</button><button type="button" data-tab="journey">Customer journey</button><button type="button" data-tab="quarter">This quarter</button><button type="button" data-tab="teams">Regions, partners &amp; Sales</button><button type="button" data-tab="materials">Activation materials</button><button type="button" data-tab="paid">Paid media</button><button type="button" data-tab="impact">Impact</button><button type="button" data-tab="slides" class="sl">Slides &amp; export</button></nav>
 </div></div>
 
 <main class="wrap" id="app"><div class="empty">Loading the live campaign data…</div></main>
 <div class="wrap"><details class="data" id="datadetails"><summary>Data details</summary><div id="dd"></div></details></div>
 
 <dialog id="dlg"><div class="dlg-h"><b id="dlgT"></b><a id="dlgO" class="btn" target="_blank" rel="noopener">Open in hub</a><button class="btn" id="dlgX" type="button">Close</button></div><div class="dlg-sub" id="dlgS"></div><iframe id="dlgF" title="Email preview" sandbox="allow-popups allow-popups-to-escape-sandbox"></iframe></dialog>
-<dialog id="brief" aria-label="Campaign briefing"><div class="dlg-h"><button class="btn" id="prevSlide">Previous</button><span id="position" aria-live="polite"></span><button class="btn" id="nextSlide">Next</button><button class="btn" id="closeBrief">Close</button></div><article id="briefPage"></article></dialog>
+<div id="stage" aria-label="Presentation"><div class="frame" id="stageFrame"></div><div class="pcount" id="pcount"></div><div class="pnav"><button id="pPrev" type="button" aria-label="Previous slide">◀</button><button id="pNext" type="button" aria-label="Next slide">▶</button><button id="pExit" type="button">Exit</button></div></div>
 <div id="toast" role="status"></div>
 
 <script src="./vendor/pptxgen.bundle.js"></script>
@@ -225,7 +268,7 @@ const feeds={
  metrics:{label:'Global Campaign Insights results',url:PMH+'metrics.json'},
  personas:{label:'Campaign buying groups',url:PMH+'audience-personas.json'}};
 const DATA={recs:[],media:[],emails:new Map()};
-const state={camp:'all',uc:'all',fy:NOW.fy,q:String(NOW.q),aud:'all',geo:'all'};
+const state={camp:'all',uc:'all',fy:NOW.fy,q:String(NOW.q),aud:'all',geo:'all',tab:'story'};
 let VIEW=null;
 
 function sheetRows(d){const cols={};(d.columns||[]).forEach(c=>cols[c.id]=c.title);return(d.rows||[]).map(row=>{const o={},links={};for(const c of row.cells||[]){const key=String(c.columnId).startsWith('img-')?String(c.columnId):cols[c.columnId];if(!key)continue;o[key]=c.displayValue!=null?c.displayValue:c.value;if(c.hyperlink&&c.hyperlink.url)links[key]=c.hyperlink.url}o.__links=links;o.__id=row.id;return o})}
@@ -290,7 +333,6 @@ function build(){
  document.getElementById('fFy').innerHTML=fys.map(f=>`<option value="${f}">${f} (Apr ${fyStart(f)}–Mar ${fyStart(f)+1})</option>`).join('');
  DATA.fys=fys;
  readURL();fillUc();fillQ();syncControls();render();
- if(location.hash)activateSection(true);
  document.getElementById('present').disabled=false;
  const pb=document.getElementById('pptx');pb.disabled=!window.PptxGenJS;if(!window.PptxGenJS)setTimeout(()=>{pb.disabled=!window.PptxGenJS},2500);
 }
@@ -317,8 +359,8 @@ function syncControls(){for(const[id,k]of[['fCamp','camp'],['fUc','uc'],['fFy','
 function readURL(){const p=new URLSearchParams(location.search);const ok=(v,list,d)=>list.includes(v)?v:d;
  state.camp=ok(p.get('campaign'),['dmr','adf'],'all');state.uc=ok(p.get('usecase'),UCS.map(u=>u.id),'all');if(state.uc!=='all')state.camp=UCS.find(u=>u.id===state.uc).camp;
  state.fy=ok(String(p.get('fy')||'').toUpperCase(),DATA.fys,NOW.fy);state.q=ok(p.get('q')||p.get('quarter'),['all','1','2','3','4'],state.fy===NOW.fy?String(NOW.q):'all');
- state.aud=ok(p.get('audience'),['ent','mid'],'all');state.geo=ok(String(p.get('geo')||'').toUpperCase(),['AMER','EMEA','APAC'],'all')}
-function writeURL(){const p=new URLSearchParams();if(state.camp!=='all')p.set('campaign',state.camp);if(state.uc!=='all')p.set('usecase',state.uc);p.set('fy',state.fy);p.set('q',state.q);if(state.aud!=='all')p.set('audience',state.aud);if(state.geo!=='all')p.set('geo',state.geo);history.replaceState(null,'',location.pathname+'?'+p.toString()+location.hash);return location.origin+location.pathname+'?'+p.toString()}
+ state.aud=ok(p.get('audience'),['ent','mid'],'all');state.geo=ok(String(p.get('geo')||'').toUpperCase(),['AMER','EMEA','APAC'],'all');state.tab=ok(location.hash.slice(1)||p.get('tab'),['story','journey','quarter','teams','materials','paid','impact','slides'],'story')}
+function writeURL(){const p=new URLSearchParams();if(state.camp!=='all')p.set('campaign',state.camp);if(state.uc!=='all')p.set('usecase',state.uc);p.set('fy',state.fy);p.set('q',state.q);if(state.aud!=='all')p.set('audience',state.aud);if(state.geo!=='all')p.set('geo',state.geo);if(state.tab&&state.tab!=='story')p.set('tab',state.tab);history.replaceState(null,'',location.pathname+'?'+p.toString());return location.origin+location.pathname+'?'+p.toString()}
 
 // ---------- story helpers ----------
 const CH={content:['Campaign content','c-content'],webinar:['Webinar','c-webinar'],paid:['Paid media','c-paid'],email:['Email','c-email'],nurture:['Nurture','c-email'],partner:['Partner','c-partner'],sales:['Sales & SDR','c-sales'],regional:['Regional','c-regional'],event:['Event','c-event'],social:['Organic social','c-regional']};
@@ -443,7 +485,7 @@ function model(){
 
 // ---------- render ----------
 function actionsFor(r){const a=[];
- if(r.kind==='content'){if(r.url)a.push(['Open content',r.url]);if(r.marketo)a.push(['Preview email (Marketo)',r.marketo]);if(r.outbound)a.push(['Email copy',r.outbound]);if(r.sales)a.push(['Sales email',r.sales]);if(r.sdr)a.push(['SDR cadence',r.sdr]);a.push(['Hub card',r.deep])}
+ if(r.kind==='content'){if(r.url)a.push(['Open content',r.url]);if(r.marketo)a.push(['Preview email (Marketo)',r.marketo]);if(r.outbound)a.push(['Email copy',r.outbound]);if(r.sales)a.push(['Sales email',r.sales]);if(r.sdr)a.push(['SDR cadence',r.sdr]);a.push(['Resource card',r.deep])}
  else if(r.kind==='webinar'){if(r.url)a.push([r.date>=TODAY?'Register':'Watch on demand',r.url]);if(r.promo)a.push(['Promo email',r.promo]);if(r.sales)a.push(['Sales follow-up',r.sales]);a.push(['Webinar Hub',r.deep])}
  else if(r.kind==='media'){a.push(['See the ad',r.hub]);if(r.dest)a.push(['Landing destination',r.dest])}
  else if(r.kind==='pemail'){a.push(['__email',r.id]);a.push(['Partner Email Hub',r.deep])}
@@ -500,7 +542,7 @@ function materials(V){const out=[];
  for(const r of V.rs){
   if(r.kind==='content'&&r.live){if(r.marketo||r.outbound||r.banner)out.push({g:'Customer email',t:r.title,d:r.date,r,acts:[r.marketo&&['Marketo preview',r.marketo],r.outbound&&['Email copy',r.outbound],r.banner&&['Email banner',r.banner],r.url&&['Content',r.url]]});
    if(r.sales||r.sdr)out.push({g:'Sales & SDR',t:r.title,d:r.date,r,acts:[r.sales&&['Sales email',r.sales],r.sdr&&['SDR cadence',r.sdr],r.url&&['Content',r.url]]});
-   out.push({g:'Campaign content',t:r.title,d:r.date,r,sub:contentLabel(r),acts:[r.url&&['Open',r.url],['Hub card',r.deep]]})}
+   out.push({g:'Campaign content',t:r.title,d:r.date,r,sub:contentLabel(r),acts:[r.url&&['Open',r.url],['Resource card',r.deep]]})}
   else if(r.kind==='webinar')out.push({g:'Webinar',t:r.title,d:r.date,r,sub:r.status,acts:[r.url&&[r.date>=TODAY?'Register':'Watch',r.url],r.promo&&['Promo email',r.promo],r.sales&&['Sales follow-up',r.sales],['Webinar Hub',r.deep]]});
   else if(r.kind==='pemail')out.push({g:'Partner email',t:r.title,d:r.date,r,email:r.id,acts:[['Partner Email Hub',r.deep]]});
   else if(r.kind==='media'&&(r.s==='live'||r.s==='paused'||r.s==='soon'))out.push({g:'Paid media creative',t:r.headline||r.title,d:r.date,r,sub:r.channel+(r.region?' · '+r.region:''),acts:[['See the ad',r.hub],r.dest&&['Destination',r.dest]]})}
@@ -531,42 +573,72 @@ function dataDetails(){const t=x=>x?new Date(x).toLocaleString('en-US',{month:'s
  <li>Handoffs come from ad destinations and linked assets. Customer progression between stages isn’t recorded in these sources.</li>
  <li>The campaign trackers refresh about every two hours.</li></ul>`}
 
+// ---------- slide preview (mirrors the PowerPoint export) ----------
+function reachText(us){return(state.aud==='all'?'Enterprise and Midmarket organizations':state.aud==='ent'?'Enterprise organizations':'Midmarket organizations')+(state.geo==='all'?' across AMER, EMEA and APAC':' in '+state.geo)+(us&&us.priority?'. Priority: '+us.priority:'.')}
+function slideDefs(V){
+ const lv=level(),u=lv==='uc'?UC():null,us=u&&ucStrat(u.id),cs=campStrat(lv==='portfolio'?'dmr':state.camp);const S=[];
+ const ft='Integrated Campaign View · '+esc(scopeText());
+ const wrap=(k,t,s,b)=>`<div class="slide"><div class="k">${esc(k)}</div><div class="t">${esc(t)}</div>${s?`<p class="s">${esc(s)}</p>`:''}<div class="b">${b}</div><div class="f">${ft}</div></div>`;
+ const E=V.exec;const kp=[[E.assets,'assets launched'],[E.webinars,'webinars delivered'],[E.flights,'paid media flights'],[E.partner,'partner emails'],[E.sales,'Sales/SDR follow-ups']].filter(k=>k[0]>0).map(k=>k[0]+' '+k[1]).join(' · ');
+ const msg=lv==='uc'?(us&&us.message):lv==='camp'?(cs&&cs.tagline):'Two global campaigns, five use cases, one integrated go-to-market.';
+ S.push({name:'Cover',html:`<div class="slide cover"><div class="k">Integrated campaigns · Executive update</div><div class="t">${esc(scopeName())}</div><p class="s" style="font-size:22px">${esc((lv==='uc'?CAMPS[state.camp]+' · ':'')+qName(state.fy,state.q))}</p>${msg?`<p style="font-size:22px;font-style:italic;max-width:1050px;margin:10px 0 0">“${esc(msg)}”</p>`:''}${kp?`<p style="font-size:16px;margin-top:34px">${V.story.past?'This period':'So far this period'}: ${esc(kp)}</p>`:''}</div>`});
+ let who;
+ if(lv==='uc'){const P=personasFor([u.camp]);who=wrap(CAMPS[state.camp]+' › '+u.short,'Who we’re trying to reach, and why '+u.short+' matters',us?us.whatItIs:'',`<div class="sg" style="grid-template-columns:1fr 1fr"><div><div class="sh">The customer problem</div><p style="font-size:17px;margin:0 0 16px">${esc(us?us.problems:'')}</p><div class="sh">Our message</div><p style="font-size:17px;margin:0 0 16px">“${esc(us?us.message:'')}”</p><div class="sh">What we ask the customer to do</div><ul style="margin:0;padding-left:20px;font-size:15px">${V.asks.map(a=>`<li>${esc(a.t)}</li>`).join('')}</ul></div><div><div class="sh">Who we’re trying to reach</div><p style="font-size:16px;margin:0 0 8px">${esc(reachText(us))}</p>${P.map(p=>`<div style="font-size:11.5px;font-weight:700;color:var(--gray);text-transform:uppercase;margin-top:6px">${esc(p.persona)}</div><div style="font-size:13.5px">${esc(p.targets.slice(0,6).join(' · '))}</div>`).join('')}</div></div>`)}
+ else if(lv==='camp'){const ucs=UCS.filter(x=>x.camp===state.camp);const P=personasFor([state.camp]);who=wrap('Integrated campaign',CAMPS[state.camp]+': who we reach and why it matters',cs?cs.tagline+' '+cs.summary:'',`<table class="mat" style="font-size:14px"><thead><tr><th>Use case</th><th>Customer problem</th><th>Our message</th></tr></thead><tbody>${ucs.map(x=>{const y=ucStrat(x.id);return`<tr><td><b>${esc(x.name)}</b></td><td>${esc(y?y.problems:'')}</td><td>${esc(y?y.message:'')}</td></tr>`}).join('')}</tbody></table><p style="font-size:13.5px;margin-top:12px"><b>Buying group:</b> ${esc(P.map(x=>x.persona+' ('+x.targets.slice(0,3).join(', ')+')').join(' · '))}</p>`)}
+ else who=wrap('Integrated campaigns portfolio','Two global campaigns, five use cases','Each campaign meets customers where they are.',['dmr','adf'].map(cid=>{const c=campStrat(cid);return`<div style="margin-bottom:12px"><div style="font-size:18px;font-weight:700">${esc(CAMPS[cid])} <span style="font-size:14px;font-weight:400;color:var(--gray)">${esc(c?c.tagline:'')}</span></div><div class="sg" style="grid-template-columns:repeat(3,1fr);height:auto;margin-top:6px">${UCS.filter(x=>x.camp===cid).map(x=>{const z=ucStrat(x.id);return`<div class="sbox"><b>${esc(x.name)}</b><div style="font-size:13px;color:var(--gray)">${esc(z?z.message:'')}</div></div>`}).join('')}</div></div>`}).join(''));
+ S.push({name:'Who and why',html:who});
+ const chevC=['#8f0000','#b30000','#cc0000','#202124'];
+ S.push({name:'Customer journey',html:wrap(scopeName()+' · '+qName(state.fy,state.q),'What customers see, and how the channels and teams connect','Real examples at each stage. Green labels ran or launched in this period.',`<div class="sg" style="grid-template-columns:repeat(4,1fr)">${V.J.S.map((st,i)=>{const img=st.lanes.flatMap(l=>l.ex).find(e=>e.r.img);return`<div style="min-width:0;overflow:hidden"><div class="schev" style="background:${chevC[i]}">${esc(st.h)}</div>${img?`<img class="simg" src="${esc(img.r.img)}" alt="">`:''}${st.lanes.map(l=>l.ex[0]?`<div class="sli"><span style="color:${l.ex[0].q?'var(--green)':'var(--gray)'}">${esc(l.h)}</span><b>${esc(l.ex[0].r.headline||l.ex[0].r.title)}</b></div>`:l.link?`<div class="sli"><span style="color:var(--gray)">${esc(l.h)}</span><b>Global Events Calendar</b></div>`:'').join('')}</div>`}).join('')}</div>`)});
+ const W=V.W.slice(0,12);if(W.length>=4)S.push({name:'What customers see',html:wrap(scopeName()+' · '+qName(state.fy,state.q),'What customers see in market','Live and recent creative and the campaign content it promotes.',`<div class="swall">${W.map(t=>`<div style="height:auto"><img src="${esc(t.img)}" alt=""><div><b style="color:var(--red);font-size:10px;text-transform:uppercase">${esc(t.label)}</b><br>${esc(t.title)}</div></div>`).join('')}</div>`)});
+ const qcol=(h,arr,empty,c)=>`<div class="sbox" style="padding:0"><div style="background:${c};color:#fff;font-weight:700;padding:7px 12px;font-size:14px">${h}${arr.length?' ('+arr.length+')':''}</div><div style="padding:10px 12px">${arr.length?(arr.length>6?diversify(arr,6):arr).map(x=>{const c2=CH[x.ch]||CH.content;return`<div class="sli"><span class="${c2[1]}" style="color:#fff;padding:1px 5px">${esc(c2[0])}</span><span style="color:var(--gray)">${esc(x.dateLabel||fmtS(x.date))}</span><b>${esc(x.title)}</b></div>`}).join('')+(arr.length>6?`<div style="font-size:12px;color:var(--red)">+ ${arr.length-6} more in the live view</div>`:''):`<div style="color:var(--gray)">${empty}</div>`}</div></div>`;
+ const Sq=V.story;S.push({name:'This quarter',html:wrap(scopeName(),qName(state.fy,state.q)+': what happened, what’s running, what’s next','Dated activity across the channels. Only activity with evidence of completion is listed under What happened.',`<div class="sg" style="grid-template-columns:repeat(3,1fr)">${qcol('What happened',Sq.H,Sq.future?'This period hasn’t started yet.':'No completed activity recorded.','#cc0000')}${qcol('What’s running',Sq.R,Sq.past?'This period has ended.':'No paid media live right now.','#5b2c83')}${qcol('What’s next',V.next,'Nothing scheduled yet.','#202124')}</div>`)});
+ S.push({name:'Regions, partners & Sales',html:wrap(scopeName()+' · '+qName(state.fy,state.q),'How regions, partners and Sales build on the campaign','Campaign materials and outreach available to each team.',`<div class="sg" style="grid-template-columns:repeat(3,1fr)"><div class="sbox"><div class="sh">Regions</div>${V.regions.map(g=>`<p style="font-size:14px"><b>${g.g}:</b> ${g.fl.length||g.wb.length?esc([g.fl.length?g.fl.length+' paid media flights ('+g.chs.join(', ')+')':'',g.wb.length?g.wb.length+' webinars':''].filter(Boolean).join(', ')):'no regional activity recorded'}${g.fl[0]?`<br><span style="color:var(--gray)">e.g. “${esc(g.fl[0].headline||g.fl[0].title)}”</span>`:''}</p>`).join('')}</div><div class="sbox"><div class="sh">Partners</div><p style="font-size:14px"><b>${V.partnerReady.length}</b> live assets cleared for partner use. ${esc(partnerAvailability(V))}</p>${V.pem.slice(0,5).map(e=>`<div class="sli">• ${esc(e.title)}</div>`).join('')}</div><div class="sbox"><div class="sh">Sales and SDRs</div><p style="font-size:14px"><b>${V.salesMat.length}</b> live assets with approved Sales or SDR follow-up</p>${V.salesMat.slice(0,5).map(c=>`<div class="sli">• ${esc(c.title)}${c.sales?' (Sales email)':''}${c.sdr?' (SDR cadence)':''}</div>`).join('')}</div></div>`)});
+ S.push({name:'Impact',html:wrap(scopeName()+' · '+qName(state.fy,state.q),'Impact we can substantiate','Verified execution for this selection, and in-market results reported in Global Campaign Insights.',`<div class="exec">${[[E.assets,'assets launched'],[E.webinars,'webinars delivered'],[E.flights,'paid media flights'],[V.pem.some(e=>e.date)?E.partner:'—',V.pem.some(e=>e.date)?'dated partner email publications':'partner publication dates unavailable'],[E.sales,'Sales/SDR follow-ups']].map(k=>`<div><b>${k[0]}</b><span>${k[1]}</span></div>`).join('')}</div><div class="res">${V.R.slice(0,6).map(r=>`<div class="rcard${r.partner?' p':''}"><h4>${esc(r.group==='Global Paid Media'?r.label:r.group+' · '+r.label)}</h4><div class="per">${esc(r.period||'')}</div><div class="m">${Object.entries(r.metrics).filter(([k])=>MLABEL[k]).slice(0,4).map(([k,v])=>`<div><b>${esc(mval(k,v))}</b>${MLABEL[k]}</div>`).join('')}</div></div>`).join('')}</div><p style="font-size:12px;color:var(--gray);margin-top:8px">${lv==='uc'&&V.R.length?'Results are reported at campaign and channel level, not by use case. ':''}Pipeline and revenue outcomes are not in these sources yet.</p>`)});
+ return S}
+function slidesHtml(V){const S=V.slides;return`<section class="sec" id="slides"><div class="kicker">${esc(scopeText())}</div><h2>Slides for a leadership update</h2><p class="sub">These ${S.length} slides are built live from the view you’ve selected. Change the campaign, use case or quarter above and they update. Present them here, or download an editable PowerPoint.</p>
+ <div class="deckbar"><button class="btn primary" type="button" data-present="0">Present full screen</button><button class="btn" type="button" data-dl="1">Download PowerPoint</button><span class="note">Tip: click any slide to present from it. Use the arrow keys to move and Esc to exit.</span></div>
+ <div class="slides">${S.map((s,i)=>`<div class="scard" data-present="${i}" role="button" tabindex="0"><div class="frame">${s.html}</div><div class="cap">${i+1}. ${esc(s.name)}</div></div>`).join('')}</div></section>`}
+function fit(){document.querySelectorAll('.frame').forEach(f=>{const sl=f.firstElementChild;if(sl&&f.clientWidth)sl.style.transform='scale('+f.clientWidth/1280+')'})}
+new ResizeObserver(()=>fit()).observe(document.body);
+// ---------- tabs ----------
+const TABS=['story','journey','quarter','teams','materials','paid','impact','slides'];
+function applyTab(){document.querySelectorAll('#app > .sec').forEach(s=>s.classList.toggle('on',s.id===state.tab));document.querySelectorAll('.tabs [data-tab]').forEach(b=>{b.classList.toggle('on',b.dataset.tab===state.tab);b.setAttribute('aria-selected',b.dataset.tab===state.tab)});fit()}
+function setTab(t){if(!TABS.includes(t))return;state.tab=t;applyTab();writeURL();const tb=document.querySelector('.toolbar');const panel=document.getElementById(t);if(tb&&panel){panel.style.scrollMarginTop=(getComputedStyle(tb).position==='sticky'?tb.offsetHeight+8:8)+'px';panel.tabIndex=-1;panel.focus({preventScroll:true});panel.scrollIntoView({behavior:'instant'})}}
+
+window.addEventListener('hashchange',()=>{const id=location.hash.slice(1);if(TABS.includes(id))setTab(id)});
 function render(){
- const V=model();VIEW=V;
- document.getElementById('app').innerHTML=storyHtml(V)+journeyHtml(V)+quarterHtml(V)+teamsHtml(V)+materialsHtml(V)+paidHtml(V)+impactHtml(V);
- activateSection(false);
- dataDetails();
- document.title=scopeName()+' · Global Campaign Playbook';
+ const V=model();VIEW=V;V.slides=slideDefs(V);
+ document.getElementById('app').innerHTML=storyHtml(V)+journeyHtml(V)+quarterHtml(V)+teamsHtml(V)+materialsHtml(V)+paidHtml(V)+impactHtml(V)+slidesHtml(V);
+ dataDetails();applyTab();
+ document.title=scopeName()+' · Integrated Campaign View';
 }
-function activateSection(scroll){
- const panels=[...document.querySelectorAll('#app > section')];
- if(!panels.length)return;
- const panel=panels.find(el=>'#'+el.id===location.hash)||panels[0];
- for(const el of panels)el.hidden=el!==panel;
- for(const link of document.querySelectorAll('.toc a')){
-   if(link.hash==='#'+panel.id)link.setAttribute('aria-current','page');
-   else link.removeAttribute('aria-current');
- }
- if(scroll){
-   panel.style.scrollMarginTop=(getComputedStyle(document.querySelector('.toolbar')).position==='sticky'?document.querySelector('.toolbar').offsetHeight+8:8)+'px';
-   panel.scrollIntoView({behavior:'instant'});panel.tabIndex=-1;panel.focus({preventScroll:true});
- }
-}
-window.addEventListener('hashchange',()=>activateSection(true));
-document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a && a.hash && a.hash===location.hash)activateSection(true)});
+// ---------- present ----------
+let cur=0;
+function showStage(){const S=VIEW.slides;cur=Math.max(0,Math.min(S.length-1,cur));document.getElementById('stageFrame').innerHTML=S[cur].html;document.getElementById('pcount').textContent=(cur+1)+' / '+S.length+' · '+S[cur].name;fit()}
+function present(i){cur=+i||0;document.body.classList.add('presenting');showStage();const st=document.getElementById('stage');if(st.requestFullscreen)st.requestFullscreen().then(()=>setTimeout(fit,100)).catch(()=>{})}
+function exitPresent(){document.body.classList.remove('presenting');if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});fit()}
+document.addEventListener('keydown',e=>{if(!document.body.classList.contains('presenting'))return;if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();cur++;showStage()}else if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();cur--;showStage()}else if(e.key==='Escape')exitPresent()});
+document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement&&document.body.classList.contains('presenting'))exitPresent();else setTimeout(fit,50)});
+document.getElementById('pPrev').onclick=()=>{cur--;showStage()};document.getElementById('pNext').onclick=()=>{cur++;showStage()};document.getElementById('pExit').onclick=exitPresent;
+document.getElementById('present').onclick=()=>present(0);
 // ---------- events ----------
+document.addEventListener('click',e=>{
+ const tb=e.target.closest('[data-tab]');if(tb){setTab(tb.dataset.tab);return}
+ const go=e.target.closest('[data-go]');if(go){setTab(go.dataset.go);return}
+ const pr=e.target.closest('[data-present]');if(pr){present(pr.dataset.present);return}
+ const dl=e.target.closest('[data-dl]');if(dl){exportDeck();return}});
 document.getElementById('app').addEventListener('click',e=>{
  const em=e.target.closest('[data-email]');if(em){openEmail(em.dataset.email);return}
- const uc=e.target.closest('.uc[data-uc]');if(uc){state.uc=uc.dataset.uc;state.camp=UCS.find(u=>u.id===state.uc).camp;fillUc();syncControls();writeURL();render();location.hash='story';activateSection(true);return}
- const q=e.target.closest('.qtab[data-q]');if(q){state.q=q.dataset.q;syncControls();writeURL();render();location.hash='quarter';activateSection(true);return}
- const m=e.target.closest('[data-mat]');if(m){matFilter=m.dataset.mat;const y=window.scrollY;render();window.scrollTo(0,y)}});
+ const uc=e.target.closest('.uc[data-uc]');if(uc){state.uc=uc.dataset.uc;state.camp=UCS.find(u=>u.id===state.uc).camp;fillUc();syncControls();writeURL();render();return}
+ const q=e.target.closest('.qtab[data-q]');if(q){state.q=q.dataset.q;syncControls();writeURL();render();return}
+ const m=e.target.closest('[data-mat]');if(m){matFilter=m.dataset.mat;render()}});
 document.getElementById('app').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches('.uc[data-uc]'))e.target.click()});
 function openEmail(id){const r=DATA.emails.get(id);if(!r)return;const d=document.getElementById('dlg');document.getElementById('dlgT').textContent=r.title;document.getElementById('dlgS').textContent='Subject: '+(r.subject||r.title)+' · Partner email, approved for use';document.getElementById('dlgO').href=r.deep;
  const html=r.html?r.html.replace(/<head>/i,'<head><base target="_blank">'):`<pre style="white-space:pre-wrap;font:14px Arial;padding:16px">${esc(r.body)}</pre>`;document.getElementById('dlgF').srcdoc=html;d.showModal()}
 document.getElementById('dlgX').onclick=()=>document.getElementById('dlg').close();
 const on=(id,k,after)=>document.getElementById(id).addEventListener('change',e=>{state[k]=e.target.value;if(after)after();writeURL();render()});
 on('fCamp','camp',()=>{fillUc()});on('fUc','uc',()=>{if(state.uc!=='all'){state.camp=UCS.find(u=>u.id===state.uc).camp;fillUc();syncControls()}});on('fFy','fy',()=>{fillQ()});on('fQ','q');on('fAud','aud');on('fGeo','geo');
-document.getElementById('reset').onclick=()=>{Object.assign(state,{camp:'all',uc:'all',fy:NOW.fy,q:String(NOW.q),aud:'all',geo:'all'});fillUc();fillQ();syncControls();writeURL();render()};
+document.getElementById('reset').onclick=()=>{Object.assign(state,{camp:'all',uc:'all',fy:NOW.fy,q:String(NOW.q),aud:'all',geo:'all',tab:'story'});fillUc();fillQ();syncControls();writeURL();render()};
 function copy(t){(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>toast('Link copied. It opens this exact view with live data.'),()=>{prompt('Copy this link:',t)})}
 document.getElementById('share').onclick=()=>copy(writeURL());
 let tt;function toast(m){const t=document.getElementById('toast');t.textContent=m;t.style.display='block';clearTimeout(tt);tt=setTimeout(()=>t.style.display='none',3500)}
@@ -577,14 +649,14 @@ function toPng(url,max=600){if(!url)return Promise.resolve(null);if(pngCache.has
 const RED='CC0000',DK='202124',GR='62656B',LN='DEDEE2';
 const CHC={content:'202124',webinar:'CC0000',paid:'5B2C83',email:'1F5FA8',nurture:'1F5FA8',partner:'1E7F4F',sales:'A15C00',regional:'0F6E6E',event:'666666',social:'0F6E6E'};
 function head(s,p,kicker,title,sub){s.background={color:'FFFFFF'};s.addShape(p.ShapeType.rect,{x:0,y:0,w:13.33,h:.09,fill:{color:RED},line:{color:RED}});s.addText(kicker.toUpperCase(),{x:.6,y:.28,w:12.1,h:.3,fontSize:11,bold:true,color:RED,charSpacing:1.5});s.addText(title,{x:.6,y:.56,w:12.1,h:.6,fontSize:26,bold:true,color:DK,fit:'shrink'});if(sub)s.addText(sub,{x:.6,y:1.14,w:12.1,h:.42,fontSize:12.5,color:GR,fit:'shrink'})}
-function foot(s,url){s.addText([{text:'Living Global Campaign Playbook · '+scopeText()+' · ',options:{}},{text:'Open the live view',options:{hyperlink:{url},color:RED}}],{x:.6,y:7.05,w:12.1,h:.3,fontSize:8.5,color:'8A8D93'})}
+function foot(s,url){s.addText([{text:'Integrated Campaign View · '+scopeText()+' · ',options:{}},{text:'Open the live view',options:{hyperlink:{url},color:RED}}],{x:.6,y:7.05,w:12.1,h:.3,fontSize:8.5,color:'8A8D93'})}
 function itemRuns(x,withWhy){return[{text:(CH[x.ch]||CH.content)[0].toUpperCase()+'  ',options:{bold:true,color:CHC[x.ch]||DK,fontSize:8.5}},{text:(x.dateLabel||fmtS(x.date))+'  ',options:{bold:true,color:GR,fontSize:9}},{text:x.title,options:{bold:true,color:DK,fontSize:10,hyperlink:x.r&&(x.r.url||x.r.hub||x.r.deep)?{url:x.r.url||x.r.hub||x.r.deep}:undefined}},...(withWhy&&x.why?[{text:'\n'+x.why,options:{color:GR,fontSize:8.5}}]:[]),{text:'\n',options:{fontSize:4}}]}
 async function buildDeck(){
  const V=VIEW;const url=writeURL();const p=new PptxGenJS();p.layout='LAYOUT_WIDE';p.title=scopeName()+' executive update';p.company='Hitachi Vantara';
  const imageUrls=[...V.W.slice(0,12).map(t=>t.img),...V.J.S.map(st=>st.lanes.flatMap(l=>l.ex).find(e=>e.r.img)?.r.img)].filter(Boolean);await Promise.all([...new Set(imageUrls)].map(url=>toPng(url)));
  const lv=level();const u=lv==='uc'?UC():null;const us=u&&ucStrat(u.id);const cs=campStrat(lv==='portfolio'?'dmr':state.camp);
  // 1 cover
- {const s=p.addSlide();s.background={color:RED};s.addText('GLOBAL CAMPAIGNS · EXECUTIVE UPDATE',{x:.7,y:1.3,w:12,h:.4,fontSize:14,bold:true,color:'FFFFFF',charSpacing:2});s.addText(scopeName(),{x:.7,y:1.8,w:12,h:1.2,fontSize:42,bold:true,color:'FFFFFF',fit:'shrink'});s.addText((lv==='uc'?CAMPS[state.camp]+' · ':'')+qName(state.fy,state.q),{x:.7,y:3.05,w:12,h:.5,fontSize:20,color:'FFFFFF'});
+ {const s=p.addSlide();s.background={color:RED};s.addText('INTEGRATED CAMPAIGNS · EXECUTIVE UPDATE',{x:.7,y:1.3,w:12,h:.4,fontSize:14,bold:true,color:'FFFFFF',charSpacing:2});s.addText(scopeName(),{x:.7,y:1.8,w:12,h:1.2,fontSize:42,bold:true,color:'FFFFFF',fit:'shrink'});s.addText((lv==='uc'?CAMPS[state.camp]+' · ':'')+qName(state.fy,state.q),{x:.7,y:3.05,w:12,h:.5,fontSize:20,color:'FFFFFF'});
   const msg=lv==='uc'?(us&&us.message):lv==='camp'?(cs&&cs.tagline):'Two global campaigns, five use cases, one integrated go-to-market.';if(msg)s.addText('“'+msg+'”',{x:.7,y:3.8,w:11.5,h:1,fontSize:18,italic:true,color:'FFFFFF',fit:'shrink'});
   const E=V.exec;const kp=[[E.assets,'assets launched'],[E.webinars,'webinars delivered'],[E.flights,'paid media flights'],[E.partner,'partner emails'],[E.sales,'Sales/SDR follow-ups']].filter(k=>k[0]>0).map(k=>k[0]+' '+k[1]).join(' · ');if(kp)s.addText(`${V.story.past?'This period':'So far this period'}: ${kp}`,{x:.7,y:5.3,w:12,h:.5,fontSize:13,color:'FFFFFF'});s.addText([{text:'Live view: ',options:{}},{text:url,options:{hyperlink:{url},color:'FFFFFF'}}],{x:.7,y:6.7,w:12,h:.35,fontSize:9,color:'FFFFFF'})}
  // 2 who and why
@@ -616,7 +688,7 @@ async function buildDeck(){
    const pick=arr.length>6?diversify(arr,6):arr;s.addText(pick.length?pick.flatMap(x=>itemRuns(x,true)):[{text:empty,options:{color:GR,fontSize:11}}],{x:X,y:2.1,w:3.95,h:4.45,valign:'top',fit:'shrink'});if(arr.length>6)s.addText('+ '+(arr.length-6)+' more in the live view',{x:X,y:6.6,w:3.95,h:.3,fontSize:9,color:RED,hyperlink:{url}})});
   foot(s,url)}
  // 6 how teams extend
- {const s=p.addSlide();head(s,p,scopeName()+' · '+qName(state.fy,state.q),'How regions, partners and Sales build on the campaign','What Global delivered, and how other teams used it or can use it.');
+ {const s=p.addSlide();head(s,p,scopeName()+' · '+qName(state.fy,state.q),'How regions, partners and Sales build on the campaign','Campaign materials and outreach available to each team.');
   const colsT=[['REGIONS',V.regions.map(g=>({text:g.g+': '+(g.fl.length||g.wb.length?[g.fl.length?g.fl.length+' paid media flights ('+g.chs.join(', ')+')':'',g.wb.length?g.wb.length+' webinars':''].filter(Boolean).join(', '):'no regional activity recorded')+(g.fl[0]?'. e.g. “'+(g.fl[0].headline||g.fl[0].title)+'”':'')+'\n\n',options:{}}))],
    ['PARTNERS',[{text:V.partnerReady.length+' live assets cleared for partner use\n'+partnerAvailability(V)+'\n\n',options:{bold:true}},...V.pem.slice(0,5).map(e=>({text:'• '+e.title+'\n',options:{hyperlink:{url:e.deep}}}))]],
    ['SALES AND SDRS',[{text:V.salesMat.length+' live assets with approved Sales or SDR follow-up\n\n',options:{bold:true}},...V.salesMat.slice(0,5).map(c=>({text:'• '+c.title+(c.sales?' (Sales email)':'')+(c.sdr?' (SDR cadence)':'')+'\n',options:{hyperlink:{url:c.sales||c.sdr||c.deep}}}))]]];
@@ -631,39 +703,6 @@ function diversify(arr,n){const by={};arr.forEach(x=>{(by[x.ch]||(by[x.ch]=[])).
 const deckName=()=>['Global-Campaigns-Update',state.camp!=='all'?state.camp.toUpperCase():'',state.uc!=='all'?state.uc.toUpperCase():'',state.fy+(state.q==='all'?'':'-Q'+state.q)].filter(Boolean).join('-')+'.pptx';
 async function exportDeck(){const b=document.getElementById('pptx');if(!window.PptxGenJS){toast('PowerPoint library did not load. Check your connection and reload.');return}b.disabled=true;const old=b.textContent;b.textContent='Building…';try{const p=await buildDeck();await p.writeFile({fileName:deckName()});toast('Executive update downloaded with today’s data.')}catch(e){console.error(e);toast('Could not build the PowerPoint: '+e.message)}finally{b.disabled=false;b.textContent=old}}
 document.getElementById('pptx').onclick=exportDeck;
-let slideIndex=0;
-const brief=document.getElementById('brief');
-function drawSlide(){
- const V=VIEW, j=V.J.S;
- const pages=[
-  ['Customer strategy', (level()==='uc'?ucStrat(state.uc)?.message:campStrat(state.camp)?.tagline)||scopeName(), V.asks.slice(0,3).map(a=>a.t)],
-  ['Customer journey','What customers experience',j.map(stage=>stage.h+' · '+(stage.lanes.flatMap(l=>l.ex).map(e=>e.r.headline||e.r.title)[0]||'See campaign guidance'))],
-  ['Quarter activity',qName(state.fy,state.q),[...V.story.H.slice(0,2).map(x=>'Delivered · '+x.title),...V.story.R.slice(0,1).map(x=>'Running · '+x.title),...V.next.slice(0,1).map(x=>'Planned · '+x.title)]],
-  ['Team activation','Put the campaign to work',[partnerAvailability(V),...V.pem.slice(0,1).map(e=>'Partner outreach · '+e.title),...V.salesMat.slice(0,1).map(c=>'Sales follow-up · '+c.title)]]
- ];
- const [label,title,items]=pages[slideIndex];
- document.getElementById('briefPage').innerHTML='<div class="kicker">'+esc(scopeName()+' · '+qName(state.fy,state.q))+'</div><p>'+esc(label)+'</p><h2>'+esc(title)+'</h2><ul>'+items.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>';
- if(slideIndex===1){
-  const route=V.J.hand.find(h=>h.m&&h.q)||V.J.hand.find(h=>h.m);
-  if(route){
-   const {m,c}=route;
-   const art=m.img||c.img;
-   const stages=[
-    ['Reach',m.headline||m.title,m.hub,m.channel],
-    ['Explore',c.title,c.url||c.deep,c.type],
-    ...(c.sales||c.sdr?[['Follow up',c.sales?'Sales outreach email':'SDR cadence',c.sales||c.sdr,'Available to the account team']]:[])
-   ];
-   document.getElementById('briefPage').innerHTML='<div class="kicker">'+esc(scopeText())+'</div><h2>From the ad to the conversation</h2><p>'+esc(route.q?'Paid media in this period':'Campaign example outside this period')+'</p><div class="brief-route">'+stages.map(([step,title,url,caption],i)=>'<div><b>'+esc(step)+'</b>'+(i===0&&art?'<img alt="Campaign artwork" onerror="this.hidden=true" src="'+esc(art)+'">':'')+'<p><a href="'+esc(url)+'" target="_blank" rel="noopener">'+esc(title)+'</a></p><small>'+esc(caption||'')+'</small></div>').join('')+'</div>';
-  }
- }
- document.getElementById('position').textContent=(slideIndex+1)+' of '+pages.length;
- document.getElementById('prevSlide').disabled=slideIndex===0;document.getElementById('nextSlide').disabled=slideIndex===pages.length-1;
-}
-document.getElementById('present').onclick=()=>{slideIndex=0;drawSlide();brief.showModal()};
-document.getElementById('prevSlide').onclick=()=>{slideIndex--;drawSlide()};
-document.getElementById('nextSlide').onclick=()=>{slideIndex++;drawSlide()};
-document.getElementById('closeBrief').onclick=()=>brief.close();
-brief.onkeydown=e=>{if(e.key==='ArrowRight')document.getElementById('nextSlide').click();if(e.key==='ArrowLeft')document.getElementById('prevSlide').click()};
 window.__playbook={state,get view(){return VIEW},data:DATA,feeds,buildDeck,deckName,fyq,qRange,render,set:(o)=>{Object.assign(state,o);fillUc();fillQ();syncControls();writeURL();render()}};
 load().catch(e=>{console.error(e);document.getElementById('app').innerHTML='<div class="empty">The playbook could not load its data: '+esc(e.message)+'</div>'});
 })();
