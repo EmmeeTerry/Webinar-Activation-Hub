@@ -1,5 +1,5 @@
 {
-  "lastRefreshed": "2026-12-07T15:53:48.070415+00:00",
+  "lastRefreshed": "2026-12-08T05:16:00.277474+00:00",
   "items": [
     {
       "id": "10-reasons-to-buy-build-or-borrow-ai-implementation-ebook-1",
@@ -19,6 +19,11 @@
       "paidMediaDate": "2026-06-01",
       "paidMediaDateDisplay": "Jun 01, 2026",
       "primaryActivation": "Paid Search, Promoted FY25",
+      "plannedActivations": [
+        "Paid Search",
+        "Promoted FY25",
+        "Paid Media"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -68,6 +73,10 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Promoted FY25",
+      "plannedActivations": [
+        "Promoted FY25",
+        "Nurture Email"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -117,6 +126,13 @@
       "paidMediaDate": "2026-06-01",
       "paidMediaDateDisplay": "Jun 01, 2026",
       "primaryActivation": "Content Syndication, Outbound Email, Paid Social, Paid Search, Sales Email",
+      "plannedActivations": [
+        "Content Syndication",
+        "Outbound Email / Email Cadence",
+        "Paid Media",
+        "Paid Search",
+        "Sales Outreach"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": "https://hitachivantara.sharepoint.com/:w:/s/GlobalCampaignsAssets505/IQBTwusLPF--SaheTQvjyKsMAYI2UcaIb-kWwgoJKJLUxLY?e=aGQ7EN",
       "outboundBannerEnterprise": "https://brand.hitachivantara.com/studio/#/designs?create=true&template=875011&page=template_preview",
@@ -170,6 +186,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Nurture Email",
+      "plannedActivations": [
+        "Nurture Email"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -219,6 +238,13 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Webinar Syndication, Outbound Email, Paid Social, Campaign Landing Page, Sales Email",
+      "plannedActivations": [
+        "Webinar Syndication",
+        "Outbound Email / Email Cadence",
+        "Paid Media",
+        "Campaign Landing Page",
+        "Sales Outreach"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -263,6 +289,15 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Content Syndication, Outbound Email, Paid Social, Paid Search, Organic Social, Campaign Landing Page, Sales Email",
+      "plannedActivations": [
+        "Content Syndication",
+        "Outbound Email / Email Cadence",
+        "Paid Media",
+        "Paid Search",
+        "Organic Social",
+        "Campaign Landing Page",
+        "Sales Outreach"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -307,6 +342,12 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Bytesize, Outbound Email, Paid Social, Sales Email",
+      "plannedActivations": [
+        "Bytesize",
+        "Outbound Email / Email Cadence",
+        "Paid Media",
+        "Sales Outreach"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": "https://hitachivantara.sharepoint.com/:w:/s/GlobalCampaignsAssets505/IQBG_qdzprNiTauct0x9IcimAU2HBE2TC4BUg1QdnfxcE24?e=yAuNyM",
       "outboundBannerEnterprise": "https://brand.hitachivantara.com/studio/#/categories?template=951055",
@@ -351,6 +392,15 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Content Syndication, Outbound Email, Paid Social, Paid Search, Organic Social, Campaign Landing Page, Sales Email",
+      "plannedActivations": [
+        "Content Syndication",
+        "Outbound Email / Email Cadence",
+        "Paid Media",
+        "Paid Search",
+        "Organic Social",
+        "Campaign Landing Page",
+        "Sales Outreach"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -395,6 +445,15 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Content Syndication, Outbound Email, Paid Social, Paid Search, Organic Social, Campaign Landing Page, Sales Email",
+      "plannedActivations": [
+        "Content Syndication",
+        "Outbound Email / Email Cadence",
+        "Paid Media",
+        "Paid Search",
+        "Organic Social",
+        "Campaign Landing Page",
+        "Sales Outreach"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -431,7 +490,7 @@
       "funnelStage": "TOFU",
       "ownerTeam": "PMM",
       "audience": "Enterprise, Midmarket",
-      "status": "In Production",
+      "status": "Live",
       "region": "Global",
       "publishDate": "2026-11-30",
       "publishDateDisplay": "Nov 30, 2026",
@@ -439,6 +498,15 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Content Syndication, Outbound Email, Paid Social, Paid Search, Organic Social, Campaign Landing Page, Sales Email",
+      "plannedActivations": [
+        "Content Syndication",
+        "Outbound Email / Email Cadence",
+        "Paid Media",
+        "Paid Search",
+        "Organic Social",
+        "Campaign Landing Page",
+        "Sales Outreach"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -452,7 +520,7 @@
       "ownerIndividual": "Richard Jew",
       "publishedByVendor": "451 Research",
       "notes": "",
-      "actionRequired": "Update status or revise publish date",
+      "actionRequired": "",
       "abstract": "451 Research Business Impact Brief - Storage pain points drive the need for AIOps-powered management",
       "webinarImage": null,
       "approvedNewsImageUrl": null,
@@ -463,7 +531,7 @@
       "partnerCampaignLink": null,
       "fiscalYear": "FY27",
       "fiscalQuarter": "Q3",
-      "issueType": "Overdue"
+      "issueType": ""
     },
     {
       "id": "451-research-vsp-360-aiops-sla-as-code-analyst-report-11",
@@ -483,6 +551,15 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Content Syndication, Outbound Email, Paid Social, Paid Search, Organic Social, Campaign Landing Page, Sales Email",
+      "plannedActivations": [
+        "Content Syndication",
+        "Outbound Email / Email Cadence",
+        "Paid Media",
+        "Paid Search",
+        "Organic Social",
+        "Campaign Landing Page",
+        "Sales Outreach"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -527,6 +604,13 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Webinar Syndication, Outbound Email, Paid Social, Campaign Landing Page, Sales Email",
+      "plannedActivations": [
+        "Webinar Syndication",
+        "Outbound Email / Email Cadence",
+        "Paid Media",
+        "Campaign Landing Page",
+        "Sales Outreach"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -571,6 +655,10 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Promoted FY25",
+      "plannedActivations": [
+        "Promoted FY25",
+        "Nurture Email"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -620,6 +708,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Nurture Email",
+      "plannedActivations": [
+        "Nurture Email"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -664,6 +755,10 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Content Syndication, Outbound Email",
+      "plannedActivations": [
+        "Content Syndication",
+        "Outbound Email / Email Cadence"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": "https://hitachivantara.sharepoint.com/:w:/s/GlobalCampaignsAssets505/IQBX8HcBp8uQTa1oA-dRultGAcDRCecBRubKimEQcEnvE6U?e=mohXFG",
       "outboundBannerEnterprise": "https://brand.hitachivantara.com/studio/#/designs?create=true&template=874285&page=template_preview",
@@ -713,6 +808,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Promoted FY25",
+      "plannedActivations": [
+        "Promoted FY25"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -757,6 +855,10 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "SDR Email Cadence, Sales Enablement",
+      "plannedActivations": [
+        "Outbound Email / Email Cadence",
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -806,6 +908,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Nurture Email",
+      "plannedActivations": [
+        "Nurture Email"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -855,6 +960,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Organic Social",
+      "plannedActivations": [
+        "Organic Social"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -899,6 +1007,10 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "SDR Email Cadence, Sales Enablement",
+      "plannedActivations": [
+        "Outbound Email / Email Cadence",
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -943,6 +1055,12 @@
       "paidMediaDate": "2026-06-01",
       "paidMediaDateDisplay": "Jun 01, 2026",
       "primaryActivation": "Outbound Email, Paid Social, Paid Search",
+      "plannedActivations": [
+        "Outbound Email / Email Cadence",
+        "Paid Media",
+        "Paid Search",
+        "Content Syndication"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": "https://hitachivantara.sharepoint.com/:w:/s/GlobalCampaignsAssets505/IQD4Ct2f8rrcSL9QGRrGWjAXAbR8RKXuFKE5SLNkUn79E94?e=72kPlG",
       "outboundBannerEnterprise": "https://brand.hitachivantara.com/studio/#/designs?create=true&template=874750&page=template_preview",
@@ -996,6 +1114,10 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Nurture Email, Sales Enablement",
+      "plannedActivations": [
+        "Nurture Email",
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -1040,6 +1162,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Nurture Email",
+      "plannedActivations": [
+        "Nurture Email"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -1083,12 +1208,21 @@
       "audience": "Enterprise",
       "status": "Planned",
       "region": "Global",
-      "publishDate": "2026-12-01",
-      "publishDateDisplay": "Dec 01, 2026",
+      "publishDate": "2026-12-18",
+      "publishDateDisplay": "Dec 18, 2026",
       "partnerUse": true,
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Content Syndication, Outbound Email, Paid Social, Paid Search, Organic Social, Campaign Landing Page, Sales Email",
+      "plannedActivations": [
+        "Content Syndication",
+        "Outbound Email / Email Cadence",
+        "Paid Media",
+        "Paid Search",
+        "Organic Social",
+        "Campaign Landing Page",
+        "Sales Outreach"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -1102,7 +1236,7 @@
       "ownerIndividual": "Sulochna Khokhrai",
       "publishedByVendor": "",
       "notes": "\u26a0\ufe0f POTENTIAL DUPLICATE \u2014 Review with \"Ai Data Foundation Roadmap Guide\" (Use Case: Data Readiness and Activation for AI). @stephanie.thompson@hitachivantara.com @sulochna.khokhrai@hitachivantara.com \u2014 Flagged by Smart Assist 10/1/2026.",
-      "actionRequired": "Update status or revise publish date",
+      "actionRequired": "",
       "abstract": "",
       "webinarImage": null,
       "approvedNewsImageUrl": null,
@@ -1113,7 +1247,7 @@
       "partnerCampaignLink": null,
       "fiscalYear": "FY27",
       "fiscalQuarter": "Q3",
-      "issueType": "Overdue"
+      "issueType": ""
     },
     {
       "id": "ai-discovery-service-booking-form-assessment-26",
@@ -1133,6 +1267,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Nurture Email",
+      "plannedActivations": [
+        "Nurture Email"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -1182,6 +1319,7 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "",
+      "plannedActivations": [],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -1226,6 +1364,11 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Webinar Syndication, Outbound Email",
+      "plannedActivations": [
+        "Webinar Syndication",
+        "Outbound Email / Email Cadence",
+        "Content Syndication"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": "https://hitachivantara.sharepoint.com/:w:/s/GlobalCampaignsAssets505/IQDUgm_JyUc1Tr9Cxl7A3PlmATmssVd4RvceVn3RYEfXtcE?e=1Lb8v4",
       "outboundBannerEnterprise": "https://brand.hitachivantara.com/studio/#/designs?create=true&template=874773&page=template_preview",
@@ -1275,6 +1418,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -1319,6 +1465,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -1363,6 +1512,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Organic Social",
+      "plannedActivations": [
+        "Organic Social"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -1407,6 +1559,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -1451,6 +1606,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Organic Social",
+      "plannedActivations": [
+        "Organic Social"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -1495,6 +1653,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -1539,6 +1700,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -1583,6 +1747,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -1627,6 +1794,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -1671,6 +1841,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Nurture Email",
+      "plannedActivations": [
+        "Nurture Email"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -1720,6 +1893,7 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "",
+      "plannedActivations": [],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -1764,6 +1938,7 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "",
+      "plannedActivations": [],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -1808,6 +1983,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Nurture Email",
+      "plannedActivations": [
+        "Nurture Email"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -1851,12 +2029,16 @@
       "audience": "Enterprise, Midmarket",
       "status": "Planned",
       "region": "Global",
-      "publishDate": "2026-11-30",
-      "publishDateDisplay": "Nov 30, 2026",
+      "publishDate": "2027-01-29",
+      "publishDateDisplay": "Jan 29, 2027",
       "partnerUse": true,
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "SDR Email Cadence, Sales Enablement",
+      "plannedActivations": [
+        "Outbound Email / Email Cadence",
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -1870,7 +2052,7 @@
       "ownerIndividual": "Macey Jones",
       "publishedByVendor": "Hitachi Vantara",
       "notes": "planned",
-      "actionRequired": "Update status or revise publish date",
+      "actionRequired": "",
       "abstract": "",
       "webinarImage": null,
       "approvedNewsImageUrl": null,
@@ -1880,8 +2062,8 @@
       "marketoOutboundImage": null,
       "partnerCampaignLink": null,
       "fiscalYear": "FY27",
-      "fiscalQuarter": "Q3",
-      "issueType": "Overdue"
+      "fiscalQuarter": "Q4",
+      "issueType": ""
     },
     {
       "id": "businesses-modernize-data-protection-with-hitachi-and-commvault-whitepaper-43",
@@ -1901,6 +2083,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -1945,6 +2130,11 @@
       "paidMediaDate": "2026-06-01",
       "paidMediaDateDisplay": "Jun 01, 2026",
       "primaryActivation": "Content Syndication, Outbound Email, Paid Social",
+      "plannedActivations": [
+        "Content Syndication",
+        "Outbound Email / Email Cadence",
+        "Paid Media"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": "https://hitachivantara.sharepoint.com/:w:/s/GlobalCampaignsAssets505/IQDRgk5tyQ52T4dO2DE3HgOiASgWr0xZZeStR8a9JinB74s?e=LUF4AA",
       "outboundBannerEnterprise": "https://brand.hitachivantara.com/studio/#/designs?create=true&template=874704&page=template_preview",
@@ -1998,6 +2188,10 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Paid Social, Campaign Landing Page",
+      "plannedActivations": [
+        "Paid Media",
+        "Campaign Landing Page"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -2042,6 +2236,10 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Paid Social, Campaign Landing Page",
+      "plannedActivations": [
+        "Paid Media",
+        "Campaign Landing Page"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -2086,6 +2284,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -2130,6 +2331,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -2174,6 +2378,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -2218,6 +2425,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "TBC",
+      "plannedActivations": [
+        "TBC"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -2262,6 +2472,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "TBC",
+      "plannedActivations": [
+        "TBC"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -2306,6 +2519,11 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Webinar Syndication, Outbound Email, Sales Email",
+      "plannedActivations": [
+        "Webinar Syndication",
+        "Outbound Email / Email Cadence",
+        "Sales Outreach"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -2350,6 +2568,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Organic Social",
+      "plannedActivations": [
+        "Organic Social"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -2394,6 +2615,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Organic Social",
+      "plannedActivations": [
+        "Organic Social"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -2438,6 +2662,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Nurture Email",
+      "plannedActivations": [
+        "Nurture Email"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -2487,6 +2714,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Organic Social",
+      "plannedActivations": [
+        "Organic Social"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -2525,12 +2755,21 @@
       "audience": "Enterprise, Midmarket",
       "status": "Planned",
       "region": "Global",
-      "publishDate": "2026-11-30",
-      "publishDateDisplay": "Nov 30, 2026",
+      "publishDate": "2027-01-13",
+      "publishDateDisplay": "Jan 13, 2027",
       "partnerUse": true,
       "paidMediaDate": "2026-10-01",
       "paidMediaDateDisplay": "Oct 01, 2026",
       "primaryActivation": "Content Syndication, Outbound Email, Paid Social, Paid Search, Organic Social, Campaign Landing Page, Sales Email",
+      "plannedActivations": [
+        "Content Syndication",
+        "Outbound Email / Email Cadence",
+        "Paid Media",
+        "Paid Search",
+        "Organic Social",
+        "Campaign Landing Page",
+        "Sales Outreach"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -2549,7 +2788,7 @@
       "ownerIndividual": "Macey Jones",
       "publishedByVendor": "Hitachi Vantara",
       "notes": "planned",
-      "actionRequired": "Update status or revise publish date",
+      "actionRequired": "",
       "abstract": "",
       "webinarImage": null,
       "approvedNewsImageUrl": null,
@@ -2559,8 +2798,8 @@
       "marketoOutboundImage": null,
       "partnerCampaignLink": null,
       "fiscalYear": "FY27",
-      "fiscalQuarter": "Q3",
-      "issueType": "Overdue"
+      "fiscalQuarter": "Q4",
+      "issueType": ""
     },
     {
       "id": "cyber-resilience-for-dummies-ebook-58",
@@ -2580,6 +2819,13 @@
       "paidMediaDate": "2026-06-01",
       "paidMediaDateDisplay": "Jun 01, 2026",
       "primaryActivation": "Content Syndication, Outbound Email, Paid Social, Paid Search, Sales Email",
+      "plannedActivations": [
+        "Content Syndication",
+        "Outbound Email / Email Cadence",
+        "Paid Media",
+        "Paid Search",
+        "Sales Outreach"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": "https://hitachivantara.sharepoint.com/:w:/s/GlobalCampaignsAssets505/IQBVRyp53O9LSr3YiGlqOAFrAZgJ5d1cpl7KNlHmpUWAPS4?e=Jb5ph7",
       "outboundBannerEnterprise": "https://brand.hitachivantara.com/studio/#/designs?create=true&template=874583&page=template_preview",
@@ -2633,6 +2879,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -2677,6 +2926,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Promoted FY25",
+      "plannedActivations": [
+        "Promoted FY25"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -2715,12 +2967,20 @@
       "audience": "Enterprise, Midmarket",
       "status": "Planned",
       "region": "Global",
-      "publishDate": "2026-11-30",
-      "publishDateDisplay": "Nov 30, 2026",
+      "publishDate": "2027-01-13",
+      "publishDateDisplay": "Jan 13, 2027",
       "partnerUse": true,
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Content Syndication, Outbound Email, Paid Social, Organic Social, Campaign Landing Page, Sales Email",
+      "plannedActivations": [
+        "Content Syndication",
+        "Outbound Email / Email Cadence",
+        "Paid Media",
+        "Organic Social",
+        "Campaign Landing Page",
+        "Sales Outreach"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -2734,7 +2994,7 @@
       "ownerIndividual": "Macey Jones",
       "publishedByVendor": "Hitachi Vantara",
       "notes": "",
-      "actionRequired": "Update status or revise publish date",
+      "actionRequired": "",
       "abstract": "",
       "webinarImage": null,
       "approvedNewsImageUrl": null,
@@ -2744,8 +3004,8 @@
       "marketoOutboundImage": null,
       "partnerCampaignLink": null,
       "fiscalYear": "FY27",
-      "fiscalQuarter": "Q3",
-      "issueType": "Overdue"
+      "fiscalQuarter": "Q4",
+      "issueType": ""
     },
     {
       "id": "cyber-resilience-vs-cybersecurity-what-leaders-need-to-know-chris-m-blog-62",
@@ -2765,6 +3025,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Organic Social",
+      "plannedActivations": [
+        "Organic Social"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -2809,6 +3072,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Promoted FY25",
+      "plannedActivations": [
+        "Promoted FY25"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -2853,6 +3119,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Nurture Email",
+      "plannedActivations": [
+        "Nurture Email"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -2896,12 +3165,21 @@
       "audience": "Enterprise, Midmarket",
       "status": "In Production",
       "region": "Global",
-      "publishDate": "2026-11-30",
-      "publishDateDisplay": "Nov 30, 2026",
+      "publishDate": "2027-01-29",
+      "publishDateDisplay": "Jan 29, 2027",
       "partnerUse": true,
       "paidMediaDate": "2026-10-01",
       "paidMediaDateDisplay": "Oct 01, 2026",
       "primaryActivation": "Content Syndication, Outbound Email, Paid Social, Paid Search, Organic Social, Campaign Landing Page, Sales Email",
+      "plannedActivations": [
+        "Content Syndication",
+        "Outbound Email / Email Cadence",
+        "Paid Media",
+        "Paid Search",
+        "Organic Social",
+        "Campaign Landing Page",
+        "Sales Outreach"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -2920,7 +3198,7 @@
       "ownerIndividual": "Nick Howell, Richard Jew",
       "publishedByVendor": "Wiley",
       "notes": "planned",
-      "actionRequired": "Update status or revise publish date",
+      "actionRequired": "",
       "abstract": "",
       "webinarImage": null,
       "approvedNewsImageUrl": null,
@@ -2930,8 +3208,8 @@
       "marketoOutboundImage": null,
       "partnerCampaignLink": null,
       "fiscalYear": "FY27",
-      "fiscalQuarter": "Q3",
-      "issueType": "Overdue"
+      "fiscalQuarter": "Q4",
+      "issueType": ""
     },
     {
       "id": "data-modernization-for-the-ai-era-simple-secure-and-sustainable-webinar-66",
@@ -2951,6 +3229,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Promoted FY25",
+      "plannedActivations": [
+        "Promoted FY25"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -2989,12 +3270,21 @@
       "audience": "Enterprise, Midmarket",
       "status": "Planned",
       "region": "Global",
-      "publishDate": "2026-12-01",
-      "publishDateDisplay": "Dec 01, 2026",
+      "publishDate": "2027-01-13",
+      "publishDateDisplay": "Jan 13, 2027",
       "partnerUse": true,
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Content Syndication, Outbound Email, Paid Social, Paid Search, Organic Social, Campaign Landing Page, Sales Email",
+      "plannedActivations": [
+        "Content Syndication",
+        "Outbound Email / Email Cadence",
+        "Paid Media",
+        "Paid Search",
+        "Organic Social",
+        "Campaign Landing Page",
+        "Sales Outreach"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -3008,7 +3298,7 @@
       "ownerIndividual": "Macey Jones, Steven Garbrecht",
       "publishedByVendor": "Hitachi Vantara",
       "notes": "",
-      "actionRequired": "Update status or revise publish date",
+      "actionRequired": "",
       "abstract": "",
       "webinarImage": null,
       "approvedNewsImageUrl": null,
@@ -3018,8 +3308,8 @@
       "marketoOutboundImage": null,
       "partnerCampaignLink": null,
       "fiscalYear": "FY27",
-      "fiscalQuarter": "Q3",
-      "issueType": "Overdue"
+      "fiscalQuarter": "Q4",
+      "issueType": ""
     },
     {
       "id": "data-resilience-as-a-service-solution-profile-solution-profile-68",
@@ -3033,12 +3323,15 @@
       "audience": "Enterprise, Midmarket",
       "status": "In Production",
       "region": "Global",
-      "publishDate": "2026-12-01",
-      "publishDateDisplay": "Dec 01, 2026",
+      "publishDate": "2027-01-13",
+      "publishDateDisplay": "Jan 13, 2027",
       "partnerUse": false,
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -3052,7 +3345,7 @@
       "ownerIndividual": "Macey Jones, Steven Garbrecht",
       "publishedByVendor": "Hitachi Vantara",
       "notes": "",
-      "actionRequired": "Update status or revise publish date",
+      "actionRequired": "",
       "abstract": "",
       "webinarImage": null,
       "approvedNewsImageUrl": null,
@@ -3062,8 +3355,8 @@
       "marketoOutboundImage": null,
       "partnerCampaignLink": null,
       "fiscalYear": "FY27",
-      "fiscalQuarter": "Q3",
-      "issueType": "Overdue"
+      "fiscalQuarter": "Q4",
+      "issueType": ""
     },
     {
       "id": "data-resilience-assessment-emea-pilot-only-assessment-69",
@@ -3083,6 +3376,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "TBC",
+      "plannedActivations": [
+        "TBC"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -3121,12 +3417,19 @@
       "audience": "Enterprise, Midmarket",
       "status": "In Production",
       "region": "Global",
-      "publishDate": "2026-12-10",
-      "publishDateDisplay": "Dec 10, 2026",
+      "publishDate": "2027-06-24",
+      "publishDateDisplay": "Jun 24, 2027",
       "partnerUse": true,
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Webinar Syndication, Outbound Email, Paid Social, Campaign Landing Page, Sales Email",
+      "plannedActivations": [
+        "Webinar Syndication",
+        "Outbound Email / Email Cadence",
+        "Paid Media",
+        "Campaign Landing Page",
+        "Sales Outreach"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -3149,8 +3452,8 @@
       "newsPublishedDate": null,
       "marketoOutboundImage": null,
       "partnerCampaignLink": null,
-      "fiscalYear": "FY27",
-      "fiscalQuarter": "Q3",
+      "fiscalYear": "FY28",
+      "fiscalQuarter": "Q1",
       "issueType": ""
     },
     {
@@ -3171,6 +3474,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Webinar Syndication",
+      "plannedActivations": [
+        "Webinar Syndication"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -3215,6 +3521,10 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Outbound Email, Nurture Email",
+      "plannedActivations": [
+        "Outbound Email / Email Cadence",
+        "Nurture Email"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": "https://hitachivantara.sharepoint.com/:w:/s/GlobalCampaignsAssets505/IQBTbog0hp6KQo2ibEAlRzXSAcTa3NBD3Hy26twWyoifIEo?e=gQa1FM",
       "outboundBannerEnterprise": "https://brand.hitachivantara.com/studio/#/designs?create=true&template=874585&page=template_preview",
@@ -3264,6 +3574,10 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "SDR Email Cadence, Sales Enablement",
+      "plannedActivations": [
+        "Outbound Email / Email Cadence",
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -3313,6 +3627,15 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Content Syndication, Outbound Email, Paid Social, Paid Search, Organic Social, Campaign Landing Page, Sales Email",
+      "plannedActivations": [
+        "Content Syndication",
+        "Outbound Email / Email Cadence",
+        "Paid Media",
+        "Paid Search",
+        "Organic Social",
+        "Campaign Landing Page",
+        "Sales Outreach"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": "https://hitachivantara.sharepoint.com/:w:/s/GlobalCampaignsAssets505/IQDQ7qMpRwr4RqdPJ0g7tsg9ATuHwWQQ16sS6jfiHS0bYgs?e=j7p0Qu",
       "outboundBannerEnterprise": "https://brand.hitachivantara.com/studio/#/designs?create=true&template=960925&page=template_preview",
@@ -3357,6 +3680,7 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "",
+      "plannedActivations": [],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -3401,6 +3725,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Promoted FY25",
+      "plannedActivations": [
+        "Promoted FY25"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -3445,6 +3772,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "TBC",
+      "plannedActivations": [
+        "TBC"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -3489,6 +3819,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Organic Social",
+      "plannedActivations": [
+        "Organic Social"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -3533,6 +3866,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -3577,6 +3913,14 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Content Syndication, Webinar Syndication, Outbound Email, Paid Social, Organic Social, Campaign Landing Page",
+      "plannedActivations": [
+        "Content Syndication",
+        "Webinar Syndication",
+        "Outbound Email / Email Cadence",
+        "Paid Media",
+        "Organic Social",
+        "Campaign Landing Page"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -3621,6 +3965,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -3665,6 +4012,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -3709,6 +4059,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -3753,6 +4106,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -3797,6 +4153,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Organic Social",
+      "plannedActivations": [
+        "Organic Social"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -3841,6 +4200,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -3885,6 +4247,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Promoted FY25",
+      "plannedActivations": [
+        "Promoted FY25"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -3929,6 +4294,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "SDR Email Cadence",
+      "plannedActivations": [
+        "Outbound Email / Email Cadence"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -3978,6 +4346,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Nurture Email",
+      "plannedActivations": [
+        "Nurture Email"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -4027,6 +4398,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Organic Social",
+      "plannedActivations": [
+        "Organic Social"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -4071,6 +4445,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Organic Social",
+      "plannedActivations": [
+        "Organic Social"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -4115,6 +4492,11 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Content Syndication, Outbound Email, Paid Search",
+      "plannedActivations": [
+        "Content Syndication",
+        "Outbound Email / Email Cadence",
+        "Paid Search"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": "https://hitachivantara.sharepoint.com/:w:/s/GlobalCampaignsAssets505/IQBtxTRNC4uoT61AdPe7p2LkAdz1yUu9Lol85gUnOeEJ5dE?e=3Diyyo",
       "outboundBannerEnterprise": "https://brand.hitachivantara.com/studio/#/designs?create=true&template=874711&page=template_preview",
@@ -4164,6 +4546,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Outbound Email",
+      "plannedActivations": [
+        "Outbound Email / Email Cadence"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": "https://hitachivantara.sharepoint.com/:w:/s/GlobalCampaignsAssets505/IQCR1HEGY2RMRYYIKK_f7DVjARENWzgBLil47ND8SbB4ujQ?e=rQnKo0",
       "outboundBannerEnterprise": "https://brand.hitachivantara.com/studio/#/designs?create=true&template=875012&page=template_preview",
@@ -4208,6 +4593,10 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Webinar Syndication",
+      "plannedActivations": [
+        "Webinar Syndication",
+        "Content Syndication"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -4257,6 +4646,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Organic Social",
+      "plannedActivations": [
+        "Organic Social"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -4301,6 +4693,11 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Content Syndication, Outbound Email, Nurture Email",
+      "plannedActivations": [
+        "Content Syndication",
+        "Outbound Email / Email Cadence",
+        "Nurture Email"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -4345,6 +4742,13 @@
       "paidMediaDate": "2026-06-01",
       "paidMediaDateDisplay": "Jun 01, 2026",
       "primaryActivation": "Webinar Syndication, Outbound Email, Paid Social, Sales Email",
+      "plannedActivations": [
+        "Webinar Syndication",
+        "Outbound Email / Email Cadence",
+        "Paid Media",
+        "Sales Outreach",
+        "Content Syndication"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": "https://hitachivantara.sharepoint.com/:w:/s/GlobalCampaignsAssets505/IQDEwkYjYWR6Qa3XN3dCIc6tAeU8AbHQBeYUmishiTZwMiU?e=t6ic1c",
       "outboundBannerEnterprise": "https://brand.hitachivantara.com/studio/#/designs?create=true&template=874703&page=template_preview",
@@ -4398,6 +4802,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Organic Social",
+      "plannedActivations": [
+        "Organic Social"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -4442,6 +4849,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -4486,6 +4896,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -4530,6 +4943,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Nurture Email",
+      "plannedActivations": [
+        "Nurture Email"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": "https://brand.hitachivantara.com/guidelines/guide/00542d60-e1a7-4da7-9e5f-133c03191dbc/page/22f0aed8-642a-42fb-8a9f-f0758cd0355c",
       "outboundBannerEnterprise": null,
@@ -4574,6 +4990,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "TBC",
+      "plannedActivations": [
+        "TBC"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -4618,6 +5037,14 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Content Syndication, Outbound Email, Paid Search, Organic Social, Campaign Landing Page, Sales Email",
+      "plannedActivations": [
+        "Content Syndication",
+        "Outbound Email / Email Cadence",
+        "Paid Search",
+        "Organic Social",
+        "Campaign Landing Page",
+        "Sales Outreach"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": "https://hitachivantara.sharepoint.com/:w:/s/GlobalCampaignsAssets505/IQBKBtRpcgYJQaCFgZnBwiajAWaA_yaLSnpMrZWsM7jRfn8?e=1E6Mja",
       "outboundBannerEnterprise": "https://brand.hitachivantara.com/studio/categories/127666?template=1005790",
@@ -4662,6 +5089,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Nurture Email",
+      "plannedActivations": [
+        "Nurture Email"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -4711,6 +5141,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -4755,6 +5188,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -4799,6 +5235,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -4843,6 +5282,10 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Nurture Email, Sales Enablement",
+      "plannedActivations": [
+        "Nurture Email",
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -4892,6 +5335,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -4936,6 +5382,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -4980,6 +5429,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Outbound Email",
+      "plannedActivations": [
+        "Outbound Email / Email Cadence"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": "https://hitachivantara.sharepoint.com/:w:/s/GlobalCampaignsAssets505/IQDuQ3QbekURQadhuPi-bt4JARFaqBu_2V1qgvRY_ptLiDI?e=H6htma",
       "outboundBannerEnterprise": "https://brand.hitachivantara.com/studio/#/designs?create=true&template=874584&page=template_preview",
@@ -5024,6 +5476,10 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "SDR Email Cadence, Sales Enablement",
+      "plannedActivations": [
+        "Outbound Email / Email Cadence",
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -5073,6 +5529,10 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Outbound Email, Sales Enablement",
+      "plannedActivations": [
+        "Outbound Email / Email Cadence",
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": "https://hitachivantara.sharepoint.com/:w:/s/GlobalCampaignsAssets505/IQBexCuwlOs6RqiP6LPb7dYsAdU4fxzri7G5zXtcgIr9ADs?e=bsqKCV",
       "outboundBannerEnterprise": "https://brand.hitachivantara.com/studio/#/designs?create=true&template=874712&page=template_preview",
@@ -5117,6 +5577,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -5161,6 +5624,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -5205,6 +5671,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -5249,6 +5718,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -5293,6 +5765,10 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "SDR Email Cadence, Sales Enablement",
+      "plannedActivations": [
+        "Outbound Email / Email Cadence",
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -5342,6 +5818,10 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Nurture Email, Sales Enablement",
+      "plannedActivations": [
+        "Nurture Email",
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -5391,6 +5871,10 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "SDR Email Cadence, Sales Enablement",
+      "plannedActivations": [
+        "Outbound Email / Email Cadence",
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -5440,6 +5924,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "SDR Email Cadence",
+      "plannedActivations": [
+        "Outbound Email / Email Cadence"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -5489,6 +5976,10 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "SDR Email Cadence, Sales Enablement",
+      "plannedActivations": [
+        "Outbound Email / Email Cadence",
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -5538,6 +6029,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -5582,6 +6076,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Organic Social",
+      "plannedActivations": [
+        "Organic Social"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -5626,6 +6123,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -5670,6 +6170,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -5714,6 +6217,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -5758,6 +6264,11 @@
       "paidMediaDate": "2026-06-01",
       "paidMediaDateDisplay": "Jun 01, 2026",
       "primaryActivation": "Content Syndication, Outbound Email, Paid Social",
+      "plannedActivations": [
+        "Content Syndication",
+        "Outbound Email / Email Cadence",
+        "Paid Media"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": "https://hitachivantara.sharepoint.com/:w:/s/GlobalCampaignsAssets505/IQCrNnpMl9zSQ4CtRkqY93lEAbp2T1-6lAzxeFdVNoBS61k?e=o673Wc",
       "outboundBannerEnterprise": "https://brand.hitachivantara.com/studio/#/designs?create=true&template=874290&page=template_preview",
@@ -5811,6 +6322,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -5855,6 +6369,10 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Nurture Email, Sales Enablement",
+      "plannedActivations": [
+        "Nurture Email",
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -5904,6 +6422,10 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "SDR Email Cadence, Sales Enablement",
+      "plannedActivations": [
+        "Outbound Email / Email Cadence",
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -5953,6 +6475,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -5997,6 +6522,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -6041,6 +6569,12 @@
       "paidMediaDate": "2026-06-01",
       "paidMediaDateDisplay": "Jun 01, 2026",
       "primaryActivation": "Content Syndication, Outbound Email, Paid Social, Paid Search",
+      "plannedActivations": [
+        "Content Syndication",
+        "Outbound Email / Email Cadence",
+        "Paid Media",
+        "Paid Search"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": "https://hitachivantara.sharepoint.com/:w:/s/GlobalCampaignsAssets505/IQAYdRFFPzI6R45xi7YRbr30AYHatzM0Ajp9-xTOV37TAVI?e=BPYanr",
       "outboundBannerEnterprise": "https://brand.hitachivantara.com/studio/#/designs?create=true&template=874327&page=template_preview",
@@ -6094,6 +6628,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Organic Social",
+      "plannedActivations": [
+        "Organic Social"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -6138,6 +6675,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Nurture Email",
+      "plannedActivations": [
+        "Nurture Email"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -6182,6 +6722,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Nurture Email",
+      "plannedActivations": [
+        "Nurture Email"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -6231,6 +6774,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Nurture Email",
+      "plannedActivations": [
+        "Nurture Email"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -6280,6 +6826,10 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Content Syndication, Nurture Email",
+      "plannedActivations": [
+        "Content Syndication",
+        "Nurture Email"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -6333,6 +6883,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -6377,6 +6930,13 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Webinar Syndication, Outbound Email, Paid Social, Campaign Landing Page, Sales Email",
+      "plannedActivations": [
+        "Webinar Syndication",
+        "Outbound Email / Email Cadence",
+        "Paid Media",
+        "Campaign Landing Page",
+        "Sales Outreach"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -6421,6 +6981,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "TBC",
+      "plannedActivations": [
+        "TBC"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -6465,6 +7028,15 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Content Syndication, Outbound Email, Paid Social, Paid Search, Organic Social, Campaign Landing Page, Sales Email",
+      "plannedActivations": [
+        "Content Syndication",
+        "Outbound Email / Email Cadence",
+        "Paid Media",
+        "Paid Search",
+        "Organic Social",
+        "Campaign Landing Page",
+        "Sales Outreach"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -6509,6 +7081,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Promoted FY25",
+      "plannedActivations": [
+        "Promoted FY25"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -6536,23 +7111,28 @@
       "issueType": ""
     },
     {
-      "id": "influencer-fireside-chat-webinar-145",
-      "title": "Influencer Fireside chat | Webinar",
-      "url": null,
+      "id": "avoiding-technology-cul-de-sacs-building-an-adaptable-foundation-for-ai-webinar-145",
+      "title": "Avoiding Technology Cul-de-Sacs: Building an Adaptable Foundation for AI | Webinar",
+      "url": "https://www.brighttalk.com/webcast/12821/680636",
       "type": "Webinar",
       "campaign": "Data Modernization & Resilience",
       "useCase": "Data Platform Architectures & Economics",
       "funnelStage": "MOFU",
       "ownerTeam": "Regional Marketing",
-      "audience": "",
-      "status": "In Production",
+      "audience": "Enterprise, Midmarket",
+      "status": "Live",
       "region": "AMER",
-      "publishDate": "2026-12-03",
-      "publishDateDisplay": "Dec 03, 2026",
+      "publishDate": "2026-11-27",
+      "publishDateDisplay": "Nov 27, 2026",
       "partnerUse": false,
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Outbound Email, Paid Social, Sales Email",
+      "plannedActivations": [
+        "Outbound Email / Email Cadence",
+        "Paid Media",
+        "Sales Outreach"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -6566,8 +7146,8 @@
       "ownerIndividual": "Sakina Peshawarwala",
       "publishedByVendor": "",
       "notes": "",
-      "actionRequired": "Update status or revise publish date",
-      "abstract": "",
+      "actionRequired": "",
+      "abstract": "The discussion focuses on six areas: AI infrastructure planning, avoiding technology cul-de-sacs, architecting for flexibility, making information accessible across mainframe/open-systems/cloud environments, adapting to changing workloads, and practical questions to consider before major infrastructure investments.",
       "webinarImage": null,
       "approvedNewsImageUrl": null,
       "newsAnnouncement": "Not Requested",
@@ -6577,7 +7157,7 @@
       "partnerCampaignLink": null,
       "fiscalYear": "FY27",
       "fiscalQuarter": "Q3",
-      "issueType": "Overdue"
+      "issueType": ""
     },
     {
       "id": "infrastructure-modernization-maturity-scorecard-assessment-146",
@@ -6597,6 +7177,12 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Outbound Email, Paid Social, Organic Social, Campaign Landing Page",
+      "plannedActivations": [
+        "Outbound Email / Email Cadence",
+        "Paid Media",
+        "Organic Social",
+        "Campaign Landing Page"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -6641,6 +7227,13 @@
       "paidMediaDate": "2026-06-04",
       "paidMediaDateDisplay": "Jun 04, 2026",
       "primaryActivation": "Webinar Syndication, Outbound Email, Paid Social, Sales Email",
+      "plannedActivations": [
+        "Webinar Syndication",
+        "Outbound Email / Email Cadence",
+        "Paid Media",
+        "Sales Outreach",
+        "Content Syndication"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": "https://brand.hitachivantara.com/guidelines/guide/207608cc-f422-4ffc-93b5-773dcdece4fb/page/7a2ed2c6-3b66-4ad4-ac47-e300d6d10135",
       "outboundBannerEnterprise": "https://brand.hitachivantara.com/studio/#/designs?create=true&template=874995&page=template_preview",
@@ -6694,6 +7287,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -6738,6 +7334,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -6782,6 +7381,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "SDR Email Cadence",
+      "plannedActivations": [
+        "Outbound Email / Email Cadence"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -6826,6 +7428,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -6870,6 +7475,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Organic Social",
+      "plannedActivations": [
+        "Organic Social"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -6914,6 +7522,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Nurture Email",
+      "plannedActivations": [
+        "Nurture Email"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -6963,6 +7574,10 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Outbound Email, Paid Social",
+      "plannedActivations": [
+        "Outbound Email / Email Cadence",
+        "Paid Media"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -7007,6 +7622,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -7051,6 +7669,10 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "SDR Email Cadence, Sales Enablement",
+      "plannedActivations": [
+        "Outbound Email / Email Cadence",
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -7095,6 +7717,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -7139,6 +7764,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Nurture Email",
+      "plannedActivations": [
+        "Nurture Email"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -7188,6 +7816,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Nurture Email",
+      "plannedActivations": [
+        "Nurture Email"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -7237,6 +7868,10 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Outbound Email, Sales Email",
+      "plannedActivations": [
+        "Outbound Email / Email Cadence",
+        "Sales Outreach"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": "https://hitachivantara.sharepoint.com/:w:/s/GlobalCampaignsAssets505/IQB61ZrhPBDpT6XnOqMOsFyBATFM7M9XPwcGTNfMX937rCQ?e=7ljgjC",
       "outboundBannerEnterprise": "https://brand.hitachivantara.com/studio/#/designs?create=true&template=874774&page=template_preview",
@@ -7281,6 +7916,10 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement",
+        "Nurture Email"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -7330,6 +7969,10 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Nurture Email, Sales Email",
+      "plannedActivations": [
+        "Nurture Email",
+        "Sales Outreach"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -7374,6 +8017,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -7418,6 +8064,12 @@
       "paidMediaDate": "2026-06-01",
       "paidMediaDateDisplay": "Jun 01, 2026",
       "primaryActivation": "Webinar Syndication, Nurture Email, Paid Social",
+      "plannedActivations": [
+        "Webinar Syndication",
+        "Nurture Email",
+        "Paid Media",
+        "Content Syndication"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -7475,6 +8127,10 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement",
+        "Outbound Email / Email Cadence"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -7524,6 +8180,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -7568,6 +8227,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -7612,6 +8274,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -7656,6 +8321,10 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Content Syndication, Outbound Email",
+      "plannedActivations": [
+        "Content Syndication",
+        "Outbound Email / Email Cadence"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": "https://hitachivantara.sharepoint.com/:w:/s/GlobalCampaignsAssets505/IQCLZ_xU4TYiTKdUjaKBqiPQAaSYZgV1P4g2ljmuWhlgmCU?e=G2GqLm",
       "outboundBannerEnterprise": "https://brand.hitachivantara.com/studio/#/designs?create=true&template=874286&page=template_preview",
@@ -7705,6 +8374,15 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Content Syndication, Outbound Email, Paid Social, Paid Search, Organic Social, Campaign Landing Page, Sales Email",
+      "plannedActivations": [
+        "Content Syndication",
+        "Outbound Email / Email Cadence",
+        "Paid Media",
+        "Paid Search",
+        "Organic Social",
+        "Campaign Landing Page",
+        "Sales Outreach"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -7749,6 +8427,14 @@
       "paidMediaDate": "2026-09-14",
       "paidMediaDateDisplay": "Sep 14, 2026",
       "primaryActivation": "Bytesize, Webinar Syndication, Outbound Email, Paid Social, Organic Social, Sales Email",
+      "plannedActivations": [
+        "Bytesize",
+        "Webinar Syndication",
+        "Outbound Email / Email Cadence",
+        "Paid Media",
+        "Organic Social",
+        "Sales Outreach"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": "https://brand.hitachivantara.com/guidelines/guide/00542d60-e1a7-4da7-9e5f-133c03191dbc/page/e1ce0b1f-5759-4c1a-9b0b-3982483807cf",
       "outboundBannerEnterprise": "https://brand.hitachivantara.com/studio/#/designs?create=true&template=942454&page=template_preview",
@@ -7798,6 +8484,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -7842,6 +8531,15 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Content Syndication, Outbound Email, Paid Social, Paid Search, Organic Social, Campaign Landing Page, Sales Email",
+      "plannedActivations": [
+        "Content Syndication",
+        "Outbound Email / Email Cadence",
+        "Paid Media",
+        "Paid Search",
+        "Organic Social",
+        "Campaign Landing Page",
+        "Sales Outreach"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -7886,6 +8584,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "TBC",
+      "plannedActivations": [
+        "TBC"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -7930,6 +8631,10 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Nurture Email, Sales Enablement",
+      "plannedActivations": [
+        "Nurture Email",
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -7979,6 +8684,13 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Webinar Syndication, Outbound Email, Paid Social, Organic Social, Sales Email",
+      "plannedActivations": [
+        "Webinar Syndication",
+        "Outbound Email / Email Cadence",
+        "Paid Media",
+        "Organic Social",
+        "Sales Outreach"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": "https://hitachivantara.sharepoint.com/:w:/s/GlobalCampaignsAssets505/IQBFJAxcyf2ERJtivwicTpksAUGE1rjFZ1uF2PltCGez5OQ?e=FoPZg8",
       "outboundBannerEnterprise": "https://brand.hitachivantara.com/studio/#/designs?create=true&template=979409&page=template_preview",
@@ -8023,6 +8735,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Outbound Email",
+      "plannedActivations": [
+        "Outbound Email / Email Cadence"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -8067,6 +8782,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Nurture Email",
+      "plannedActivations": [
+        "Nurture Email"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -8116,6 +8834,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -8160,6 +8881,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -8204,6 +8928,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Nurture Email",
+      "plannedActivations": [
+        "Nurture Email"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -8248,6 +8975,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Organic Social",
+      "plannedActivations": [
+        "Organic Social"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -8292,6 +9022,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Organic Social",
+      "plannedActivations": [
+        "Organic Social"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -8336,6 +9069,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Organic Social",
+      "plannedActivations": [
+        "Organic Social"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -8380,6 +9116,10 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "SDR Email Cadence, Sales Enablement",
+      "plannedActivations": [
+        "Outbound Email / Email Cadence",
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -8429,6 +9169,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Promoted FY25",
+      "plannedActivations": [
+        "Promoted FY25"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -8473,6 +9216,13 @@
       "paidMediaDate": "2026-06-01",
       "paidMediaDateDisplay": "Jun 01, 2026",
       "primaryActivation": "Webinar Syndication, Outbound Email, Paid Social, Sales Email",
+      "plannedActivations": [
+        "Webinar Syndication",
+        "Outbound Email / Email Cadence",
+        "Paid Media",
+        "Sales Outreach",
+        "Content Syndication"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": "https://brand.hitachivantara.com/guidelines/guide/00542d60-e1a7-4da7-9e5f-133c03191dbc/page/e5dcf9d5-8b2a-4907-86cf-6a7658fc8e08",
       "outboundBannerEnterprise": null,
@@ -8526,6 +9276,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -8570,6 +9323,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -8614,6 +9370,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Promoted FY25",
+      "plannedActivations": [
+        "Promoted FY25"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -8658,6 +9417,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -8702,6 +9464,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -8746,6 +9511,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -8790,6 +9558,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "SDR Email Cadence",
+      "plannedActivations": [
+        "Outbound Email / Email Cadence"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -8839,6 +9610,12 @@
       "paidMediaDate": "2026-06-01",
       "paidMediaDateDisplay": "Jun 01, 2026",
       "primaryActivation": "Content Syndication, Outbound Email, Paid Social, Paid Search",
+      "plannedActivations": [
+        "Content Syndication",
+        "Outbound Email / Email Cadence",
+        "Paid Media",
+        "Paid Search"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -8892,6 +9669,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -8936,6 +9716,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -8980,6 +9763,10 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Nurture Email, Sales Email",
+      "plannedActivations": [
+        "Nurture Email",
+        "Sales Outreach"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -9024,6 +9811,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Organic Social",
+      "plannedActivations": [
+        "Organic Social"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -9068,6 +9858,10 @@
       "paidMediaDate": "2026-06-01",
       "paidMediaDateDisplay": "Jun 01, 2026",
       "primaryActivation": "Promoted FY25",
+      "plannedActivations": [
+        "Promoted FY25",
+        "Paid Media"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -9117,6 +9911,15 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Content Syndication, Outbound Email, Paid Social, Paid Search, Partner Activation, Organic Social, Sales Email",
+      "plannedActivations": [
+        "Content Syndication",
+        "Outbound Email / Email Cadence",
+        "Paid Media",
+        "Paid Search",
+        "Partner Activation",
+        "Organic Social",
+        "Sales Outreach"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -9161,6 +9964,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -9205,6 +10011,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -9249,6 +10058,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -9293,6 +10105,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -9337,6 +10152,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -9381,6 +10199,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Organic Social",
+      "plannedActivations": [
+        "Organic Social"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -9425,6 +10246,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -9469,6 +10293,11 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Outbound Email, Paid Social, Organic Social",
+      "plannedActivations": [
+        "Outbound Email / Email Cadence",
+        "Paid Media",
+        "Organic Social"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -9513,6 +10342,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Organic Social",
+      "plannedActivations": [
+        "Organic Social"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -9557,6 +10389,13 @@
       "paidMediaDate": "2026-06-01",
       "paidMediaDateDisplay": "Jun 01, 2026",
       "primaryActivation": "Webinar Syndication, Outbound Email, Paid Social, Sales Email",
+      "plannedActivations": [
+        "Webinar Syndication",
+        "Outbound Email / Email Cadence",
+        "Paid Media",
+        "Sales Outreach",
+        "Content Syndication"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": "https://brand.hitachivantara.com/guidelines/guide/00542d60-e1a7-4da7-9e5f-133c03191dbc/page/e1ce0b1f-5759-4c1a-9b0b-3982483807cf",
       "outboundBannerEnterprise": "https://brand.hitachivantara.com/studio/#/designs?create=true&template=874326&page=template_preview",
@@ -9610,6 +10449,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Nurture Email",
+      "plannedActivations": [
+        "Nurture Email"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -9659,6 +10501,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -9703,6 +10548,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Nurture Email",
+      "plannedActivations": [
+        "Nurture Email"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -9747,6 +10595,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Nurture Email",
+      "plannedActivations": [
+        "Nurture Email"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -9796,6 +10647,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Nurture Email",
+      "plannedActivations": [
+        "Nurture Email"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -9840,6 +10694,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Nurture Email",
+      "plannedActivations": [
+        "Nurture Email"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -9884,6 +10741,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Organic Social",
+      "plannedActivations": [
+        "Organic Social"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -9928,6 +10788,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Organic Social",
+      "plannedActivations": [
+        "Organic Social"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -9972,6 +10835,10 @@
       "paidMediaDate": "2026-06-01",
       "paidMediaDateDisplay": "Jun 01, 2026",
       "primaryActivation": "Outbound Email, Paid Social",
+      "plannedActivations": [
+        "Outbound Email / Email Cadence",
+        "Paid Media"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -10021,6 +10888,11 @@
       "paidMediaDate": "2026-06-01",
       "paidMediaDateDisplay": "Jun 01, 2026",
       "primaryActivation": "Content Syndication, Outbound Email, Paid Social",
+      "plannedActivations": [
+        "Content Syndication",
+        "Outbound Email / Email Cadence",
+        "Paid Media"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": "https://hitachivantara.sharepoint.com/:w:/s/GlobalCampaignsAssets505/IQDBtr1mPudiSoZYOlgNyP0RAZdjiVucTDux0bGShn5bvy0?e=S2imaU",
       "outboundBannerEnterprise": "https://brand.hitachivantara.com/studio/#/designs?create=true&template=874909&page=template_preview",
@@ -10074,6 +10946,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Organic Social",
+      "plannedActivations": [
+        "Organic Social"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -10118,6 +10993,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "TBC",
+      "plannedActivations": [
+        "TBC"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -10162,6 +11040,10 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Nurture Email, Sales Enablement",
+      "plannedActivations": [
+        "Nurture Email",
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -10211,6 +11093,10 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Nurture Email, Sales Enablement",
+      "plannedActivations": [
+        "Nurture Email",
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -10255,6 +11141,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -10299,6 +11188,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -10343,6 +11235,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -10387,6 +11282,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -10431,6 +11329,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -10475,6 +11376,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -10519,6 +11423,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -10563,6 +11470,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -10607,6 +11517,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -10651,6 +11564,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -10695,6 +11611,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Organic Social",
+      "plannedActivations": [
+        "Organic Social"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -10739,6 +11658,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -10783,6 +11705,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -10827,6 +11752,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -10871,6 +11799,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -10915,6 +11846,12 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Webinar Syndication, Outbound Email, Sales Email",
+      "plannedActivations": [
+        "Webinar Syndication",
+        "Outbound Email / Email Cadence",
+        "Sales Outreach",
+        "Content Syndication"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": "https://hitachivantara.sharepoint.com/:f:/s/GlobalCampaignsAssets505/IgDvXXOHwB0QTZr954NvYpGiAfsBxNWiWByU1vO2MGqi8u4?e=WQaNjz",
       "outboundBannerEnterprise": null,
@@ -10964,6 +11901,10 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "SDR Email Cadence, Sales Enablement",
+      "plannedActivations": [
+        "Outbound Email / Email Cadence",
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -11013,6 +11954,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -11057,6 +12001,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Organic Social",
+      "plannedActivations": [
+        "Organic Social"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -11101,6 +12048,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -11145,6 +12095,10 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "SDR Email Cadence, Sales Enablement",
+      "plannedActivations": [
+        "Outbound Email / Email Cadence",
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -11189,6 +12143,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -11233,6 +12190,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -11277,6 +12237,11 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Content Syndication, Paid Social, Campaign Landing Page",
+      "plannedActivations": [
+        "Content Syndication",
+        "Paid Media",
+        "Campaign Landing Page"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -11321,6 +12286,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "TBC",
+      "plannedActivations": [
+        "TBC"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -11365,6 +12333,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Nurture Email",
+      "plannedActivations": [
+        "Nurture Email"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -11409,6 +12380,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Organic Social",
+      "plannedActivations": [
+        "Organic Social"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -11453,6 +12427,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Organic Social",
+      "plannedActivations": [
+        "Organic Social"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -11497,6 +12474,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Nurture Email",
+      "plannedActivations": [
+        "Nurture Email"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -11541,6 +12521,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Organic Social",
+      "plannedActivations": [
+        "Organic Social"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -11585,6 +12568,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Nurture Email",
+      "plannedActivations": [
+        "Nurture Email"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -11634,6 +12620,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Organic Social",
+      "plannedActivations": [
+        "Organic Social"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -11678,6 +12667,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Organic Social",
+      "plannedActivations": [
+        "Organic Social"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -11722,6 +12714,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Organic Social",
+      "plannedActivations": [
+        "Organic Social"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -11766,6 +12761,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -11810,6 +12808,10 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Outbound Email, Sales Email",
+      "plannedActivations": [
+        "Outbound Email / Email Cadence",
+        "Sales Outreach"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -11854,6 +12856,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -11898,6 +12903,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Sales Enablement",
+      "plannedActivations": [
+        "Sales Enablement"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -11942,6 +12950,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Nurture Email",
+      "plannedActivations": [
+        "Nurture Email"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -11991,6 +13002,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Organic Social",
+      "plannedActivations": [
+        "Organic Social"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -12035,6 +13049,10 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Paid Social, Organic Social",
+      "plannedActivations": [
+        "Paid Media",
+        "Organic Social"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -12079,6 +13097,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Organic Social",
+      "plannedActivations": [
+        "Organic Social"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -12123,6 +13144,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Organic Social",
+      "plannedActivations": [
+        "Organic Social"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -12167,6 +13191,15 @@
       "paidMediaDate": "2026-12-01",
       "paidMediaDateDisplay": "Dec 01, 2026",
       "primaryActivation": "Content Syndication, Outbound Email, Paid Social, Paid Search, Organic Social, Sales Email",
+      "plannedActivations": [
+        "Content Syndication",
+        "Outbound Email / Email Cadence",
+        "Paid Media",
+        "Paid Search",
+        "Organic Social",
+        "Sales Outreach",
+        "Nurture Email"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": "https://hitachivantara.sharepoint.com/:w:/s/GlobalCampaignsAssets505/IQBKjw2UE6DCRq5JhtdnDuAGAf0pSaLWWwUPVXM_UovB_NY?e=PQgQ1a",
       "outboundBannerEnterprise": "https://brand.hitachivantara.com/studio/#/designs?create=true&template=981852&page=template_preview",
@@ -12228,6 +13261,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Organic Social",
+      "plannedActivations": [
+        "Organic Social"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -12272,6 +13308,10 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "TBC",
+      "plannedActivations": [
+        "TBC",
+        "Field Activation"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -12321,6 +13361,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Organic Social",
+      "plannedActivations": [
+        "Organic Social"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -12365,6 +13408,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Organic Social",
+      "plannedActivations": [
+        "Organic Social"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -12409,6 +13455,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Organic Social",
+      "plannedActivations": [
+        "Organic Social"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -12453,6 +13502,9 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "Organic Social",
+      "plannedActivations": [
+        "Organic Social"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -12497,6 +13549,10 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "",
+      "plannedActivations": [
+        "Field Activation",
+        "Organic Social"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -12550,6 +13606,10 @@
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
       "primaryActivation": "",
+      "plannedActivations": [
+        "Field Activation",
+        "Organic Social"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
