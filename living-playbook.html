@@ -478,7 +478,7 @@ function model(){
 
 // ---------- render ----------
 function actionsFor(r){const a=[];
- if(r.kind==='content'){if(r.url)a.push(['Open content',r.url]);if(r.marketo)a.push(['Preview email (Marketo)',r.marketo]);if(r.outbound)a.push(['Email copy',r.outbound]);if(r.sales)a.push(['Sales email',r.sales]);if(r.sdr)a.push(['SDR cadence',r.sdr]);a.push(['Hub card',r.deep])}
+ if(r.kind==='content'){if(r.url)a.push(['Open content',r.url]);if(r.marketo)a.push(['Preview email (Marketo)',r.marketo]);if(r.outbound)a.push(['Email copy',r.outbound]);if(r.sales)a.push(['Sales email',r.sales]);if(r.sdr)a.push(['SDR cadence',r.sdr]);a.push(['Resource card',r.deep])}
  else if(r.kind==='webinar'){if(r.url)a.push([r.date>=TODAY?'Register':'Watch on demand',r.url]);if(r.promo)a.push(['Promo email',r.promo]);if(r.sales)a.push(['Sales follow-up',r.sales]);a.push(['Webinar Hub',r.deep])}
  else if(r.kind==='media'){a.push(['See the ad',r.hub]);if(r.dest)a.push(['Landing destination',r.dest])}
  else if(r.kind==='pemail'){a.push(['__email',r.id]);a.push(['Partner Email Hub',r.deep])}
@@ -530,7 +530,7 @@ function materials(V){const out=[];
  for(const r of V.rs){
   if(r.kind==='content'&&r.live){if(r.marketo||r.outbound||r.banner)out.push({g:'Customer email',t:r.title,d:r.date,r,acts:[r.marketo&&['Marketo preview',r.marketo],r.outbound&&['Email copy',r.outbound],r.banner&&['Email banner',r.banner],r.url&&['Content',r.url]]});
    if(r.sales||r.sdr)out.push({g:'Sales & SDR',t:r.title,d:r.date,r,acts:[r.sales&&['Sales email',r.sales],r.sdr&&['SDR cadence',r.sdr],r.url&&['Content',r.url]]});
-   out.push({g:'Campaign content',t:r.title,d:r.date,r,sub:contentLabel(r),acts:[r.url&&['Open',r.url],['Hub card',r.deep]]})}
+   out.push({g:'Campaign content',t:r.title,d:r.date,r,sub:contentLabel(r),acts:[r.url&&['Open',r.url],['Resource card',r.deep]]})}
   else if(r.kind==='webinar')out.push({g:'Webinar',t:r.title,d:r.date,r,sub:r.status,acts:[r.url&&[r.date>=TODAY?'Register':'Watch',r.url],r.promo&&['Promo email',r.promo],r.sales&&['Sales follow-up',r.sales],['Webinar Hub',r.deep]]});
   else if(r.kind==='pemail')out.push({g:'Partner email',t:r.title,d:r.date,r,email:r.id,acts:[['Partner Email Hub',r.deep]]});
   else if(r.kind==='media'&&(r.s==='live'||r.s==='paused'||r.s==='soon'))out.push({g:'Paid media creative',t:r.headline||r.title,d:r.date,r,sub:r.channel+(r.region?' · '+r.region:''),acts:[['See the ad',r.hub],r.dest&&['Destination',r.dest]]})}
