@@ -73,6 +73,20 @@ try{
  await page.screenshot({path:'test-artifacts/visual-slide-preview.png',fullPage:true});
  await page.locator('#csQuery').fill(ref.tracks[0].steps[0].subject);await page.locator('#csQuery').press('Enter');await page.locator('#csDates').check();await page.locator('#csAll').check();assert(await page.locator('.cs-card').count()>0);
  await page.evaluate(()=>window.__playbook.set({camp:'all',uc:'all',aud:'all',geo:'all',tab:'journey'}));await page.locator('[data-tp-mode="architecture"]').click();assert.equal(await page.locator('[data-vs-track]').count(),15);const titles=await page.locator('.vs-matrix-group h3').allTextContents();assert(titles.some(t=>t.includes('AI Data Foundation ›'))&&titles.some(t=>t.includes('Data Modernization & Resilience ›')));assert.equal(await page.locator('.vs-matrix .vs-mini').count(),73);
+ await page.locator('.tabs [data-tab="slides"]').click();
+ const portfolio=await page.evaluate(()=>{const V=window.__playbook.view;return {specs:V.deckSpecs,cover:V.slides[0].html,slides:V.slides.map(s=>s.name),partner:V.partnerReady.length,partnerEmails:V.partnerEmailAssets.length,customer:V.customerEmailAssets.length,library:V.pem.length,state:window.__playbook.state}});
+ assert.equal(portfolio.specs.filter(s=>s.layout==='board').length,5);
+ assert.equal(portfolio.specs.filter(s=>s.layout==='case-summary').length,5);
+ assert.equal(new Set(portfolio.specs.filter(s=>s.layout==='board').map(s=>s.caseId)).size,5);
+ assert(!portfolio.slides.includes('Customer journey'),'no mixed four-stage portfolio journey');
+ for(const [camp,uc] of scopes){const b=portfolio.specs.find(s=>s.layout==='board'&&s.caseId===uc);assert(b.support.includes(camp==='dmr'?'Data Modernization & Resilience':'AI Data Foundation'));assert(b.columns.length===5)}
+ assert(portfolio.cover.includes('Data Modernization &amp; Resilience')&&portfolio.cover.includes('AI Data Foundation'));
+ assert(portfolio.partnerEmails<=portfolio.partner);assert(portfolio.partnerEmails>=portfolio.partner-5);assert(portfolio.customer>=portfolio.partnerEmails);
+ assert.equal(portfolio.state.camp,'all');assert.equal(portfolio.state.uc,'all');
+ await page.evaluate(()=>{const P=window.PptxGenJS;window.__testOriginalPptx=P;window.__testDeckGate=null;window.PptxGenJS=function(){const p=new P();p.writeFile=()=>new Promise(r=>{window.__testDeckGate=r});return p};});
+ await page.locator('#slides [data-dl]').click();assert.equal(await page.locator('[data-dl][aria-busy="true"]').count(),2);assert.equal(await page.locator('[data-dl]:disabled').count(),2);
+ await page.waitForFunction(()=>typeof window.__testDeckGate==='function',null,{timeout:90000});await page.evaluate(()=>window.__testDeckGate());await page.waitForFunction(()=>[...document.querySelectorAll('[data-dl]')].every(b=>!b.disabled));
+ await page.evaluate(()=>{window.PptxGenJS=window.__testOriginalPptx});await page.locator('.tabs [data-tab="journey"]').click();
  const url=page.url();await page.goto(url,{waitUntil:'domcontentloaded'});await wait();assert.equal(await page.evaluate(()=>window.__playbook.touchpoints.mode),'architecture');
  assert.equal(errors.length,0,errors.join('\n'));console.log('PASS: five distinct use-case storyboards; all five motions on one canvas; visual drilldowns; 15-track/73-email architecture; audience variants; branching flow; extension; existing maps, sequence details, search and slides; mobile; actual artwork in editable PowerPoint. Primary media: '+!!media);
 }finally{await browser.close()}
