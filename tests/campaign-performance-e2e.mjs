@@ -6,7 +6,7 @@ const ctx={URL};vm.createContext(ctx);for(const f of ['campaign-search.js','camp
 const TP=ctx.CampaignTouchpoints,CS=ctx.CampaignSearch;
 assert.equal(TP.relation({id:'a',url:'https://example.org/w?commid=1'},{id:'b',url:'https://example.org/w?commid=2'},CS.canonical),'');
 assert.equal(TP.relation({id:'a',url:'https://example.org/a'},{id:'b',destinations:['https://example.org/a?utm_source=x']},CS.canonical),'Email CTA matches destination');
-const names=['content.json','webinars.json','news-images-manifest.json','pam-uploaded-emails.json','campaign-strategy.json','pam-email-repository.json','sales-partner-email-catalog.json','paid-media.json','campaign-sequence-references.json','campaign-sequence-image-manifest.json'];
+const names=['content.json','webinars.json','news-images-manifest.json','pam-uploaded-emails.json','campaign-strategy.json','pam-email-repository.json','sales-partner-email-catalog.json','paid-media.json','campaign-sequence-references.json','campaign-sequence-image-manifest.json','campaign-benchmarks.json'];
 const fixtures=Object.fromEntries(await Promise.all(names.map(async n=>[n,await readFile(n,'utf8')])));
 const ref=JSON.parse(fixtures['campaign-sequence-references.json']);const cache=JSON.parse(fixtures['campaign-sequence-image-manifest.json']);assert(Object.keys(cache.images).length>0,'actual public artwork cached');
 assert.equal(ref.tracks.length,15);assert.equal(ref.tracks.flatMap(t=>t.steps).length,73);
@@ -38,7 +38,7 @@ for(const [id,activityType,label,metric,unit,actual,benchmark] of [
  ['fixture-other','paid_media','Unrelated campaign total','CTR','percent',1.5,null]
 ])fixture.observations.push({...dims,id,activityType,label,metric,unit,actual,benchmark,...(id==='fixture-other'?{useCase:'all'}:{})});
 fixtures['campaign-performance.json']=JSON.stringify(fixture);
-const P=ctx.CampaignPerformance;assert.equal(P.select(fixture,dims).length,4);assert.equal(P.compare(fixture.observations[1]).status,'Above benchmark performance');assert.equal(P.select(fixture,{...dims,geo:'AMER'}).length,0);assert.equal(P.select({observations:[fixture.observations[0],fixture.observations[0]]},dims).length,0);
+const P=ctx.CampaignPerformance;const bm=JSON.parse(fixtures['campaign-benchmarks.json']);assert.equal(bm.references.length,35);const video={channel:'linkedin',tactic:'video_awareness',geo:'AMER',metricKey:'ctr',unit:'percent',actual:.2};assert.equal(P.compare({...video,benchmark:P.reference(bm,video)}).status,'Within benchmark range');assert.equal(P.reference(bm,video,'target').value,.13);assert.equal(P.reference(bm,{...video,geo:'all'}),null);assert.equal(P.reference(bm,{...video,tactic:'document_lead_gen',geo:'India',metricKey:'completion_rate'}),null);assert.equal(P.reference(bm,{...video,unit:'count'}),null);assert.equal(P.select(fixture,dims).length,4);assert.equal(P.compare(fixture.observations[1]).status,'Above benchmark performance');assert.equal(P.select(fixture,{...dims,geo:'AMER'}).length,0);assert.equal(P.select({observations:[fixture.observations[0],fixture.observations[0]]},dims).length,0);
 try{
  await page.goto(base+'?campaign=dmr&usecase=crmr&tab=journey&fy=FY26&q=3',{waitUntil:'domcontentloaded'});await wait();
  assert.equal(await page.locator('#csQuick,#tpPeriod,#tpSpecific').count(),0);
@@ -46,13 +46,13 @@ try{
  assert.equal(await page.locator('.tabs [data-tab="search"]').innerText(),'Search Matches');
  assert(!/Bynder/.test(await page.locator('#journey').innerText()));
  await page.locator('[data-tp-mode="architecture"]').click();assert(!/Bynder/.test(await page.locator('#journey').innerText()));
- await page.locator('.tabs [data-tab="paid"]').click();assert.equal(await page.locator('.performance-grid tbody tr').count(),4);
+ await page.locator('.tabs [data-tab="paid"]').click();assert.equal(await page.locator('.benchmark-table').count(),4);assert(await page.locator('.benchmark-table').getByText(/\$2,135(?:\.00)?/).count());assert.equal(await page.locator('.performance-grid tbody tr').count(),4);
  assert.equal(await page.locator('.performance-grid').getByText('Above benchmark performance',{exact:false}).count(),2);
  assert.equal(await page.locator('.performance-grid').getByText('Unrelated campaign total',{exact:false}).count(),0);
  await page.locator('#fGeo').selectOption('AMER');assert.equal(await page.locator('.performance-grid tbody tr').count(),0);
  await page.locator('#fGeo').selectOption('all');
- await page.locator('.tabs [data-tab="slides"]').click();const specs=await page.evaluate(()=>window.__playbook.touchpoints.slides.filter(s=>s.layout==='performance'));assert.equal(specs.length,3);
- const deck=await page.evaluate(async()=>{const p=await window.__playbook.buildDeck();return p._slides.map(s=>JSON.stringify(s._slideObjects||[])).join(' ')});assert(deck.includes('Test LinkedIn flight'));assert(deck.includes('Above benchmark performance'));assert(!deck.includes('Unrelated campaign total'));
+ await page.locator('.tabs [data-tab="slides"]').click();await page.locator('[data-tp-slide="benchmarks"]').check();const bs=await page.evaluate(()=>window.__playbook.touchpoints.slides.filter(s=>s.layout==='benchmark'));assert(bs.length>=4);const specs=await page.evaluate(()=>window.__playbook.touchpoints.slides.filter(s=>s.layout==='performance'));assert.equal(specs.length,3);
+ const deck=await page.evaluate(async()=>{const p=await window.__playbook.buildDeck();return p._slides.map(s=>JSON.stringify(s._slideObjects||[])).join(' ')});assert(deck.includes('Test LinkedIn flight'));assert(deck.includes('benchmarks & targets'));assert(deck.includes('2,135'));assert(deck.includes('Above benchmark performance'));assert(!deck.includes('Unrelated campaign total'));
  await page.locator('#csQuery').fill('Gartner');await page.locator('#csQuery').press('Enter');assert(await page.locator('#search h2').innerText().then(s=>s.includes('matches')));
  assert.equal(errors.length,0,errors.join('\n'));
  console.log('PASS: simplified labels, controls removed, exact scoped performance, same-unit benchmark direction, cross-scope exclusion, measured-performance slides, no runtime errors. All metric values in this test are synthetic fixtures, not business results.');
