@@ -4,6 +4,10 @@ on:
   schedule:
     - cron: "30 */2 * * *"  # offset by 30 min from the webinar sync
   workflow_dispatch: {}
+  workflow_run:
+    workflows: ["Sync Webinar Activation Hub from Smartsheet"]
+    branches: [main]
+    types: [completed]
 
 permissions:
   contents: write
@@ -15,20 +19,44 @@ concurrency:
 
 jobs:
   sync:
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.event == 'schedule' && github.event.workflow_run.head_repository.full_name == github.repository)
     runs-on: ubuntu-latest
     steps:
       - name: Check out repo
         uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Check whether a backup refresh is due
+        id: freshness
+        if: github.event_name == 'workflow_run'
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json
+          from datetime import datetime, timedelta, timezone
+          from pathlib import Path
+
+          try:
+              stamp = json.loads(Path("content.json").read_text())["lastRefreshed"]
+              age = datetime.now(timezone.utc) - datetime.fromisoformat(stamp)
+              fresh = timedelta(0) <= age < timedelta(hours=2)
+          except (OSError, ValueError, KeyError, TypeError):
+              fresh = False
+          print(f"fresh={str(fresh).lower()}")
+          PY
 
       - name: Set up Python
+        if: steps.freshness.outputs.fresh != 'true'
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
 
       - name: Install dependencies
+        if: steps.freshness.outputs.fresh != 'true'
         run: pip install -r requirements.txt
 
       - name: Refresh Smartsheet and publish content.json safely
+        if: steps.freshness.outputs.fresh != 'true'
         env:
           SMARTSHEET_API_TOKEN: ${{ secrets.SMARTSHEET_API_TOKEN }}
           CONTENT_SHEET_ID: ${{ secrets.CONTENT_SHEET_ID }}
