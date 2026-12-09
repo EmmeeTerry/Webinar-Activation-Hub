@@ -38,6 +38,20 @@ try{
  assert(results.some(x=>x.category==='Paid media'),'Published fallback media indexed');
  assert(results.some(x=>x.category==='Webinars & events'),'Webinars indexed');
  assert(results.some(x=>x.category==='Campaign strategy'),'Strategy indexed');
+ // Real published fallback media: the same Cyber Resilience For Dummies asset has distinct regional/vendor executions.
+ await page.locator('#csQuery').fill('Cyber Resilience For Dummies');await page.locator('#csQuery').press('Enter');
+ await page.locator('[data-cs-group="Paid media"]').click();
+ const cyberRows=page.locator('.cs-card').filter({hasText:'Cyber Resilience For Dummies'});
+ assert.equal(await cyberRows.count(),1,'one Cyber Resilience For Dummies resource, not one card per region');
+ const cyberText=await cyberRows.first().innerText();assert(cyberText.includes('AMER')&&cyberText.includes('EMEA')&&cyberText.includes('APAC'),'regional variants preserved');
+ await page.locator('#csQuery').fill('');await page.locator('#csQuery').press('Enter');
+ await page.locator('.tabs [data-tab="story"]').click();assert.equal(await page.locator('.leader-metric').count(),4);
+ await page.locator('.tabs [data-tab="materials"]').click();assert(await page.locator('.activate-teams').count());assert(await page.locator('[data-mat-status="ready"].on').count());assert.equal(await page.locator('#materials tr[data-material-key]').evaluateAll(rows=>new Set(rows.map(r=>r.dataset.materialKey)).size),await page.locator('#materials tr[data-material-key]').count());
+ assert.equal(await page.locator('#materials tr[data-material-key]').filter({hasText:'Webinar – Title TBD'}).count(),0);
+ await page.locator('[data-mat-status="planned"]').click();assert(await page.locator('[data-mat-status="planned"].on').count());
+ await page.locator('[data-mat-status="ready"]').click();
+ await page.locator('#csForm button[type="submit"]').click();
+
  await page.locator('.cs-more-filters > summary').click();const live=page.locator('[data-cs-facet="status"][value="Live"]').first();await page.locator('.cs-facets details').first().locator('summary').click();await live.check();
  assert((await page.evaluate(()=>window.__playbook.search.results)).every(x=>x.status==='Live'));
  await page.locator('.cs-facets details').first().locator('summary').click();await page.locator('[data-cs-all="status"]').check();
