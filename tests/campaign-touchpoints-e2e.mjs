@@ -37,13 +37,13 @@ try{
   const m=await page.evaluate(()=>window.__playbook.touchpoints.model);assert(m.tracks.some(t=>t.uc===uc),uc+' sequences');assert(m.tracks.every(t=>!t.uc||t.uc===uc),uc+' scope');
   await page.locator('[data-tp-mode="map"]').click();assert(await page.locator('#journey.on').count());assert(await page.locator('.tp-metrics').count());assert(m.maps.length>0,uc+' linked examples');
   await page.locator('[data-tp-mode="flow"]').click();assert(await page.getByText('Known audience / targeted outreach',{exact:true}).count());
-  await page.locator('[data-tp-mode="alignment"]').click();assert.equal(await page.locator('.tp-table tbody tr').count(),1);const cell=page.locator('[data-tp-explore]').first();if(await cell.count()){await cell.click();assert(await page.locator('#tpAlignmentDetail').count())}
+  if(!await page.locator('.journey-more').getAttribute('open')&&await page.locator('.journey-more').getAttribute('open')===null)await page.locator('.journey-more > summary').click();await page.locator('[data-tp-mode="alignment"]').click();assert.equal(await page.locator('.tp-table tbody tr').count(),1);const cell=page.locator('[data-tp-explore]').first();if(await cell.count()){await cell.click();assert(await page.locator('#tpAlignmentDetail').count())}
   await page.locator('[data-tp-mode="sequence"]').click();
  }
  await page.evaluate(()=>window.__playbook.set({camp:'dmr',uc:'crmr',aud:'all',geo:'all',tab:'journey'}));
  await page.locator('#tpCompare').check();assert.equal(await page.locator('.tp-compare>div').count(),2);
  await page.locator('#tpKind').selectOption('Use-case nurture');assert.equal(await page.locator('.tp-compare [data-track]').count(),2);
- await page.locator('#fAud').selectOption('ent');assert.equal(await page.locator('.tp-compare [data-track]').count(),1);
+ await page.locator('#extraFilters > summary').click();await page.locator('#fAud').selectOption('ent');assert.equal(await page.locator('.tp-compare [data-track]').count(),1);
  await page.locator('#fAud').selectOption('mid');assert.equal(await page.locator('.tp-compare [data-track]').count(),1);
  await page.locator('#fAud').selectOption('all');await page.locator('#tpCompare').uncheck();await page.locator('#tpKind').selectOption('all');
  const link=page.url();assert(link.includes('journeyView=sequence'));await page.goto(link,{waitUntil:'domcontentloaded'});await wait();assert.equal(await page.evaluate(()=>window.__playbook.touchpoints.mode),'sequence');
@@ -55,7 +55,7 @@ try{
  await page.locator('[data-tp-mode="overview"]').click();assert(await page.locator('#journey .journey').count());
  await page.locator('[data-tp-mode="map"]').click();await page.setViewportSize({width:390,height:844});await page.screenshot({path:'test-artifacts/touch-map-mobile.png',fullPage:true});assert(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2),'mobile no document overflow');
  await page.setViewportSize({width:1440,height:1000});
- await page.locator('.tabs [data-tab="slides"]').click();
+ await page.locator('#slideEntry').click();
  for(const k of ['map','flow','alignment','comparison'])await page.locator('[data-tp-slide="'+k+'"]').check();
  const specs=await page.evaluate(()=>window.__playbook.touchpoints.slides);assert(specs.some(s=>s.name==='First & next touch map'));assert(specs.some(s=>s.name==='Integrated campaign orchestration'));assert(specs.some(s=>s.name.includes('Messaging sequence')));assert(specs.some(s=>s.name==='Enterprise vs. Midmarket'));
  const deck=await page.evaluate(async()=>{const p=await window.__playbook.buildDeck();return {n:p._slides.length,text:p._slides.map(s=>JSON.stringify(s._slideObjects||[])).join(' '),visualSequence:p._slides.some(s=>JSON.stringify(s._slideObjects||[]).includes('Touch 1')&&s._slideObjects.some(o=>o._type==='image'||o._type==='Image'||o.data?.startsWith?.('image/png')||o.data?.startsWith?.('data:image/')))}});assert(deck.visualSequence,'actual email artwork embedded in a sequence PowerPoint slide');assert(deck.n>specs.length);for(const s of ['First & next touches','Integrated campaign orchestration','Use-case messaging and activity coverage'])assert(deck.text.includes(s),s+' in PPTX');
