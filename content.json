@@ -1,5 +1,5 @@
 {
-  "lastRefreshed": "2026-12-09T04:55:48.255267+00:00",
+  "lastRefreshed": "2026-12-09T14:02:59.631832+00:00",
   "items": [
     {
       "id": "10-reasons-to-buy-build-or-borrow-ai-implementation-ebook-1",
@@ -311,7 +311,7 @@
       "ownerIndividual": "Jeff Lundberg",
       "publishedByVendor": "Hitachi Vantara",
       "notes": "",
-      "actionRequired": "",
+      "actionRequired": "Update status or revise publish date",
       "abstract": "",
       "webinarImage": null,
       "approvedNewsImageUrl": null,
@@ -322,7 +322,7 @@
       "partnerCampaignLink": null,
       "fiscalYear": "FY27",
       "fiscalQuarter": "Q3",
-      "issueType": ""
+      "issueType": "Overdue"
     },
     {
       "id": "2026-magic-quadrant-for-infrastructure-platform-consumption-services-analyst-report-7",
@@ -10973,8 +10973,8 @@
       "issueType": ""
     },
     {
-      "id": "tier-1-launch-midrange-refresh-webinar-223",
-      "title": "Tier 1 Launch: Midrange Refresh | Webinar",
+      "id": "tier-1-spring-launch-webinar-223",
+      "title": "Tier 1 Spring Launch | Webinar",
       "url": null,
       "type": "Webinar",
       "campaign": "Data Modernization & Resilience",
@@ -10984,8 +10984,8 @@
       "audience": "Enterprise, Midmarket",
       "status": "Planned",
       "region": "Global",
-      "publishDate": "2027-03-25",
-      "publishDateDisplay": "Mar 25, 2027",
+      "publishDate": "2027-05-06",
+      "publishDateDisplay": "May 06, 2027",
       "partnerUse": false,
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
