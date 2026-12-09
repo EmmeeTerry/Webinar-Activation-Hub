@@ -29,7 +29,7 @@ await page.route('https://go.hitachivantara.com/**',r=>{const i=images.get(r.req
 const base='http://127.0.0.1:8765/living-playbook.html';
 const wait=()=>page.waitForFunction(()=>window.__playbook?.touchpoints?.model?.tracks?.length>0,{timeout:30000});
 try{
- await page.goto(base+'?tab=journey&journeyView=sequence&fy=FY26&q=all',{waitUntil:'domcontentloaded'});await wait();
+ await page.goto(base+'?tab=journey&journeyView=sequence&fy=FY26&q=all&activity=all',{waitUntil:'domcontentloaded'});await wait();
  assert.equal(await page.locator('[data-track]').count(),15);assert.equal(await page.locator('[data-tp-position]').count(),73);
  assert.equal(await page.locator('.tp-step img').count(),73);
  const scopes=[['dmr','dpae'],['dmr','hcpo'],['dmr','crmr'],['adf','dra'],['adf','hpai']];
