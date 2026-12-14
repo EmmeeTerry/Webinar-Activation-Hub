@@ -332,6 +332,30 @@ function isGlobalScope(value){const v=String(value||'').trim().toLowerCase();if(
 function recordInPeriod(r,range){if(!r)return false;if(r.kind==='media'){if(!r.date||r.date>range.end)return false;if(r.end)return r.end>=range.start;return inR(r.date,range)||(['live','paused'].includes(r.s)&&range.start<=TODAY)}if(inR(r.date,range))return true;if(r.kind==='content')return (r.promos||[]).some(p=>inR(p.date,range))||(r.flights||[]).some(f=>recordInPeriod(f,range));return false}
 function sheetRows(d){const cols={};(d.columns||[]).forEach(c=>cols[c.id]=c.title);return(d.rows||[]).map(row=>{const o={},links={};for(const c of row.cells||[]){const key=String(c.columnId).startsWith('img-')?String(c.columnId):cols[c.columnId];if(!key)continue;o[key]=c.displayValue!=null?c.displayValue:c.value;if(c.hyperlink&&c.hyperlink.url)links[key]=c.hyperlink.url}o.__links=links;o.__id=row.id;return o})}
 
+function flightStatus(status,start,end,today=TODAY){
+ const st=String(status||'').trim().toLowerCase();
+ if(/pause/.test(st))return 'paused';
+ if(/abort|cancel|delay/.test(st))return 'aborted';
+ if(/^(completed|complete|ended)$/.test(st))return 'done';
+ if(st==='in-process'||st==='in process')return 'prep';
+ if(!start||!end||end<start)return 'unknown';
+ if(st==='live'||st==='active'||st==='in market')return start<=today&&end>=today?'live':'unknown';
+ if(st==='coming soon'&&start>today)return 'soon';
+ return 'unknown';
+}
+function flightStatusLabel(s){return ({live:'In market',paused:'Paused',done:'Completed',soon:'Upcoming',prep:'In preparation',aborted:'Delayed / aborted',unknown:'Timing unconfirmed'})[s]||'Timing unconfirmed'}
+function flightDedup(rows){
+ const seen=new Map();
+ for(const m of rows){
+  const k=m.tacticId?'tactic:'+String(m.tacticId).trim().toLowerCase():'row:'+m.id;
+  if(!seen.has(k)){seen.set(k,m);continue}
+  const a=seen.get(k);
+  if(a.s!==m.s||+a.date!==+m.date||+a.end!==+m.end||a.channel!==m.channel||a.region!==m.region){a.s='unknown';a.status='Conflicting execution records';}
+  if(!a.img&&m.img)a.img=m.img;
+ }
+ return [...seen.values()];
+}
+
 async function load(){
  await Promise.all(Object.values(feeds).map(async f=>{try{const r=await fetch(f.url,{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);f.data=await r.json();f.ok=true}catch(e){f.ok=false;f.error=e.message}}));
  build();
@@ -345,23 +369,21 @@ function build(){
  // paid media flights
  const media=[];
  if(feeds.pmh.ok)for(const o of sheetRows(feeds.pmh.data)){
-  if(!/execution/i.test(o['Row Type']||'')||!isGlobalScope(o['Region']))continue;
-  const st=String(o['Status']||'').trim();let s='';if(/completed/i.test(st))s='done';else if(/^live$|in-process/i.test(st))s='live';else if(/pause/i.test(st))s='paused';else if(/coming soon/i.test(st))s='soon';else continue;
+  if(!/\bexecution\b/i.test(o['Row Type']||'')||/^internal routing$/i.test(String(o['Status']||'').trim())||!isGlobalScope(o['Region']))continue;
+  const st=String(o['Status']||'').trim();const s=flightStatus(st,D(o['Launch Date']),D(o['End Date']));
   const ucs=ucSet(o['Use Case / Sub-campaign']);const camps=toSet(o['Campaign'],CAMPMAP);ucs.forEach(u=>camps.add(UCS.find(x=>x.id===u).camp));
   const img=o['img-Ad Snapshot']||o['img-Creative Preview']||o['img-Tile']||'';
   const ch=String(o['Channel']||'Paid media');
-  media.push({kind:'media',id:'pm-'+o.__id,assetId:o['Asset ID']||'',title:cleanTitle(o['Content Name']||o['Syndication Title']||'Paid media flight'),headline:(o['LI Headline']&&!/^n\/?a$/i.test(String(o['LI Headline']).trim()))?String(o['LI Headline']):'',cta:(o['LI CTA']&&!/^n\/?a$/i.test(String(o['LI CTA']).trim()))?String(o['LI CTA']):'',dest:safe(o.__links['Destination URL']||o['Destination URL']||''),channel:/linkedin/i.test(ch)?'LinkedIn':ch,vendor:o['Vendor']||'',tactic:o['Tactic']||'',funnel:o['Funnel Stage']||'',camps,ucs,aud:audSet(o['Audience Segment']),region:String(o['Region']||'').replace(/-India Cap/,''),status:st,s,date:D(o['Launch Date']),end:D(o['End Date']),srcFiscal:o['Fiscal Half']||'',img:img&&/\.(png|gif|jpe?g|webp)$/i.test(img)?PMH+'Image-Gallery/'+encodeURIComponent(img):'',hub:PMH+'?asset='+encodeURIComponent(o['Asset ID']||'')})}
- // dedupe flights that are the same activity (same asset, channel, region, launch)
- const seenF=new Map();for(const m of media){const k=[m.assetId||m.title,m.channel,m.region,m.date&&m.date.getTime(),m.tactic].join('|');if(!seenF.has(k))seenF.set(k,m);else{const a=seenF.get(k);if(!a.img&&m.img)a.img=m.img}}
- const flights=[...seenF.values()];
- if(!feeds.pmh.ok)for(const m of feeds.searchMediaFallback.data?.items||[]){if(!isGlobalScope(m.region))continue;const ucs=ucSet(m.useCase),camps=toSet(m.campaign,CAMPMAP);ucs.forEach(u=>camps.add(UCS.find(x=>x.id===u).camp));const st=m.status||'',status=/completed/i.test(st)?'done':/pause/i.test(st)?'paused':/^live$|in-process/i.test(st)?'live':'soon';flights.push({kind:'media',id:m.id,assetId:m.assetId||'',title:cleanTitle(m.title),headline:'',cta:'',dest:safe(m.url),channel:parts(m.channels).join(' / ')||'Paid media',tactic:m.tacticId||'',camps,ucs,aud:audSet(m.audience),region:m.region,status:st,s:status,date:D(m.date),end:D(m.endDate),srcFiscal:m.period||'',img:safe(m.image),hub:safe(m.hubUrl||m.liveAd),fallback:true})}
- const byAsset=new Map();flights.forEach(m=>{if(m.assetId)(byAsset.get(m.assetId)||byAsset.set(m.assetId,[]).get(m.assetId)).push(m)});
+  media.push({kind:'media',id:'pm-'+o.__id,assetId:o['Asset ID']||'',contentAssetId:o['Content Asset ID']||'',tacticId:o['Tactic ID']||'',title:cleanTitle(o['Content Name']||o['Syndication Title']||'Paid media flight'),headline:(o['LI Headline']&&!/^n\/?a$/i.test(String(o['LI Headline']).trim()))?String(o['LI Headline']):'',cta:(o['LI CTA']&&!/^n\/?a$/i.test(String(o['LI CTA']).trim()))?String(o['LI CTA']):'',dest:safe(o.__links['Destination URL']||o['Destination URL']||''),channel:/linkedin/i.test(ch)?'LinkedIn':ch,vendor:o['Vendor']||'',tactic:o['Tactic']||'',funnel:o['Funnel Stage']||'',camps,ucs,aud:audSet(o['Audience Segment']),region:String(o['Region']||'').replace(/-India Cap/,''),status:st,s,date:D(o['Launch Date']),end:D(o['End Date']),srcFiscal:o['Fiscal Half']||'',img:img&&/\.(png|gif|jpe?g|webp)$/i.test(img)?PMH+'Image-Gallery/'+encodeURIComponent(img):'',hub:PMH+'?asset='+encodeURIComponent(o['Asset ID']||'')})}
+ const flights=flightDedup(media);
+ if(!feeds.pmh.ok)for(const m of feeds.searchMediaFallback.data?.items||[]){if(!isGlobalScope(m.region))continue;const ucs=ucSet(m.useCase),camps=toSet(m.campaign,CAMPMAP);ucs.forEach(u=>camps.add(UCS.find(x=>x.id===u).camp));const st=m.status||'',status=flightStatus(st,D(m.date),D(m.endDate));flights.push({kind:'media',id:m.id,assetId:m.assetId||'',contentAssetId:m.contentAssetId||'',tacticId:m.tacticId||'',title:cleanTitle(m.title),headline:'',cta:'',dest:safe(m.url),channel:parts(m.channels).join(' / ')||'Paid media',tactic:m.tacticId||'',camps,ucs,aud:audSet(m.audience),region:m.region,status:st,s:status,date:D(m.date),end:D(m.endDate),srcFiscal:m.period||'',img:safe(m.image),hub:safe(m.hubUrl||m.liveAd),fallback:true})}
+ const byAsset=new Map();flights.forEach(m=>{if(m.contentAssetId||m.assetId){const id=m.contentAssetId||m.assetId;(byAsset.get(id)||byAsset.set(id,[]).get(id)).push(m)}});
  const byDest=new Map();flights.forEach(m=>{if(m.dest){const k=m.dest.split('?')[0].replace(/\/$/,'').toLowerCase();(byDest.get(k)||byDest.set(k,[]).get(k)).push(m)}});
  if(feeds.content.ok)for(const c of feeds.content.data.items||[]){if(!isGlobalScope(c.region))continue;
   const ucs=ucSet(c.useCase);const camps=toSet(c.campaign,CAMPMAP);ucs.forEach(u=>camps.add(UCS.find(x=>x.id===u).camp));
   const st=c.status||'';const acts=parts(c.plannedActivations||c.primaryActivation).filter(p=>!/^(no planned promotion|none|n\/?a|tbc|tbd|promoted fy\d+)$/i.test(p));
   const url=safe(c.url);const a=safe(c.paidSocialAds).match(/[?&]asset=([^&#]+)/);
-  const linked=new Set([...(a?byAsset.get(decodeURIComponent(a[1]))||[]:[]),...(url?byDest.get(url.split('?')[0].replace(/\/$/,'').toLowerCase())||[]:[])]);
+  const linked=new Set([...(c.assetId?byAsset.get(c.assetId)||[]:a?byAsset.get(decodeURIComponent(a[1]))||[]:[]),...(url?byDest.get(url.split('?')[0].replace(/\/$/,'').toLowerCase())||[]:[])]);
   const r={kind:'content',id:c.id,title:cleanTitle(c.title),url,type:c.type||'Content',camps,ucs,aud:audSet(c.audience),region:c.region||'',status:st,live:/^live$|updates required/i.test(st),planned:/planned|production|proposed/i.test(st),date:D(c.publishDate),srcFiscal:[c.fiscalYear,c.fiscalQuarter].filter(Boolean).join(' '),funnel:c.funnelStage||'',acts,marketo:safe(c.marketoPreviewEnterprise),outbound:safe(c.outboundEmailEnterprise),banner:safe(c.outboundBannerEnterprise),sales:safe(c.salesEmail),sdr:safe(c.sdrEmail),partner:c.partnerUse===true,owner:c.ownerTeam||'',abstract:c.abstract||'',promos:(Array.isArray(c.promotionDates)?c.promotionDates:[]).map(p=>({channel:p.channel||'',date:D(p.date)})).filter(p=>p.date),img:(/sharepoint\.com\//i.test(c.approvedNewsImageUrl||'')?'':safe(c.approvedNewsImageUrl))||coverFor(c.id),deep:LINK.content+'?item='+encodeURIComponent(c.id),flights:[...linked]};
   if(!r.img){const f=r.flights.find(m=>m.img);if(f)r.img=f.img}
   r.flights.forEach(m=>{(m.feeds||(m.feeds=[])).push(r)});
@@ -443,7 +465,7 @@ function quarterStory(rs,range){
      if(r.marketo||r.outbound)push(H,{date:r.date,ch:'email',title:'Customer email for '+r.title,r,why:'Outbound email invites '+(audText(r.aud)||'target')+' buyers to this asset.',ev:r.marketo?'Email available':'Email copy approved'})}
     else if(r.date>=TODAY)push(N,{date:r.date,ch:'content',title:r.title,label:contentLabel(r),r,why:whyContent(r),ev:r.status||'Planned'});
     else if(!r.live)push(U,{date:r.date,ch:'content',title:r.title,r,why:'Planned for '+fmtS(r.date)+'; status is '+(r.status||'not set')+'.',ev:'Not yet confirmed live'})}
-   for(const p of r.promos){if(!inR(p.date,range))continue;const ch=/nurture/i.test(p.channel)?'nurture':/social/i.test(p.channel)&&!/paid/i.test(p.channel)?'social':/paid|syndication/i.test(p.channel)?'paid':/partner/i.test(p.channel)?'partner':/sales|sdr/i.test(p.channel)?'sales':/email/i.test(p.channel)?'email':'content';
+   for(const p of r.promos){if(!inR(p.date,range)||/paid|syndication|\bsem\b/i.test(p.channel))continue;const ch=/nurture/i.test(p.channel)?'nurture':/social/i.test(p.channel)&&!/paid/i.test(p.channel)?'social':/paid|syndication/i.test(p.channel)?'paid':/partner/i.test(p.channel)?'partner':/sales|sdr/i.test(p.channel)?'sales':/email/i.test(p.channel)?'email':'content';
     const o={date:p.date,ch,title:p.channel+': '+r.title,r,why:'Puts '+r.title+' in front of '+(audText(r.aud)||'target')+' buyers through '+p.channel.toLowerCase()+'.'};
     if(p.date>=TODAY)push(N,{...o,ev:'Scheduled'});else push(U,{...o,ev:'Scheduled; completion not recorded'})}}
   else if(r.kind==='webinar'){if(!inR(r.date,range))continue;
@@ -452,11 +474,11 @@ function quarterStory(rs,range){
   else if(r.kind==='media'){const st=r.date;if(!st||!recordInPeriod(r,range))continue;const en=r.end;
    const o={date:st<range.start?range.start:st,dateLabel:st<range.start?'Ongoing since '+fmtS(st):'',ch:'paid',title:r.channel+(r.region?' · '+r.region:'')+': '+(r.headline||r.title),r,why:whyMedia(r)};
    const ran='Ran '+fmtS(st)+(en?'–'+fmtS(en):'');
-   if(r.s==='soon'||st>TODAY)push(N,{...o,ev:'Launches '+fmtS(st)});
-   else if(r.s==='paused')push(P,{...o,ev:'Paused'});
-   else if(r.s==='done'||(en&&en<TODAY))push(H,{...o,ev:ran+' · completed'});
-   else if(past)push(H,{...o,ev:'Launched '+fmtS(st)+'; still running'});
-   else push(R,{...o,ev:(r.s==='paused'?'Paused for the holidays':o.dateLabel?'Live':'Live since '+fmtS(st))+(en?' · ends '+fmtS(en):'')})}
+   if(r.s==='paused')push(P,{...o,ev:'Paused'});
+   else if(r.s==='done')push(H,{...o,ev:ran+' · completed'});
+   else if(r.s==='soon')push(N,{...o,ev:'Launches '+fmtS(st)});
+   else if(r.s==='live'&&!past)push(R,{...o,ev:'In market · ends '+fmtS(en)});
+   else push(U,{...o,ev:flightStatusLabel(r.s)+(past&&r.s==='live'?' today; historical delivery not verified':'')})}
   else if(r.kind==='pemail'){if(inR(r.date,range)&&r.date<=TODAY)push(H,{date:r.date,ch:'partner',title:'Partner email: '+r.title,r,why:'Gives partners a ready-to-send email to take this story to their customers.',ev:'Published to the Personalize partner email'})}
  }
  const so=(a,b)=>(a.dateLabel?1:0)-(b.dateLabel?1:0)||a.date-b.date;
@@ -608,7 +630,8 @@ function originalJourneyHtml(V){const J=V.J;const who=state.aud==='all'?'buyers'
  <div class="journey">${J.S.map((s,i)=>`<div class="stage"><div class="stage-h"><b>${i+1}. ${esc(s.h)}</b><span>${esc(s.s)}</span></div>${s.lanes.map(l=>`<div class="lane"><div class="lane-h">${esc(l.h)}</div>${l.ex.map(exCard).join('')}${l.more&&l.more.length?`<details class="more"><summary>${l.more.length} more</summary>${l.more.map(exRow).join('')}</details>`:''}${l.link?`<div class="ex"><div class="t">${esc(l.link.t)}</div><div class="a"><a href="${esc(l.link.u)}" target="_blank" rel="noopener">Open the events calendar</a></div></div>`:''}</div>`).join('')||'<div class="empty">Nothing recorded for this stage yet.</div>'}</div>`).join('')}</div>
  ${J.hand.length?`<div class="handoffs"><div class="lane-h">How the stages connect (planned handoffs)</div><ul style="margin:0;padding-left:18px">${J.hand.map(h=>h.m?`<li>${h.q?'<span class="inq">This period</span>':''}<b>${esc(h.m.channel)}${h.m.region?' · '+esc(h.m.region):''}</b> ad “${esc(h.m.headline||h.m.title)}” sends people to <a href="${esc(h.c.deep)}" target="_blank" rel="noopener">${esc(h.c.title)}</a>${h.c.sales||h.c.sdr?', and Sales and SDRs have approved follow-up for it':''}.</li>`:`<li>${h.q?'<span class="inq">This period</span>':''}<b>Email</b> invites people to the webinar <a href="${esc(h.w.deep)}" target="_blank" rel="noopener">${esc(h.w.title)}</a> (<a href="${esc(h.w.promo)}" target="_blank" rel="noopener">promo email</a>).</li>`).join('')}</ul><p class="legend">These are the routes we built: an ad’s landing destination or a linked asset. They show how the activities are designed to work together, not tracked customer progression.</p></div>`:''}</section>`}
 
-function quarterHtml(V){const S=V.story,Q=quarterGrouped(V);return '<section class="sec" id="quarter"><div class="kicker">'+esc(scopeName())+'</div><h2>This quarter · '+esc(qName(state.fy,state.q))+'</h2><p class="sub">One card per asset, with its activation channels and regions. Paid media results are in <button type="button" class="linkbtn" data-tab="paid">Performance</button>.</p><div class="qcols">'+[['Published / completed',Q.H,'Published content, recorded webinars, or completed / previously live activities.'],['Running',Q.R,'Live paid media activity.'],['Scheduled next',Q.N,V.nextLabel]].map(([h,a,n])=>'<div class="qcol"><h3>'+esc(h)+' <span class="note">('+a.length+')</span></h3><p class="hint">'+esc(n)+'</p>'+quarterList(a,'No recorded assets in this status.')+'</div>').join('')+'</div>'+(Q.P.length?'<details class="more paused-activities"><summary>Paused paid media ('+Q.P.length+' assets)</summary>'+quarterList(Q.P,'')+'</details>':'')+(Q.U.length?'<details class="more"><summary>Scheduled activity without confirmed completion ('+Q.U.length+' assets)</summary>'+quarterList(Q.U,'')+'</details>':'')+'</section>'}
+function liveMediaHtml(V){const a=V.allRs.filter(r=>r.kind==='media'&&r.s==='live');return '<div class="box" style="margin:14px 0"><h3>In market now · confirmed paid media</h3><p class="note">Global execution flights with LIVE status and current start/end dates. Independent of the selected reporting quarter. Email and nurture execution are not yet verified.</p>'+(a.length?a.map(r=>'<div class="item"><b>'+esc(r.title)+'</b><div class="note">'+esc(r.channel+' · '+fmtD(r.date)+' – '+fmtD(r.end))+'</div>'+csLink('View flight',r.hub)+'</div>').join(''):'<p>No confirmed live global flights in this scope, or source data is unavailable.</p>')+'</div>'}
+function quarterHtml(V){const S=V.story,Q=quarterGrouped(V);return '<section class="sec" id="quarter">'+liveMediaHtml(V)+'<div class="kicker">'+esc(scopeName())+'</div><h2>This quarter · '+esc(qName(state.fy,state.q))+'</h2><p class="sub">One card per asset, with its activation channels and regions. Paid media results are in <button type="button" class="linkbtn" data-tab="paid">Performance</button>.</p><div class="qcols">'+[['Published / completed',Q.H,'Published content, recorded webinars, or completed / previously live activities.'],['Running',Q.R,'Live paid media activity.'],['Scheduled next',Q.N,V.nextLabel]].map(([h,a,n])=>'<div class="qcol"><h3>'+esc(h)+' <span class="note">('+a.length+')</span></h3><p class="hint">'+esc(n)+'</p>'+quarterList(a,'No recorded assets in this status.')+'</div>').join('')+'</div>'+(Q.P.length?'<details class="more paused-activities"><summary>Paused paid media ('+Q.P.length+' assets)</summary>'+quarterList(Q.P,'')+'</details>':'')+(Q.U.length?'<details class="more"><summary>Scheduled activity without confirmed completion ('+Q.U.length+' assets)</summary>'+quarterList(Q.U,'')+'</details>':'')+'</section>'}
 
 function teamsHtml(V){const actions=[['Outbound marketing emails','Regional & Field Marketing · Set up approved marketing email and campaign offers in Marketo.','Outbound marketing email'],['Sales activation','Sales · Personalize customer outreach and follow-up.','Sales activation'],['SDR activation','SDRs · Use approved outreach cadences and follow-up.','SDR activation'],['Webinar promotion','Regional & Field Marketing · Promote scheduled webinars using registration links and available materials.','Webinar'],['Content promotion','Regional & Field Marketing · Use approved content and promotional resources.','Campaign content'],['Partner amplification','Partner Marketing & PAMs · Customize an email for eligible content or use the Partner Marketing Hub.','Partner activation']];return '<div class="activate-teams"><h3>Recommended internal activation</h3><div class="grid2">'+actions.map(([h,d,g])=>'<div class="box"><h3>'+esc(h)+'</h3><p>'+esc(d)+'</p><button type="button" class="btn" data-mat="'+esc(g)+'">Explore resources</button>'+(g==='Partner activation'?' '+csLink('PAM email builder',LINK.partner)+' '+csLink('Partner Marketing Hub','https://partnermarketing.hitachivantara.com/home'):'')+'</div>').join('')+'</div><details class="more"><summary>Supporting global activity</summary><p>Paid media and automated nurture are centrally managed. Explore their role in the <button type="button" class="linkbtn" data-tab="journey">integrated journey</button> or view all <button type="button" class="linkbtn" data-tab="paid">performance results</button>.</p></details></div>'}
 
