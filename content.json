@@ -1,5 +1,5 @@
 {
-  "lastRefreshed": "2026-12-14T14:37:43.286374+00:00",
+  "lastRefreshed": "2026-12-15T01:11:36.035908+00:00",
   "items": [
     {
       "id": "10-reasons-to-buy-build-or-borrow-ai-implementation-ebook-1",
@@ -7561,8 +7561,8 @@
       "audience": "Enterprise, Midmarket",
       "status": "In Production",
       "region": "AMER",
-      "publishDate": "2026-12-11",
-      "publishDateDisplay": "Dec 11, 2026",
+      "publishDate": "2027-01-28",
+      "publishDateDisplay": "Jan 28, 2027",
       "partnerUse": true,
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
@@ -7584,7 +7584,7 @@
       "ownerIndividual": "Sakina Peshawarwala",
       "publishedByVendor": "",
       "notes": "",
-      "actionRequired": "Update status or revise publish date",
+      "actionRequired": "",
       "abstract": "",
       "webinarImage": null,
       "approvedNewsImageUrl": null,
@@ -7594,8 +7594,8 @@
       "marketoOutboundImage": null,
       "partnerCampaignLink": null,
       "fiscalYear": "FY27",
-      "fiscalQuarter": "Q3",
-      "issueType": "Overdue"
+      "fiscalQuarter": "Q4",
+      "issueType": ""
     },
     {
       "id": "malayala-manorama-delivering-24-7-availability-for-24-hour-news-customer-story-155",
