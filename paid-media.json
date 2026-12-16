@@ -1,5 +1,5 @@
 {
-  "lastRefreshed": "2026-12-15T14:21:06.521687+00:00",
+  "lastRefreshed": "2026-12-16T07:08:11.195510+00:00",
   "scope": "Public-facing live/completed activities only; no budgets, targeting lists or performance data.",
   "items": [
     {
@@ -358,6 +358,50 @@
       "hubUrl": "https://hitachi-vantara.github.io/paid-media-hub/?asset=cs-cyber-for-dummies-B2B"
     },
     {
+      "id": "media-4630888033550212",
+      "assetId": "cs-cyber-for-dummies-REV",
+      "tacticId": "FY26-Q3-DMR_CRM-REV-cyber-dumm-PS_B-All_Ind-Pros-All_AT-AMER-OACS",
+      "title": "Cyber Resilience For Dummies",
+      "campaign": "Data Modernization & Resilience, Data Modernization & Resilience",
+      "useCase": "",
+      "audience": "Enterprise",
+      "region": "AMER",
+      "funnelStage": "TOFU",
+      "status": "LIVE",
+      "date": "2026-12-07",
+      "endDate": "2027-03-31",
+      "period": "H2",
+      "channels": [
+        "Content Syndication"
+      ],
+      "image": "",
+      "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/ebook/cyber-resilience-for-dummies.pdf",
+      "liveAd": "",
+      "hubUrl": "https://hitachi-vantara.github.io/paid-media-hub/?asset=cs-cyber-for-dummies-REV"
+    },
+    {
+      "id": "media-1946376707243908",
+      "assetId": "cs-cyber-for-dummies-BW",
+      "tacticId": "FY26-Q3-DMR_CRM-BW-cyber-dumm-PS_B-All_Ind-Pros-All_AT-AMER-OACS",
+      "title": "Cyber Resilience For Dummies",
+      "campaign": "Data Modernization & Resilience, Data Modernization & Resilience",
+      "useCase": "",
+      "audience": "Enterprise",
+      "region": "AMER",
+      "funnelStage": "TOFU",
+      "status": "LIVE",
+      "date": "2026-12-07",
+      "endDate": "2027-03-31",
+      "period": "H2",
+      "channels": [
+        "Content Syndication"
+      ],
+      "image": "",
+      "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/ebook/cyber-resilience-for-dummies.pdf",
+      "liveAd": "",
+      "hubUrl": "https://hitachi-vantara.github.io/paid-media-hub/?asset=cs-cyber-for-dummies-BW"
+    },
+    {
       "id": "media-6281476973264772",
       "assetId": "LI-solve-the-six",
       "tacticId": "FY26-Q1-DMR_DPAE-SolveTheSix-PS_Mid-All_Ind-Pros-All_AT-AMER-OAPM",
@@ -556,6 +600,50 @@
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/ebook/solve-six-biggest-data-storage-challenges-ebook.pdf",
       "liveAd": "",
       "hubUrl": "https://hitachi-vantara.github.io/paid-media-hub/?asset=cs-solve-the-six-B2B"
+    },
+    {
+      "id": "media-4052608402325380",
+      "assetId": "cs-solve-the-six-REV",
+      "tacticId": "FY26-Q3-DMR_DPAE-REV-solve-six-PS_B-All_Ind-Pros-All_AT-AMER-OACS",
+      "title": "Solve the Six Biggest Data Storage Challenges",
+      "campaign": "Data Modernization & Resilience, Data Modernization & Resilience",
+      "useCase": "",
+      "audience": "Enterprise",
+      "region": "AMER",
+      "funnelStage": "TOFU",
+      "status": "LIVE",
+      "date": "2026-12-07",
+      "endDate": "2027-03-31",
+      "period": "H2",
+      "channels": [
+        "Content Syndication"
+      ],
+      "image": "",
+      "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/ebook/solve-six-biggest-data-storage-challenges-ebook.pdf",
+      "liveAd": "",
+      "hubUrl": "https://hitachi-vantara.github.io/paid-media-hub/?asset=cs-solve-the-six-REV"
+    },
+    {
+      "id": "media-7745567312314244",
+      "assetId": "cs-solve-the-six-BW",
+      "tacticId": "FY26-Q3-DMR_DPAE-BW-solve-six-PS_B-All_Ind-Pros-All_AT-AMER-OACS",
+      "title": "Solve the Six Biggest Data Storage Challenges",
+      "campaign": "Data Modernization & Resilience, Data Modernization & Resilience",
+      "useCase": "",
+      "audience": "Enterprise",
+      "region": "AMER",
+      "funnelStage": "TOFU",
+      "status": "LIVE",
+      "date": "2026-12-07",
+      "endDate": "2027-03-31",
+      "period": "H2",
+      "channels": [
+        "Content Syndication"
+      ],
+      "image": "",
+      "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/ebook/solve-six-biggest-data-storage-challenges-ebook.pdf",
+      "liveAd": "",
+      "hubUrl": "https://hitachi-vantara.github.io/paid-media-hub/?asset=cs-solve-the-six-BW"
     },
     {
       "id": "media-5045050646462340",
@@ -892,6 +980,50 @@
       "hubUrl": "https://hitachi-vantara.github.io/paid-media-hub/?asset=cs-eight-nines-B2B"
     },
     {
+      "id": "media-668576887078788",
+      "assetId": "cs-eight-nines-REV",
+      "tacticId": "FY26-Q3-DMR_DPAE-REV-eight-nines-PS_B-All_Ind-Pros-All_AT-AMER-OACS",
+      "title": "Eight Nines of Uptime",
+      "campaign": "Data Modernization & Resilience, Data Modernization & Resilience",
+      "useCase": "",
+      "audience": "Enterprise",
+      "region": "AMER",
+      "funnelStage": "MOFU",
+      "status": "LIVE",
+      "date": "2026-12-07",
+      "endDate": "2027-03-31",
+      "period": "H2",
+      "channels": [
+        "Content Syndication"
+      ],
+      "image": "",
+      "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/white-paper/how-block-storage-delivers-eight-nines-availability.pdf",
+      "liveAd": "",
+      "hubUrl": "https://hitachi-vantara.github.io/paid-media-hub/?asset=cs-eight-nines-REV"
+    },
+    {
+      "id": "media-2733746144673668",
+      "assetId": "cs-eight-nines-BW",
+      "tacticId": "FY26-Q3-DMR_DPAE-BW-eight-nines-PS_B-All_Ind-Pros-All_AT-AMER-OACS",
+      "title": "Eight Nines of Uptime",
+      "campaign": "Data Modernization & Resilience, Data Modernization & Resilience",
+      "useCase": "",
+      "audience": "Enterprise",
+      "region": "AMER",
+      "funnelStage": "MOFU",
+      "status": "LIVE",
+      "date": "2026-12-07",
+      "endDate": "2027-03-31",
+      "period": "H2",
+      "channels": [
+        "Content Syndication"
+      ],
+      "image": "",
+      "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/white-paper/how-block-storage-delivers-eight-nines-availability.pdf",
+      "liveAd": "",
+      "hubUrl": "https://hitachi-vantara.github.io/paid-media-hub/?asset=cs-eight-nines-BW"
+    },
+    {
       "id": "media-1038733834125188",
       "assetId": "LI-RET-resilient-by-design-mid",
       "tacticId": "FY26-Q3-DMR_CRM-RET-res-design-PS_Mid-All_Ind-Pros-All_AT-Global-EVW",
@@ -1048,6 +1180,50 @@
       "hubUrl": "https://hitachi-vantara.github.io/paid-media-hub/?asset=cs-legacy-to-velocity-B2B"
     },
     {
+      "id": "media-6926968020533124",
+      "assetId": "cs-legacy-to-velocity-REV",
+      "tacticId": "FY26-Q3-DMR_DPAE-REV-leg-veloc-PS_B-All_Ind-Pros-All_AT-AMER-OACS",
+      "title": "From legacy to velocity",
+      "campaign": "Data Modernization & Resilience, Data Modernization & Resilience",
+      "useCase": "",
+      "audience": "Enterprise",
+      "region": "AMER",
+      "funnelStage": "MOFU",
+      "status": "LIVE",
+      "date": "2026-12-07",
+      "endDate": "2027-03-31",
+      "period": "H2",
+      "channels": [
+        "Content Syndication"
+      ],
+      "image": "",
+      "url": "https://www.hitachivantara.com/en-us/gated-forms/from-legacy-to-velocity",
+      "liveAd": "",
+      "hubUrl": "https://hitachi-vantara.github.io/paid-media-hub/?asset=cs-legacy-to-velocity-REV"
+    },
+    {
+      "id": "media-6286689328430980",
+      "assetId": "cs-legacy-to-velocity-BW",
+      "tacticId": "FY26-Q3-DMR_DPAE-BW-leg-veloc-PS_B-All_Ind-Pros-All_AT-AMER-OACS",
+      "title": "From legacy to velocity",
+      "campaign": "Data Modernization & Resilience, Data Modernization & Resilience",
+      "useCase": "",
+      "audience": "Enterprise",
+      "region": "AMER",
+      "funnelStage": "MOFU",
+      "status": "LIVE",
+      "date": "2026-12-07",
+      "endDate": "2027-03-31",
+      "period": "H2",
+      "channels": [
+        "Content Syndication"
+      ],
+      "image": "",
+      "url": "https://www.hitachivantara.com/en-us/gated-forms/from-legacy-to-velocity",
+      "liveAd": "",
+      "hubUrl": "https://hitachi-vantara.github.io/paid-media-hub/?asset=cs-legacy-to-velocity-BW"
+    },
+    {
       "id": "media-8885704770191236",
       "assetId": "display-AI-LP",
       "tacticId": "FY26-Q2-AIDF_DRA-AI_LP-PS_HE-All_Ind-All_Seg-All_AT-AMER-OADP",
@@ -1116,6 +1292,52 @@
       "hubUrl": "https://hitachi-vantara.github.io/paid-media-hub/?asset=cs-accelerate-AI-guide"
     },
     {
+      "id": "media-4447703495868292",
+      "assetId": "cs-accelerate-AI-guide-BW",
+      "tacticId": "FY26-Q2-AIDF_DRA-BW-accelerate-ai-PS_HE-All_Ind-Pros-All_AT-AMER-OACS",
+      "title": "A Guide: Accelerate your AI success",
+      "campaign": "AI Data Foundation",
+      "useCase": "High Performance AI-Ready Infrastructure",
+      "audience": "Enterprise",
+      "region": "AMER",
+      "funnelStage": "MOFU",
+      "status": "LIVE",
+      "date": "2026-12-07",
+      "endDate": "2027-03-31",
+      "period": "H2",
+      "channels": [
+        "Paid Media",
+        "Content Syndication"
+      ],
+      "image": "",
+      "url": "https://www.hitachivantara.com/en-us/gated-forms/accelerate-your-ai-success",
+      "liveAd": "",
+      "hubUrl": "https://hitachi-vantara.github.io/paid-media-hub/?asset=cs-accelerate-AI-guide-BW"
+    },
+    {
+      "id": "media-312637104324484",
+      "assetId": "cs-accelerate-AI-guide-REV",
+      "tacticId": "FY26-Q2-AIDF_DRA-REV-accelerate-ai-PS_HE-All_Ind-Pros-All_AT-AMER-OACS",
+      "title": "A Guide: Accelerate your AI success",
+      "campaign": "AI Data Foundation",
+      "useCase": "High Performance AI-Ready Infrastructure",
+      "audience": "Enterprise",
+      "region": "AMER",
+      "funnelStage": "MOFU",
+      "status": "LIVE",
+      "date": "2026-12-07",
+      "endDate": "2027-03-31",
+      "period": "H2",
+      "channels": [
+        "Paid Media",
+        "Content Syndication"
+      ],
+      "image": "",
+      "url": "https://www.hitachivantara.com/en-us/gated-forms/accelerate-your-ai-success",
+      "liveAd": "",
+      "hubUrl": "https://hitachi-vantara.github.io/paid-media-hub/?asset=cs-accelerate-AI-guide-REV"
+    },
+    {
       "id": "media-5270704407576452",
       "assetId": "cs-2026-gigaom",
       "tacticId": "FY26-Q2-AIDF_DRA-2026-gigaom-PS_HE-All_Ind-Pros-All_AT-AMER-OACS",
@@ -1137,6 +1359,52 @@
       "url": "https://www.hitachivantara.com/en-us/gated-forms/gigaom-radar-for-object-storage",
       "liveAd": "",
       "hubUrl": "https://hitachi-vantara.github.io/paid-media-hub/?asset=cs-2026-gigaom"
+    },
+    {
+      "id": "media-3687841448853380",
+      "assetId": "cs-2026-gigaom-REV",
+      "tacticId": "FY26-Q3-AIDF_DRA-REV-2026-gigaom-PS_HE-All_Ind-Pros-All_AT-AMER-OACS",
+      "title": "2026 GigaOm Radar for Object Storage",
+      "campaign": "AI Data Foundation",
+      "useCase": "Data Readiness and Activation for AI",
+      "audience": "Enterprise",
+      "region": "AMER",
+      "funnelStage": "Hero",
+      "status": "LIVE",
+      "date": "2026-12-07",
+      "endDate": "2027-03-31",
+      "period": "H2",
+      "channels": [
+        "Paid Media",
+        "Content Syndication"
+      ],
+      "image": "",
+      "url": "https://www.hitachivantara.com/en-us/gated-forms/gigaom-radar-for-object-storage",
+      "liveAd": "",
+      "hubUrl": "https://hitachi-vantara.github.io/paid-media-hub/?asset=cs-2026-gigaom-REV"
+    },
+    {
+      "id": "media-2966504912715652",
+      "assetId": "cs-2026-gigaom-BW",
+      "tacticId": "FY26-Q3-AIDF_DRA-BW-2026-gigaom-PS_HE-All_Ind-Pros-All_AT-AMER-OACS",
+      "title": "2026 GigaOm Radar for Object Storage",
+      "campaign": "AI Data Foundation",
+      "useCase": "Data Readiness and Activation for AI",
+      "audience": "Enterprise",
+      "region": "AMER",
+      "funnelStage": "Hero",
+      "status": "LIVE",
+      "date": "2026-12-07",
+      "endDate": "2027-03-31",
+      "period": "H2",
+      "channels": [
+        "Paid Media",
+        "Content Syndication"
+      ],
+      "image": "",
+      "url": "https://www.hitachivantara.com/en-us/gated-forms/gigaom-radar-for-object-storage",
+      "liveAd": "",
+      "hubUrl": "https://hitachi-vantara.github.io/paid-media-hub/?asset=cs-2026-gigaom-BW"
     },
     {
       "id": "media-2105013788934020",
@@ -1497,6 +1765,50 @@
       "hubUrl": "https://hitachi-vantara.github.io/paid-media-hub/?asset=LI-modern-data-infra"
     },
     {
+      "id": "media-6882892159647620",
+      "assetId": "CS-Omdia-eBook-BW",
+      "tacticId": "FY26-Q3-DMR_DPAE-BW-Omdia-eBook-PS_B-All_Ind-Pros-All_AT-AMER-OACS",
+      "title": "The Storage  Modernization  Imperative",
+      "campaign": "Data Modernization & Resilience, Data Modernization & Resilience",
+      "useCase": "",
+      "audience": "Enterprise",
+      "region": "AMER",
+      "funnelStage": "MOFU",
+      "status": "LIVE",
+      "date": "2026-12-07",
+      "endDate": "2027-03-31",
+      "period": "H2",
+      "channels": [
+        "Content Syndication"
+      ],
+      "image": "",
+      "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/ebook/new-omdia-report-storage-ai-cyber-resilience.pdf",
+      "liveAd": "",
+      "hubUrl": "https://hitachi-vantara.github.io/paid-media-hub/?asset=CS-Omdia-eBook-BW"
+    },
+    {
+      "id": "media-7252818654920580",
+      "assetId": "CS-Omdia-eBook-BW",
+      "tacticId": "FY26-Q3-DMR_DPAE-REV-Omdia-eBook-PS_B-All_Ind-Pros-All_AT-AMER-OACS",
+      "title": "The Storage  Modernization  Imperative",
+      "campaign": "Data Modernization & Resilience, Data Modernization & Resilience",
+      "useCase": "",
+      "audience": "Enterprise",
+      "region": "AMER",
+      "funnelStage": "MOFU",
+      "status": "LIVE",
+      "date": "2026-12-07",
+      "endDate": "2027-03-31",
+      "period": "H2",
+      "channels": [
+        "Content Syndication"
+      ],
+      "image": "",
+      "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/ebook/new-omdia-report-storage-ai-cyber-resilience.pdf",
+      "liveAd": "",
+      "hubUrl": "https://hitachi-vantara.github.io/paid-media-hub/?asset=CS-Omdia-eBook-BW"
+    },
+    {
       "id": "media-5125357511638916",
       "assetId": "CS-Omdia-eBook_RD",
       "tacticId": "FY26-Q3-DMR_DPAE-RD-Omdia-eBook-PS_B-All_Ind-Pros-All_AT-EMEA-OACS",
@@ -1539,6 +1851,96 @@
       "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/ebook/new-omdia-report-storage-ai-cyber-resilience.pdf",
       "liveAd": "",
       "hubUrl": "https://hitachi-vantara.github.io/paid-media-hub/?asset=CS-Omdia-eBook_B2B"
+    },
+    {
+      "id": "media-8752524996902788",
+      "assetId": "CS-AI-Era-BW",
+      "tacticId": "FY26-Q3-AIDF_HPAI-BW-AI-Era-PS_B-All_Ind-Pros-All_AT-AMER-OACS",
+      "title": "Trust, Continuity, and Competitive Advantage in the AI Era​​ | eBook",
+      "campaign": "AI Data Foundation",
+      "useCase": "High Performance AI-Ready Infrastructure",
+      "audience": "Enterprise",
+      "region": "AMER",
+      "funnelStage": "TOFU",
+      "status": "LIVE",
+      "date": "2026-12-07",
+      "endDate": "2027-03-31",
+      "period": "H2",
+      "channels": [
+        "Paid Media",
+        "Content Syndication"
+      ],
+      "image": "",
+      "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/ebook/trust-continuity-competitive-advantage-ai-era.pdf",
+      "liveAd": "",
+      "hubUrl": "https://hitachi-vantara.github.io/paid-media-hub/?asset=CS-AI-Era-BW"
+    },
+    {
+      "id": "media-5110880078135172",
+      "assetId": "CS-AI-Era-REV",
+      "tacticId": "FY26-Q3-AIDF_HPAI-REV-AI-Era-PS_B-All_Ind-Pros-All_AT-AMER-OACS",
+      "title": "Trust, Continuity, and Competitive Advantage in the AI Era​​ | eBook",
+      "campaign": "AI Data Foundation",
+      "useCase": "High Performance AI-Ready Infrastructure",
+      "audience": "Enterprise",
+      "region": "AMER",
+      "funnelStage": "TOFU",
+      "status": "LIVE",
+      "date": "2026-12-07",
+      "endDate": "2027-03-31",
+      "period": "H2",
+      "channels": [
+        "Paid Media",
+        "Content Syndication"
+      ],
+      "image": "",
+      "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/ebook/trust-continuity-competitive-advantage-ai-era.pdf",
+      "liveAd": "",
+      "hubUrl": "https://hitachi-vantara.github.io/paid-media-hub/?asset=CS-AI-Era-REV"
+    },
+    {
+      "id": "media-5227832118345604",
+      "assetId": "CS-Sovereign-AI-BW",
+      "tacticId": "FY26-Q3-AIDF_DRA-BW-Sovereign-AI-PS_HE-All_Ind-Pros-All_AT-AMER-OACS",
+      "title": "Sovereign AI Starts With Resilient Data.",
+      "campaign": "AI Data Foundation",
+      "useCase": "Data Readiness and Activation for AI",
+      "audience": "Enterprise",
+      "region": "AMER",
+      "funnelStage": "TOFU",
+      "status": "LIVE",
+      "date": "2026-12-07",
+      "endDate": "2027-11-01",
+      "period": "H2",
+      "channels": [
+        "Content Syndication"
+      ],
+      "image": "",
+      "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/white-paper/sovereign-ai-data-center-white-paper.pdf",
+      "liveAd": "",
+      "hubUrl": "https://hitachi-vantara.github.io/paid-media-hub/?asset=CS-Sovereign-AI-BW"
+    },
+    {
+      "id": "media-5569216439385988",
+      "assetId": "CS-Sovereign-AI-REV",
+      "tacticId": "FY26-Q3-AIDF_DRA-REV-Sovereign-AI-PS_HE-All_Ind-Pros-All_AT-AMER-OACS",
+      "title": "Sovereign AI Starts With Resilient Data.",
+      "campaign": "AI Data Foundation",
+      "useCase": "Data Readiness and Activation for AI",
+      "audience": "Enterprise",
+      "region": "AMER",
+      "funnelStage": "TOFU",
+      "status": "LIVE",
+      "date": "2026-12-07",
+      "endDate": "2027-11-01",
+      "period": "H2",
+      "channels": [
+        "Content Syndication"
+      ],
+      "image": "",
+      "url": "https://www.hitachivantara.com/content/dam/hvac/pdfs/white-paper/sovereign-ai-data-center-white-paper.pdf",
+      "liveAd": "",
+      "hubUrl": "https://hitachi-vantara.github.io/paid-media-hub/?asset=CS-Sovereign-AI-REV"
     }
   ]
 }
