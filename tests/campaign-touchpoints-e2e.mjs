@@ -52,7 +52,7 @@ try{
  await page.screenshot({path:'test-artifacts/touch-map-desktop.png',fullPage:true});
  assert.equal(await page.locator('#tpSpecific').count(),0);const sc=await page.evaluate(()=>window.__playbook.touchpoints.model.scoped);assert(sc.every(d=>!d.useCases?.length||d.useCases.includes('Cyber Risk Mitigation & Recovery')));
  assert.equal(await page.locator('#tpPeriod').count(),0);
- await page.locator('[data-tp-mode="overview"]').click();assert(await page.locator('#journey .journey').count());
+ if(await page.locator('.journey-more').getAttribute('open')===null)await page.locator('.journey-more > summary').click();if(await page.locator('.journey-more').getAttribute('open')===null)await page.locator('.journey-more > summary').click();await page.locator('[data-tp-mode="overview"]').click();assert(await page.locator('#journey .journey').count());
  await page.locator('[data-tp-mode="map"]').click();await page.setViewportSize({width:390,height:844});await page.screenshot({path:'test-artifacts/touch-map-mobile.png',fullPage:true});assert(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2),'mobile no document overflow');
  await page.setViewportSize({width:1440,height:1000});
  await page.locator('#slideEntry').click();
