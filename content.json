@@ -1,5 +1,5 @@
 {
-  "lastRefreshed": "2026-12-17T08:40:09.768243+00:00",
+  "lastRefreshed": "2026-12-17T14:54:39.121741+00:00",
   "items": [
     {
       "id": "10-reasons-to-buy-build-or-borrow-ai-implementation-ebook-1",
@@ -5052,7 +5052,7 @@
       "publishedByVendor": "Hitachi Vantara",
       "notes": "",
       "actionRequired": "",
-      "abstract": "",
+      "abstract": "Explore why a reliable, secure and scalable data foundation is essential for turning AI, analytics and digital transformation investments into measurable business outcomes. It highlights how consistent performance, simplified operations and SLA-backed reliability help organisations reduce risk, improve efficiency and innovate with confidence. Through industry examples and a practical self-assessment, the ebook helps IT leaders evaluate their data infrastructure and identify opportunities to strengthen resilience, scalability and long-term business success.",
       "webinarImage": null,
       "approvedNewsImageUrl": null,
       "newsAnnouncement": "Not Requested",
@@ -13766,8 +13766,8 @@
       "issueType": "; No Promo"
     },
     {
-      "id": "modernizing-enterprise-infrastructure-for-ai-519",
-      "title": "Modernizing enterprise infrastructure for AI",
+      "id": "mit-technology-review-modernizing-enterprise-infrastructure-for-ai-519",
+      "title": "MIT Technology Review: Modernizing enterprise infrastructure for AI",
       "url": "https://www.hitachivantara.com/en-us/gated-forms/mittri-hitachi-cisco-report-modernized-enterprise-infrastructure-ai",
       "type": "Analyst Report",
       "campaign": "AI Data Foundation, Data Modernization & Resilience, Partner Connect",
@@ -13782,8 +13782,15 @@
       "partnerUse": true,
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
-      "primaryActivation": "",
-      "plannedActivations": [],
+      "primaryActivation": "Content Syndication, Outbound Email, Paid Social, Paid Search, Organic Social, Sales Email",
+      "plannedActivations": [
+        "Content Syndication",
+        "Outbound Email / Email Cadence",
+        "Paid Media",
+        "Paid Search",
+        "Organic Social",
+        "Sales Outreach"
+      ],
       "marketingEmail": null,
       "outboundEmailEnterprise": null,
       "outboundBannerEnterprise": null,
@@ -13797,7 +13804,7 @@
       "ownerIndividual": "Barbara G\u00f6tz",
       "publishedByVendor": "MIT Technology Review",
       "notes": "",
-      "actionRequired": "Create promotion plan",
+      "actionRequired": "",
       "abstract": "Learn how organizations are modernizing infrastructure to support AI initiatives while balancing performance, governance, cyber resilience, and cost. This MIT Technology Review analyst report examines why enterprises are adopting hybrid infrastructure strategies and how validated architectures can help accelerate AI deployment.",
       "webinarImage": null,
       "approvedNewsImageUrl": null,
@@ -13808,7 +13815,7 @@
       "partnerCampaignLink": null,
       "fiscalYear": "FY27",
       "fiscalQuarter": "Q3",
-      "issueType": "; No Promo"
+      "issueType": ""
     }
   ]
 }
