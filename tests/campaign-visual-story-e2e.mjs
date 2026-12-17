@@ -30,7 +30,7 @@ const base='http://127.0.0.1:8765/living-playbook.html';
 const wait=()=>page.waitForFunction(()=>window.__playbook?.touchpoints?.model?.tracks?.length>0,{timeout:30000});
 try{
  await page.goto(base+'?campaign=dmr&usecase=crmr&tab=journey&fy=FY26&q=all&activity=all',{waitUntil:'domcontentloaded'});await wait();
- assert.equal(await page.evaluate(()=>window.__playbook.touchpoints.mode),'experience');
+ assert.equal(await page.evaluate(()=>window.__playbook.touchpoints.mode),'flow');assert(await page.getByText('Integrated campaign orchestration',{exact:true}).count());await page.locator('[data-tp-mode="experience"]').click();
  assert.equal(await page.locator('.vs-board').count(),1);
  assert.equal(await page.locator('.vs-five .vs-stage').count(),5);
  const names=await page.locator('.vs-stage h4').allTextContents();assert.deepEqual(names,['Prospecting','Engagement','Retargeting','Nurture','Conversion']);
@@ -42,7 +42,7 @@ try{
   assert(model[0].stages.some(x=>x.records.length>0),uc+' source examples');
   assert(model[0].stages.flatMap(s=>s.records).every(d=>!d.useCases?.length||d.useCases.includes(model[0].uc.name)),uc+' no cross-case contamination');
   themes.push(model[0].stages.map(x=>x.theme).join('|'));
-  await page.locator('[data-tp-mode="architecture"]').click();assert(await page.locator('[data-vs-track]').count()>0,uc+' sequence matrix');
+  if(!(await page.locator('.journey-more').getAttribute('open')!==null))await page.locator('.journey-more > summary').click();await page.locator('[data-tp-mode="architecture"]').click();assert(await page.locator('[data-vs-track]').count()>0,uc+' sequence matrix');
   await page.locator('[data-tp-mode="experience"]').click();
  }
  assert.equal(new Set(themes).size,5);
@@ -52,14 +52,14 @@ try{
  await cards.first().click();assert(await page.locator('#vsDialog[open]').count());assert(await page.getByText('Connected activities',{exact:false}).count()>0);await page.locator('[data-vs-close]').click();
  await page.locator('[data-vs-case-all]').first().click();assert(await page.locator('#vsDialog[open] .vs-mini').count()>0);await page.locator('[data-vs-close]').click();
  await mkdir('test-artifacts',{recursive:true});await page.screenshot({path:'test-artifacts/visual-usecase-desktop.png',fullPage:true});
- await page.locator('[data-tp-mode="architecture"]').click();assert.equal(await page.locator('[data-vs-track]').count(),4);
+ if(!(await page.locator('.journey-more').getAttribute('open')!==null))await page.locator('.journey-more > summary').click();await page.locator('[data-tp-mode="architecture"]').click();assert.equal(await page.locator('[data-vs-track]').count(),4);
  assert.equal(await page.locator('.vs-matrix .vs-mini').count(),21);
  await page.screenshot({path:'test-artifacts/nurture-architecture.png',fullPage:true});
  await page.locator('#extraFilters > summary').click();await page.locator('#fAud').selectOption('ent');assert.equal(await page.locator('[data-vs-track]').count(),3);
  await page.locator('#fAud').selectOption('mid');assert.equal(await page.locator('[data-vs-track]').count(),3);
  await page.locator('#fAud').selectOption('all');
  await page.locator('[data-tp-mode="flow"]').click();assert(await page.getByText('Engagement and intent review',{exact:true}).count());await page.screenshot({path:'test-artifacts/branching-orchestration.png',fullPage:true});
- await page.locator('.journey-more > summary').click();await page.locator('[data-tp-mode="extension"]').click();assert(await page.getByText('Global campaign foundation',{exact:false}).count());assert.equal(await page.getByText('Regional / field activation',{exact:true}).count(),0);
+ if(await page.locator('.journey-more').getAttribute('open')===null)await page.locator('.journey-more > summary').click();await page.locator('[data-tp-mode="extension"]').click();assert(await page.getByText('Global campaign foundation',{exact:false}).count());assert.equal(await page.getByText('Regional / field activation',{exact:true}).count(),0);
  await page.locator('[data-tp-mode="map"]').click();assert(await page.locator('.tp-map').count()>0);
  await page.locator('[data-tp-mode="alignment"]').click();assert(await page.locator('.tp-table').count());
  await page.locator('[data-tp-mode="sequence"]').click();assert.equal(await page.locator('[data-track]').count(),4);
@@ -72,7 +72,7 @@ try{
  assert(deck.n>specs.length);const boardHeaders=await page.evaluate(async()=>{const p=await window.__playbook.buildDeck();return p._slides.map(s=>JSON.stringify(s._slideObjects||[])).filter(t=>t.includes('Customer experience')&&t.includes('Prospecting'))});assert(boardHeaders.length>0);for(const t of boardHeaders){assert(!t.includes('Customer experience · Data Modernization'));assert(!t.includes('Integrated Campaign View · Data Modernization'));}assert(deck.text.includes('Data Modernization & Resilience ›'),'parent campaign paired with use case in editable slide text');assert(deck.visualBoard,'actual creative embedded in five-motion slide');for(const x of ['Prospecting','Retargeting','Qualification','Messaging architecture','Partner activation'])assert(deck.text.includes(x),x+' in editable deck');
  await page.screenshot({path:'test-artifacts/visual-slide-preview.png',fullPage:true});
  await page.locator('#csQuery').fill(ref.tracks[0].steps[0].subject);await page.locator('#csQuery').press('Enter');await page.locator('#csDates').check();await page.locator('#csAll').check();assert(await page.locator('.cs-card').count()>0);
- await page.evaluate(()=>window.__playbook.set({camp:'all',uc:'all',aud:'all',geo:'all',tab:'journey'}));assert.equal(await page.locator('.journey-choice [data-vs-focus]').count(),5);assert.equal(await page.locator('.vs-board').count(),0);await page.locator('.journey-choice [data-vs-focus]').first().click();assert.equal(await page.locator('.vs-board').count(),1);await page.evaluate(()=>window.__playbook.set({camp:'all',uc:'all',aud:'all',geo:'all',tab:'journey'}));await page.locator('[data-tp-mode="architecture"]').click();assert.equal(await page.locator('[data-vs-track]').count(),15);const titles=await page.locator('.vs-matrix-group h3').allTextContents();assert(titles.some(t=>t.includes('AI Data Foundation ›'))&&titles.some(t=>t.includes('Data Modernization & Resilience ›')));assert.equal(await page.locator('.vs-matrix .vs-mini').count(),73);
+ await page.evaluate(()=>window.__playbook.set({camp:'all',uc:'all',aud:'all',geo:'all',tab:'journey'}));assert.equal(await page.locator('.journey-choice [data-vs-focus]').count(),5);assert.equal(await page.locator('.vs-board').count(),0);await page.locator('.journey-choice [data-vs-focus]').first().click();assert.equal(await page.locator('.vs-board').count(),1);await page.evaluate(()=>window.__playbook.set({camp:'all',uc:'all',aud:'all',geo:'all',tab:'journey'}));if(!(await page.locator('.journey-more').getAttribute('open')!==null))await page.locator('.journey-more > summary').click();await page.locator('[data-tp-mode="architecture"]').click();assert.equal(await page.locator('[data-vs-track]').count(),15);const titles=await page.locator('.vs-matrix-group h3').allTextContents();assert(titles.some(t=>t.includes('AI Data Foundation ›'))&&titles.some(t=>t.includes('Data Modernization & Resilience ›')));assert.equal(await page.locator('.vs-matrix .vs-mini').count(),73);
  await page.locator('#slideEntry').click();
  const portfolio=await page.evaluate(()=>{const V=window.__playbook.view;return {specs:V.deckSpecs,cover:V.slides[0].html,slides:V.slides.map(s=>s.name),partner:V.partnerReady.length,partnerEmails:V.partnerEmailAssets.length,customer:V.customerEmailAssets.length,library:V.pem.length,state:window.__playbook.state}});
  assert.equal(portfolio.specs.filter(s=>s.layout==='board').length,5);
