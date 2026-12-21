@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated": "2026-11-11",
+  "updated": "2026-12-21",
   "note": "Legacy DPAE, HCPO, and CRMR/CMR-named email templates retired; newly supplied resource-named templates are maintained in pam-uploaded-emails.json.",
   "emails": [
     {
@@ -39,61 +39,54 @@
       "week": 1,
       "title": "Fast Start · Week 1 · US & Canada",
       "subject": "Fast Start: up to $22,000 in rewards per rep",
-      "body": "Hi [First Name],\n\nI wanted to make sure you saw the enhanced VSP One Fast Start Program. I think it’s worth a look for you and your team. It’s designed to help you sell more VSP One, and it pays you along the way. Fast Start brings together four things: promotional pricing, sales resources, a ready-to-launch marketing campaign and cash incentives. I’d start with the incentives. Each of your sales and pre-sales reps can earn up to $22,000, and the first rewards come before a deal even closes:\n\nBefore the deal closes (brand-new customers)\nCoE demo or data discovery $500\nApproved deal registration $500\n\nWhen the deal closes (sales and pre-sales reps each earn)\nVSP One Block 24 $1,000 per rep\nVSP One Block 26 $2,000 per rep\nVSP One Block 28 $2,500 per rep\nVSP One Block High End $5,000 per rep\n\nAfter the win\nPublished customer success story $1,500 each, up to $4,500\n\nThe marketing campaign is the easiest way to get started. The emails, landing pages and social posts are already built. You co-brand them with your logo, activate the campaign, and it helps you create the conversations that lead to demos and deal registrations.\n\nCo-brand and activate the campaign ➔\n\nOne thing to do early: register in the Incentive Portal so you can claim rewards as you earn them. I’m happy to walk you through it on a quick call and help you pick the first customer to go after. Just reply and we’ll find a time.\n\nStart Selling Now ➔\n\nBest,\n[Your name]\n\nFull program terms: US incentives | Canada incentives. Payouts are in USD; Canadian partners can convert to CAD.\n\nLINKS\nFast Start program: https://www.partnermarketing.hitachivantara.com/FastStart?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk1_PAM&utm_content=US_program\nUS incentives: https://stwb.co/ehpzsph\nCanada incentives: https://stwb.co/ehppzrc\nCustomer story incentive: https://hitachivantara.atworkweb.com/Customer-Stories-Incentives\nReady-to-launch marketing campaign: https://www.partnermarketing.hitachivantara.com/VSPOnePromo?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk1_PAM&utm_content=US_mktg#iupjm4\nCo-brand and activate campaign: https://hitachivantara.atworkweb.com/VSPOnePromo?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk1_PAM&utm_content=US_campaign#ibkviq\nIncentive Portal: https://www.citplatform.com/hitachivantara/1.aspx\nStart Selling Now: https://www.partnermarketing.hitachivantara.com/FastStart?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk1_PAM&utm_content=US_start\n\nHelpful partner links:\nPartner Portal ↗ https://partnerportal.hitachivantara.com/s/\nPartner Marketing Hub ↗ https://partnermarketing.hitachivantara.com/\nHitachi Vantara Partner Program ↗ https://www.hitachivantara.com/en-us/partners/partner-ecosystem",
+      "body": "Hi [First name],\n\n[Optional personal line: a recent conversation, an opportunity, or a thank-you. Delete if not needed.]\n\nI wanted to make sure you saw a new Hitachi Vantara program that I think is worth a look for you and your team: the VSP One Fast Start Program (https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Global?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk1_PAM&utm_content=US_start). It’s designed to help you sell more VSP One, and it pays you along the way.\n\nFast Start brings together four things: promotional pricing, sales resources, a ready-to-launch marketing campaign and cash incentives. I’d start with the incentives. Each of your sales and pre-sales reps can earn up to $22,000, and the first rewards come before a deal even closes:\n\nBEFORE THE DEAL CLOSES (BRAND-NEW CUSTOMERS)\n  CoE demo or data discovery: $500\n  Approved deal registration: $500\nWHEN THE DEAL CLOSES (SALES AND PRE-SALES REPS EACH EARN)\n  VSP One Block 24: $1,000 per rep\n  VSP One Block 26: $2,000 per rep\n  VSP One Block 28: $2,500 per rep\n  VSP One Block High End: $5,000 per rep\nAFTER THE WIN\n  Published customer success story: $1,500 each, up to $4,500\n\nThe marketing campaign is the easiest way to get started. The emails, landing pages and social posts are already built. You co-brand them with your logo, activate the campaign, and it helps you create the conversations that lead to demos and deal registrations. Co-brand and activate the campaign ➔ (https://hitachivantara.atworkweb.com/VSPOnePromo?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk1_PAM&utm_content=US_campaign#ibkviq)\n\nOne thing to do early: register in the Incentive Portal (https://www.citplatform.com/hitachivantara/1.aspx) so you can claim rewards as you earn them.\n\nI’m happy to walk you through it on a quick call and help you pick the first customer to go after. Just reply and we’ll find a time.\n\nStart Selling Now ➔ (https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Global?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk1_PAM&utm_content=US_start)\n\nBest,\n\n[Your name]\n\nFull program terms: Fast Start incentives (https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Incentives-AMER?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk1_PAM&utm_content=US_terms). Payouts are in USD; Canadian partners can convert to CAD.",
       "links": [
         {
-          "label": "Fast Start program",
-          "url": "https://www.partnermarketing.hitachivantara.com/FastStart?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk1_PAM&utm_content=US_program"
+          "label": "VSP One Fast Start Program",
+          "url": "https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Global?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk1_PAM&utm_content=US_start"
         },
         {
-          "label": "US incentives",
-          "url": "https://stwb.co/ehpzsph"
+          "label": "CoE demo or data discovery",
+          "url": "https://coe.hitachivantara.com/en-us/home.html"
         },
         {
-          "label": "Canada incentives",
-          "url": "https://stwb.co/ehppzrc"
+          "label": "Approved deal registration",
+          "url": "https://partnerportal.hitachivantara.com/s/promotions-center"
         },
         {
-          "label": "Customer story incentive",
-          "url": "https://hitachivantara.atworkweb.com/Customer-Stories-Incentives"
+          "label": "VSP One Block High End",
+          "url": "https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Incentives-AMER?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk1_PAM&utm_content=US_highend"
         },
         {
-          "label": "Ready-to-launch marketing campaign",
-          "url": "https://www.partnermarketing.hitachivantara.com/VSPOnePromo?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk1_PAM&utm_content=US_mktg#iupjm4"
+          "label": "Published customer success story",
+          "url": "https://www.partnermarketing.hitachivantara.com/CustomerAdvocacy?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk1_PAM&utm_content=US_stories"
         },
         {
-          "label": "Co-brand and activate campaign",
+          "label": "Co-brand and activate the campaign ➔",
           "url": "https://hitachivantara.atworkweb.com/VSPOnePromo?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk1_PAM&utm_content=US_campaign#ibkviq"
         },
         {
-          "label": "Incentive Portal",
+          "label": "register in the Incentive Portal",
           "url": "https://www.citplatform.com/hitachivantara/1.aspx"
         },
         {
-          "label": "Start Selling Now",
-          "url": "https://www.partnermarketing.hitachivantara.com/FastStart?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk1_PAM&utm_content=US_start"
+          "label": "Start Selling Now ➔",
+          "url": "https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Global?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk1_PAM&utm_content=US_start"
         },
         {
-          "label": "Partner Portal",
-          "url": "https://partnerportal.hitachivantara.com/s/"
-        },
-        {
-          "label": "Partner Marketing Hub",
-          "url": "https://partnermarketing.hitachivantara.com/"
-        },
-        {
-          "label": "Hitachi Vantara Partner Program",
-          "url": "https://www.hitachivantara.com/en-us/partners/partner-ecosystem"
+          "label": "Fast Start incentives",
+          "url": "https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Incentives-AMER?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk1_PAM&utm_content=US_terms"
         }
       ],
       "status": "Ready to personalize",
-      "source": "FY26 Fast Start Promotional Resources · Email Schedule (3) · Row 7 · PAM Email Message (with links)",
+      "source": "PAM_Email_Wk1_US.eml · Original Outlook HTML and plain-text alternative supplied by Partner Programs Marketing",
       "objective": "Campaign promotion",
       "language": "English",
       "reviewStatus": "Needs review",
       "reviewOwner": "Partner Programs Marketing",
       "lastReviewed": "",
-      "reviewDue": ""
+      "reviewDue": "",
+      "htmlBody": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><title>Fast Start: up to $22,000 in rewards per rep</title></head><body style=\"font-family:Calibri,Arial,Helvetica,sans-serif;font-size:11pt;color:#000000;\">\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">Hi <span style=\"background-color:#FFFF00;\">[First name]</span>,</p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\"><span style=\"background-color:#FFFF00;\">[Optional personal line: a recent conversation, an opportunity, or a thank-you. Delete if not needed.]</span></p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">I wanted to make sure you saw a new Hitachi Vantara program that I think is worth a look for you and your team: the <a href=\"https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Global?utm_source=pam&amp;utm_medium=email&amp;utm_campaign=FY26_FastStart_Wk1_PAM&amp;utm_content=US_start\" style=\"color:#C40016;text-decoration:underline;font-weight:bold;\">VSP One Fast Start Program</a>. It’s designed to help you sell more VSP One, and it pays you along the way.</p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">Fast Start brings together four things: promotional pricing, sales resources, a ready-to-launch marketing campaign and cash incentives. I’d start with the incentives. Each of your sales and pre-sales reps can earn up to <b>$22,000</b>, and the first rewards come before a deal even closes:</p>\n<table cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"560\" style=\"border-collapse:collapse;width:560px;max-width:100%;margin:2px 0 16px 0;\"><tr><td colspan=\"2\" style=\"background-color:#EDEDED;padding:6px 10px;font-weight:bold;font-size:10pt;border:1px solid #CCCCCC;\">Before the deal closes (brand-new customers)</td></tr><tr><td style=\"padding:7px 10px;border:1px solid #CCCCCC;\"><a href=\"https://coe.hitachivantara.com/en-us/home.html\" style=\"color:#C40016;text-decoration:underline;\">CoE demo or data discovery</a></td><td align=\"right\" style=\"padding:7px 10px;border:1px solid #CCCCCC;font-weight:bold;white-space:nowrap;\">$500</td></tr><tr><td style=\"padding:7px 10px;border:1px solid #CCCCCC;\"><a href=\"https://partnerportal.hitachivantara.com/s/promotions-center\" style=\"color:#C40016;text-decoration:underline;\">Approved deal registration</a></td><td align=\"right\" style=\"padding:7px 10px;border:1px solid #CCCCCC;font-weight:bold;white-space:nowrap;\">$500</td></tr><tr><td colspan=\"2\" style=\"background-color:#EDEDED;padding:6px 10px;font-weight:bold;font-size:10pt;border:1px solid #CCCCCC;\">When the deal closes (sales and pre-sales reps each earn)</td></tr><tr><td style=\"padding:7px 10px;border:1px solid #CCCCCC;\">VSP One Block 24</td><td align=\"right\" style=\"padding:7px 10px;border:1px solid #CCCCCC;font-weight:bold;white-space:nowrap;\">$1,000 per rep</td></tr><tr><td style=\"padding:7px 10px;border:1px solid #CCCCCC;\">VSP One Block 26</td><td align=\"right\" style=\"padding:7px 10px;border:1px solid #CCCCCC;font-weight:bold;white-space:nowrap;\">$2,000 per rep</td></tr><tr><td style=\"padding:7px 10px;border:1px solid #CCCCCC;\">VSP One Block 28</td><td align=\"right\" style=\"padding:7px 10px;border:1px solid #CCCCCC;font-weight:bold;white-space:nowrap;\">$2,500 per rep</td></tr><tr><td style=\"padding:7px 10px;border:1px solid #CCCCCC;\"><a href=\"https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Incentives-AMER?utm_source=pam&amp;utm_medium=email&amp;utm_campaign=FY26_FastStart_Wk1_PAM&amp;utm_content=US_highend\" style=\"color:#C40016;text-decoration:underline;\">VSP One Block High End</a></td><td align=\"right\" style=\"padding:7px 10px;border:1px solid #CCCCCC;font-weight:bold;white-space:nowrap;\">$5,000 per rep</td></tr><tr><td colspan=\"2\" style=\"background-color:#EDEDED;padding:6px 10px;font-weight:bold;font-size:10pt;border:1px solid #CCCCCC;\">After the win</td></tr><tr><td style=\"padding:7px 10px;border:1px solid #CCCCCC;\"><a href=\"https://www.partnermarketing.hitachivantara.com/CustomerAdvocacy?utm_source=pam&amp;utm_medium=email&amp;utm_campaign=FY26_FastStart_Wk1_PAM&amp;utm_content=US_stories\" style=\"color:#C40016;text-decoration:underline;\">Published customer success story</a></td><td align=\"right\" style=\"padding:7px 10px;border:1px solid #CCCCCC;font-weight:bold;white-space:nowrap;\">$1,500 each, up to $4,500</td></tr></table>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">The marketing campaign is the easiest way to get started. The emails, landing pages and social posts are already built. You co-brand them with your logo, activate the campaign, and it helps you create the conversations that lead to demos and deal registrations. <a href=\"https://hitachivantara.atworkweb.com/VSPOnePromo?utm_source=pam&amp;utm_medium=email&amp;utm_campaign=FY26_FastStart_Wk1_PAM&amp;utm_content=US_campaign#ibkviq\" style=\"color:#C40016;text-decoration:underline;\">Co-brand and activate the campaign ➔</a></p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">One thing to do early: <a href=\"https://www.citplatform.com/hitachivantara/1.aspx\" style=\"color:#C40016;text-decoration:underline;\">register in the Incentive Portal</a> so you can claim rewards as you earn them.</p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">I’m happy to walk you through it on a quick call and help you pick the first customer to go after. Just reply and we’ll find a time.</p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\"><a href=\"https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Global?utm_source=pam&amp;utm_medium=email&amp;utm_campaign=FY26_FastStart_Wk1_PAM&amp;utm_content=US_start\" style=\"color:#C40016;text-decoration:underline;font-weight:bold;\">Start Selling Now ➔</a></p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">Best,</p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\"><span style=\"background-color:#FFFF00;\">[Your name]</span></p>\n<p style=\"margin:14px 0 0 0;font-size:9pt;color:#666666;\">Full program terms: <a href=\"https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Incentives-AMER?utm_source=pam&amp;utm_medium=email&amp;utm_campaign=FY26_FastStart_Wk1_PAM&amp;utm_content=US_terms\" style=\"color:#C40016;text-decoration:underline;\">Fast Start incentives</a>. Payouts are in USD; Canadian partners can convert to CAD.</p>\n</body></html>"
     },
     {
       "id": "fast-start-w1-latam",
@@ -103,57 +96,50 @@
       "week": 1,
       "title": "Fast Start · Week 1 · Latin America",
       "subject": "Fast Start: up to $5,750 in rewards per seller",
-      "body": "Hi [First Name],\n\nI wanted to make sure you saw the enhanced VSP One Fast Start Program. I think it’s worth a look for you and your team. It’s designed to help you sell more VSP One, and it pays you along the way. Fast Start brings together four things: promotional pricing, sales resources, a ready-to-launch marketing campaign and cash incentives. I’d start with the incentives. Each of your sellers can earn up to $5,750, and the first rewards come before a deal even closes:\n\nBefore the deal closes (brand-new clients)\nCoE demo or data discovery $200\nApproved deal registration $200\n\nWhile you build skills\nHQT-1026: Solution Selling certification $50\nHQT-2226: Presales Data Infrastructure Foundation certification $100\n\nAfter the win\nPublished customer success story $1,500 each, up to $4,500\n\nThe marketing campaign is the easiest way to get started. The emails, landing pages and social posts are already built. You co-brand them with your logo, activate the campaign, and it helps you create the conversations that lead to demos and deal registrations.\n\nCo-brand and activate the campaign ➔\n\nOne thing to do early: register in the Incentive Portal so you can claim rewards as you earn them. I’m happy to walk you through it on a quick call and help you pick the first client to go after. Just reply and we’ll find a time.\n\nStart Selling Now ➔\n\nBest,\n[Your name]\n\nFull program terms: LATAM incentives. Payouts are in USD.\n\nLINKS\nFast Start program: https://www.partnermarketing.hitachivantara.com/FastStart?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk1_PAM&utm_content=LATAM_program\nLATAM incentives: https://stwb.co/ehpelhh\nCustomer story incentive: https://hitachivantara.atworkweb.com/Customer-Stories-Incentives\nReady-to-launch marketing campaign: https://www.partnermarketing.hitachivantara.com/VSPOnePromo?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk1_PAM&utm_content=LATAM_mktg#iupjm4\nCo-brand and activate campaign: https://hitachivantara.atworkweb.com/VSPOnePromo?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk1_PAM&utm_content=LATAM_campaign#ibkviq\nIncentive Portal: https://www.citplatform.com/hitachivantara/1.aspx\nStart Selling Now: https://www.partnermarketing.hitachivantara.com/FastStart?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk1_PAM&utm_content=LATAM_start\n\nHelpful partner links:\nPartner Portal ↗ https://partnerportal.hitachivantara.com/s/\nPartner Marketing Hub ↗ https://partnermarketing.hitachivantara.com/\nHitachi Vantara Partner Program ↗ https://www.hitachivantara.com/en-us/partners/partner-ecosystem",
+      "body": "Hi [First name],\n\n[Optional personal line: a recent conversation, an opportunity, or a thank-you. Delete if not needed.]\n\nI wanted to make sure you saw a new Hitachi Vantara program that I think is worth a look for you and your team: the VSP One Fast Start Program (https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Global?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk1_PAM&utm_content=LATAM_start). It’s designed to help you sell more VSP One, and it pays you along the way.\n\nFast Start brings together four things: promotional pricing, sales resources, a ready-to-launch marketing campaign and cash incentives. I’d start with the incentives. Each of your sellers can earn up to $5,750, and the first rewards come before a deal even closes:\n\nBEFORE THE DEAL CLOSES (BRAND-NEW CLIENTS)\n  CoE demo or data discovery: $200\n  Approved deal registration: $200\nWHILE YOU BUILD SKILLS\n  HQT-1026: Solution Selling certification: $50\n  HQT-2226: Presales Data Infrastructure Foundation certification: $100\nAFTER THE WIN\n  Published customer success story: $1,500 each, up to $4,500\n\nThe marketing campaign is the easiest way to get started. The emails, landing pages and social posts are already built. You co-brand them with your logo, activate the campaign, and it helps you create the conversations that lead to demos and deal registrations. Co-brand and activate the campaign ➔ (https://hitachivantara.atworkweb.com/VSPOnePromo?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk1_PAM&utm_content=LATAM_campaign#ibkviq)\n\nOne thing to do early: register in the Incentive Portal (https://www.citplatform.com/hitachivantara/1.aspx) so you can claim rewards as you earn them.\n\nI’m happy to walk you through it on a quick call and help you pick the first client to go after. Just reply and we’ll find a time.\n\nStart Selling Now ➔ (https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Global?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk1_PAM&utm_content=LATAM_start)\n\nBest,\n\n[Your name]\n\nFull program terms: Fast Start incentives (https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Incentives-AMER?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk1_PAM&utm_content=LATAM_terms). Payouts are in USD.",
       "links": [
         {
-          "label": "Fast Start program",
-          "url": "https://www.partnermarketing.hitachivantara.com/FastStart?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk1_PAM&utm_content=LATAM_program"
+          "label": "VSP One Fast Start Program",
+          "url": "https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Global?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk1_PAM&utm_content=LATAM_start"
         },
         {
-          "label": "LATAM incentives",
-          "url": "https://stwb.co/ehpelhh"
+          "label": "CoE demo or data discovery",
+          "url": "https://coe.hitachivantara.com/en-us/home.html"
         },
         {
-          "label": "Customer story incentive",
-          "url": "https://hitachivantara.atworkweb.com/Customer-Stories-Incentives"
+          "label": "Approved deal registration",
+          "url": "https://partnerportal.hitachivantara.com/s/promotions-center"
         },
         {
-          "label": "Ready-to-launch marketing campaign",
-          "url": "https://www.partnermarketing.hitachivantara.com/VSPOnePromo?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk1_PAM&utm_content=LATAM_mktg#iupjm4"
+          "label": "Published customer success story",
+          "url": "https://www.partnermarketing.hitachivantara.com/CustomerAdvocacy?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk1_PAM&utm_content=LATAM_stories"
         },
         {
-          "label": "Co-brand and activate campaign",
+          "label": "Co-brand and activate the campaign ➔",
           "url": "https://hitachivantara.atworkweb.com/VSPOnePromo?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk1_PAM&utm_content=LATAM_campaign#ibkviq"
         },
         {
-          "label": "Incentive Portal",
+          "label": "register in the Incentive Portal",
           "url": "https://www.citplatform.com/hitachivantara/1.aspx"
         },
         {
-          "label": "Start Selling Now",
-          "url": "https://www.partnermarketing.hitachivantara.com/FastStart?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk1_PAM&utm_content=LATAM_start"
+          "label": "Start Selling Now ➔",
+          "url": "https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Global?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk1_PAM&utm_content=LATAM_start"
         },
         {
-          "label": "Partner Portal",
-          "url": "https://partnerportal.hitachivantara.com/s/"
-        },
-        {
-          "label": "Partner Marketing Hub",
-          "url": "https://partnermarketing.hitachivantara.com/"
-        },
-        {
-          "label": "Hitachi Vantara Partner Program",
-          "url": "https://www.hitachivantara.com/en-us/partners/partner-ecosystem"
+          "label": "Fast Start incentives",
+          "url": "https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Incentives-AMER?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk1_PAM&utm_content=LATAM_terms"
         }
       ],
       "status": "Ready to personalize",
-      "source": "FY26 Fast Start Promotional Resources · Email Schedule (3) · Row 8 · PAM Email Message (with links)",
+      "source": "PAM_Email_Wk1_LATAM.eml · Original Outlook HTML and plain-text alternative supplied by Partner Programs Marketing",
       "objective": "Campaign promotion",
       "language": "English",
       "reviewStatus": "Needs review",
       "reviewOwner": "Partner Programs Marketing",
       "lastReviewed": "",
-      "reviewDue": ""
+      "reviewDue": "",
+      "htmlBody": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><title>Fast Start: up to $5,750 in rewards per seller</title></head><body style=\"font-family:Calibri,Arial,Helvetica,sans-serif;font-size:11pt;color:#000000;\">\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">Hi <span style=\"background-color:#FFFF00;\">[First name]</span>,</p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\"><span style=\"background-color:#FFFF00;\">[Optional personal line: a recent conversation, an opportunity, or a thank-you. Delete if not needed.]</span></p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">I wanted to make sure you saw a new Hitachi Vantara program that I think is worth a look for you and your team: the <a href=\"https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Global?utm_source=pam&amp;utm_medium=email&amp;utm_campaign=FY26_FastStart_Wk1_PAM&amp;utm_content=LATAM_start\" style=\"color:#C40016;text-decoration:underline;font-weight:bold;\">VSP One Fast Start Program</a>. It’s designed to help you sell more VSP One, and it pays you along the way.</p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">Fast Start brings together four things: promotional pricing, sales resources, a ready-to-launch marketing campaign and cash incentives. I’d start with the incentives. Each of your sellers can earn up to <b>$5,750</b>, and the first rewards come before a deal even closes:</p>\n<table cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"560\" style=\"border-collapse:collapse;width:560px;max-width:100%;margin:2px 0 16px 0;\"><tr><td colspan=\"2\" style=\"background-color:#EDEDED;padding:6px 10px;font-weight:bold;font-size:10pt;border:1px solid #CCCCCC;\">Before the deal closes (brand-new clients)</td></tr><tr><td style=\"padding:7px 10px;border:1px solid #CCCCCC;\"><a href=\"https://coe.hitachivantara.com/en-us/home.html\" style=\"color:#C40016;text-decoration:underline;\">CoE demo or data discovery</a></td><td align=\"right\" style=\"padding:7px 10px;border:1px solid #CCCCCC;font-weight:bold;white-space:nowrap;\">$200</td></tr><tr><td style=\"padding:7px 10px;border:1px solid #CCCCCC;\"><a href=\"https://partnerportal.hitachivantara.com/s/promotions-center\" style=\"color:#C40016;text-decoration:underline;\">Approved deal registration</a></td><td align=\"right\" style=\"padding:7px 10px;border:1px solid #CCCCCC;font-weight:bold;white-space:nowrap;\">$200</td></tr><tr><td colspan=\"2\" style=\"background-color:#EDEDED;padding:6px 10px;font-weight:bold;font-size:10pt;border:1px solid #CCCCCC;\">While you build skills</td></tr><tr><td style=\"padding:7px 10px;border:1px solid #CCCCCC;\">HQT-1026: Solution Selling certification</td><td align=\"right\" style=\"padding:7px 10px;border:1px solid #CCCCCC;font-weight:bold;white-space:nowrap;\">$50</td></tr><tr><td style=\"padding:7px 10px;border:1px solid #CCCCCC;\">HQT-2226: Presales Data Infrastructure Foundation certification</td><td align=\"right\" style=\"padding:7px 10px;border:1px solid #CCCCCC;font-weight:bold;white-space:nowrap;\">$100</td></tr><tr><td colspan=\"2\" style=\"background-color:#EDEDED;padding:6px 10px;font-weight:bold;font-size:10pt;border:1px solid #CCCCCC;\">After the win</td></tr><tr><td style=\"padding:7px 10px;border:1px solid #CCCCCC;\"><a href=\"https://www.partnermarketing.hitachivantara.com/CustomerAdvocacy?utm_source=pam&amp;utm_medium=email&amp;utm_campaign=FY26_FastStart_Wk1_PAM&amp;utm_content=LATAM_stories\" style=\"color:#C40016;text-decoration:underline;\">Published customer success story</a></td><td align=\"right\" style=\"padding:7px 10px;border:1px solid #CCCCCC;font-weight:bold;white-space:nowrap;\">$1,500 each, up to $4,500</td></tr></table>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">The marketing campaign is the easiest way to get started. The emails, landing pages and social posts are already built. You co-brand them with your logo, activate the campaign, and it helps you create the conversations that lead to demos and deal registrations. <a href=\"https://hitachivantara.atworkweb.com/VSPOnePromo?utm_source=pam&amp;utm_medium=email&amp;utm_campaign=FY26_FastStart_Wk1_PAM&amp;utm_content=LATAM_campaign#ibkviq\" style=\"color:#C40016;text-decoration:underline;\">Co-brand and activate the campaign ➔</a></p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">One thing to do early: <a href=\"https://www.citplatform.com/hitachivantara/1.aspx\" style=\"color:#C40016;text-decoration:underline;\">register in the Incentive Portal</a> so you can claim rewards as you earn them.</p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">I’m happy to walk you through it on a quick call and help you pick the first client to go after. Just reply and we’ll find a time.</p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\"><a href=\"https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Global?utm_source=pam&amp;utm_medium=email&amp;utm_campaign=FY26_FastStart_Wk1_PAM&amp;utm_content=LATAM_start\" style=\"color:#C40016;text-decoration:underline;font-weight:bold;\">Start Selling Now ➔</a></p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">Best,</p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\"><span style=\"background-color:#FFFF00;\">[Your name]</span></p>\n<p style=\"margin:14px 0 0 0;font-size:9pt;color:#666666;\">Full program terms: <a href=\"https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Incentives-AMER?utm_source=pam&amp;utm_medium=email&amp;utm_campaign=FY26_FastStart_Wk1_PAM&amp;utm_content=LATAM_terms\" style=\"color:#C40016;text-decoration:underline;\">Fast Start incentives</a>. Payouts are in USD.</p>\n</body></html>"
     },
     {
       "id": "fast-start-w2-us",
@@ -163,61 +149,42 @@
       "week": 2,
       "title": "Fast Start · Week 2 · US & Canada",
       "subject": "Where Fast Start pays: before, during and after the deal",
-      "body": "Hi [First Name],\n\nFollowing up on Fast Start. I wanted to show you how the rewards add up, because there’s a payout at every stage:\n\nBefore the deal closes: $500 for a CoE demo or data discovery with a brand-new customer, and $500 for an approved deal registration.\n\nWhen the deal closes: your sales rep and your pre-sales rep each earn, from $1,000 on VSP One Block 24 up to $5,000 on Block High End.\n\nAfter the win: $1,500 for every published customer success story, up to $4,500.\n\nPut together, each person can earn up to $22,000.\n\nThe easiest place to start is a demo. If you have a customer in mind, I can help you set up the CoE demo and get the deal registered. And if you want more customers to bring in, the marketing campaign is ready whenever you are: co-brand and activate it.\n\nStart Selling Now ➔\n\nBest,\n[Your name]\n\nFull program terms: US incentives | Canada incentives. Payouts are in USD; Canadian partners can convert to CAD.\n\nLINKS\nUS incentives: https://stwb.co/ehpzsph\nCanada incentives: https://stwb.co/ehppzrc\nCustomer story incentive: https://hitachivantara.atworkweb.com/Customer-Stories-Incentives\nCoE demo: https://coe.hitachivantara.com/en-us/home.html\nDeal registration: https://partnerportal.hitachivantara.com/s/promotions-center\nReady-to-launch marketing campaign: https://www.partnermarketing.hitachivantara.com/VSPOnePromo?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk2_PAM&utm_content=US_mktg#iupjm4\nCo-brand and activate campaign: https://hitachivantara.atworkweb.com/VSPOnePromo?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk2_PAM&utm_content=US_campaign#ibkviq\nStart Selling Now: https://www.partnermarketing.hitachivantara.com/FastStart?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk2_PAM&utm_content=US_start\n\nHelpful partner links:\nPartner Portal ↗ https://partnerportal.hitachivantara.com/s/\nPartner Marketing Hub ↗ https://partnermarketing.hitachivantara.com/\nHitachi Vantara Partner Program ↗ https://www.hitachivantara.com/en-us/partners/partner-ecosystem",
+      "body": "Hi [First name],\n\n[Optional personal line: a recent conversation, an opportunity, or a thank-you. Delete if not needed.]\n\nFollowing up on Fast Start. I wanted to show you how the rewards add up, because there’s a payout at every stage:\n\n- Before the deal closes: $500 for a CoE demo or data discovery (https://coe.hitachivantara.com/en-us/home.html) with a brand-new customer, and $500 for an approved deal registration (https://partnerportal.hitachivantara.com/s/promotions-center).\n- When the deal closes: your sales rep and your pre-sales rep each earn, from $1,000 on VSP One Block 24 up to $5,000 on Block High End.\n- After the win: $1,500 for every published customer success story (https://www.partnermarketing.hitachivantara.com/CustomerAdvocacy?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk2_PAM&utm_content=US_stories), up to $4,500.\n\nPut together, each person can earn up to $22,000.\n\nThe easiest place to start is a demo. If you have a customer in mind, I can help you set up the CoE demo and get the deal registered. And if you want more customers to bring in, the marketing campaign is ready whenever you are: co-brand and activate it (https://hitachivantara.atworkweb.com/VSPOnePromo?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk2_PAM&utm_content=US_campaign#ibkviq).\n\nStart Selling Now ➔ (https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Global?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk2_PAM&utm_content=US_start)\n\nBest,\n\n[Your name]\n\nFull program terms: Fast Start incentives (https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Incentives-AMER?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk2_PAM&utm_content=US_terms). Payouts are in USD; Canadian partners can convert to CAD.",
       "links": [
         {
-          "label": "US incentives",
-          "url": "https://stwb.co/ehpzsph"
-        },
-        {
-          "label": "Canada incentives",
-          "url": "https://stwb.co/ehppzrc"
-        },
-        {
-          "label": "Customer story incentive",
-          "url": "https://hitachivantara.atworkweb.com/Customer-Stories-Incentives"
-        },
-        {
-          "label": "CoE demo",
+          "label": "CoE demo or data discovery",
           "url": "https://coe.hitachivantara.com/en-us/home.html"
         },
         {
-          "label": "Deal registration",
+          "label": "approved deal registration",
           "url": "https://partnerportal.hitachivantara.com/s/promotions-center"
         },
         {
-          "label": "Ready-to-launch marketing campaign",
-          "url": "https://www.partnermarketing.hitachivantara.com/VSPOnePromo?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk2_PAM&utm_content=US_mktg#iupjm4"
+          "label": "published customer success story",
+          "url": "https://www.partnermarketing.hitachivantara.com/CustomerAdvocacy?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk2_PAM&utm_content=US_stories"
         },
         {
-          "label": "Co-brand and activate campaign",
+          "label": "co-brand and activate it",
           "url": "https://hitachivantara.atworkweb.com/VSPOnePromo?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk2_PAM&utm_content=US_campaign#ibkviq"
         },
         {
-          "label": "Start Selling Now",
-          "url": "https://www.partnermarketing.hitachivantara.com/FastStart?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk2_PAM&utm_content=US_start"
+          "label": "Start Selling Now ➔",
+          "url": "https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Global?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk2_PAM&utm_content=US_start"
         },
         {
-          "label": "Partner Portal",
-          "url": "https://partnerportal.hitachivantara.com/s/"
-        },
-        {
-          "label": "Partner Marketing Hub",
-          "url": "https://partnermarketing.hitachivantara.com/"
-        },
-        {
-          "label": "Hitachi Vantara Partner Program",
-          "url": "https://www.hitachivantara.com/en-us/partners/partner-ecosystem"
+          "label": "Fast Start incentives",
+          "url": "https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Incentives-AMER?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk2_PAM&utm_content=US_terms"
         }
       ],
       "status": "Ready to personalize",
-      "source": "FY26 Fast Start Promotional Resources · Email Schedule (3) · Row 9 · PAM Email Message (with links)",
+      "source": "PAM_Email_Wk2_US.eml · Original Outlook HTML and plain-text alternative supplied by Partner Programs Marketing",
       "objective": "Campaign promotion",
       "language": "English",
       "reviewStatus": "Needs review",
       "reviewOwner": "Partner Programs Marketing",
       "lastReviewed": "",
-      "reviewDue": ""
+      "reviewDue": "",
+      "htmlBody": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><title>Where Fast Start pays: before, during and after the deal</title></head><body style=\"font-family:Calibri,Arial,Helvetica,sans-serif;font-size:11pt;color:#000000;\">\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">Hi <span style=\"background-color:#FFFF00;\">[First name]</span>,</p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\"><span style=\"background-color:#FFFF00;\">[Optional personal line: a recent conversation, an opportunity, or a thank-you. Delete if not needed.]</span></p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">Following up on Fast Start. I wanted to show you how the rewards add up, because there’s a payout at every stage:</p>\n<ul style=\"margin:0 0 12px 22px;padding:0;\"><li style=\"margin:0 0 6px 0;line-height:1.4;\"><b>Before the deal closes: </b>$500 for a <a href=\"https://coe.hitachivantara.com/en-us/home.html\" style=\"color:#C40016;text-decoration:underline;\">CoE demo or data discovery</a> with a brand-new customer, and $500 for an <a href=\"https://partnerportal.hitachivantara.com/s/promotions-center\" style=\"color:#C40016;text-decoration:underline;\">approved deal registration</a>.</li><li style=\"margin:0 0 6px 0;line-height:1.4;\"><b>When the deal closes: </b>your sales rep and your pre-sales rep each earn, from $1,000 on VSP One Block 24 up to $5,000 on Block High End.</li><li style=\"margin:0 0 6px 0;line-height:1.4;\"><b>After the win: </b>$1,500 for every <a href=\"https://www.partnermarketing.hitachivantara.com/CustomerAdvocacy?utm_source=pam&amp;utm_medium=email&amp;utm_campaign=FY26_FastStart_Wk2_PAM&amp;utm_content=US_stories\" style=\"color:#C40016;text-decoration:underline;\">published customer success story</a>, up to $4,500.</li></ul>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">Put together, each person can earn up to <b>$22,000</b>.</p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">The easiest place to start is a demo. If you have a customer in mind, I can help you set up the CoE demo and get the deal registered. And if you want more customers to bring in, the marketing campaign is ready whenever you are: <a href=\"https://hitachivantara.atworkweb.com/VSPOnePromo?utm_source=pam&amp;utm_medium=email&amp;utm_campaign=FY26_FastStart_Wk2_PAM&amp;utm_content=US_campaign#ibkviq\" style=\"color:#C40016;text-decoration:underline;\">co-brand and activate it</a>.</p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\"><a href=\"https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Global?utm_source=pam&amp;utm_medium=email&amp;utm_campaign=FY26_FastStart_Wk2_PAM&amp;utm_content=US_start\" style=\"color:#C40016;text-decoration:underline;font-weight:bold;\">Start Selling Now ➔</a></p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">Best,</p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\"><span style=\"background-color:#FFFF00;\">[Your name]</span></p>\n<p style=\"margin:14px 0 0 0;font-size:9pt;color:#666666;\">Full program terms: <a href=\"https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Incentives-AMER?utm_source=pam&amp;utm_medium=email&amp;utm_campaign=FY26_FastStart_Wk2_PAM&amp;utm_content=US_terms\" style=\"color:#C40016;text-decoration:underline;\">Fast Start incentives</a>. Payouts are in USD; Canadian partners can convert to CAD.</p>\n</body></html>"
     },
     {
       "id": "fast-start-w2-latam",
@@ -227,57 +194,42 @@
       "week": 2,
       "title": "Fast Start · Week 2 · Latin America",
       "subject": "Where Fast Start pays: before, during and after the deal",
-      "body": "Hi [First Name],\n\nFollowing up on Fast Start. I wanted to show you how the rewards add up, because there’s a payout at every stage:\n\nBefore the deal closes: $200 for a CoE demo or data discovery with a brand-new client, and $200 for an approved deal registration.\n\nWhile you build skills: $50 for the Solution Selling certification and $100 for the Presales Data Infrastructure Foundation certification.\n\nAfter the win: $1,500 for every published customer success story, up to $4,500.\n\nPut together, each seller can earn up to $5,750.\n\nThe easiest place to start is a demo. If you have a client in mind, I can help you set up the CoE demo and get the deal registered. And if you want more clients to bring in, the marketing campaign is ready whenever you are: co-brand and activate it.\n\nStart Selling Now ➔\n\nBest,\n[Your name]\n\nFull program terms: LATAM incentives. Payouts are in USD.\n\nLINKS\nLATAM incentives: https://stwb.co/ehpelhh\nCustomer story incentive: https://hitachivantara.atworkweb.com/Customer-Stories-Incentives\nCoE demo: https://coe.hitachivantara.com/en-us/home.html\nDeal registration: https://partnerportal.hitachivantara.com/s/promotions-center\nReady-to-launch marketing campaign: https://www.partnermarketing.hitachivantara.com/VSPOnePromo?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk2_PAM&utm_content=LATAM_mktg#iupjm4\nCo-brand and activate campaign: https://hitachivantara.atworkweb.com/VSPOnePromo?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk2_PAM&utm_content=LATAM_campaign#ibkviq\nStart Selling Now: https://www.partnermarketing.hitachivantara.com/FastStart?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk2_PAM&utm_content=LATAM_start\n\nHelpful partner links:\nPartner Portal ↗ https://partnerportal.hitachivantara.com/s/\nPartner Marketing Hub ↗ https://partnermarketing.hitachivantara.com/\nHitachi Vantara Partner Program ↗ https://www.hitachivantara.com/en-us/partners/partner-ecosystem",
+      "body": "Hi [First name],\n\n[Optional personal line: a recent conversation, an opportunity, or a thank-you. Delete if not needed.]\n\nFollowing up on Fast Start. I wanted to show you how the rewards add up, because there’s a payout at every stage:\n\n- Before the deal closes: $200 for a CoE demo or data discovery (https://coe.hitachivantara.com/en-us/home.html) with a brand-new client, and $200 for an approved deal registration (https://partnerportal.hitachivantara.com/s/promotions-center).\n- While you build skills: $50 for the Solution Selling certification and $100 for the Presales Data Infrastructure Foundation certification.\n- After the win: $1,500 for every published customer success story (https://www.partnermarketing.hitachivantara.com/CustomerAdvocacy?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk2_PAM&utm_content=LATAM_stories), up to $4,500.\n\nPut together, each seller can earn up to $5,750.\n\nThe easiest place to start is a demo. If you have a client in mind, I can help you set up the CoE demo and get the deal registered. And if you want more clients to bring in, the marketing campaign is ready whenever you are: co-brand and activate it (https://hitachivantara.atworkweb.com/VSPOnePromo?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk2_PAM&utm_content=LATAM_campaign#ibkviq).\n\nStart Selling Now ➔ (https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Global?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk2_PAM&utm_content=LATAM_start)\n\nBest,\n\n[Your name]\n\nFull program terms: Fast Start incentives (https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Incentives-AMER?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk2_PAM&utm_content=LATAM_terms). Payouts are in USD.",
       "links": [
         {
-          "label": "LATAM incentives",
-          "url": "https://stwb.co/ehpelhh"
-        },
-        {
-          "label": "Customer story incentive",
-          "url": "https://hitachivantara.atworkweb.com/Customer-Stories-Incentives"
-        },
-        {
-          "label": "CoE demo",
+          "label": "CoE demo or data discovery",
           "url": "https://coe.hitachivantara.com/en-us/home.html"
         },
         {
-          "label": "Deal registration",
+          "label": "approved deal registration",
           "url": "https://partnerportal.hitachivantara.com/s/promotions-center"
         },
         {
-          "label": "Ready-to-launch marketing campaign",
-          "url": "https://www.partnermarketing.hitachivantara.com/VSPOnePromo?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk2_PAM&utm_content=LATAM_mktg#iupjm4"
+          "label": "published customer success story",
+          "url": "https://www.partnermarketing.hitachivantara.com/CustomerAdvocacy?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk2_PAM&utm_content=LATAM_stories"
         },
         {
-          "label": "Co-brand and activate campaign",
+          "label": "co-brand and activate it",
           "url": "https://hitachivantara.atworkweb.com/VSPOnePromo?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk2_PAM&utm_content=LATAM_campaign#ibkviq"
         },
         {
-          "label": "Start Selling Now",
-          "url": "https://www.partnermarketing.hitachivantara.com/FastStart?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk2_PAM&utm_content=LATAM_start"
+          "label": "Start Selling Now ➔",
+          "url": "https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Global?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk2_PAM&utm_content=LATAM_start"
         },
         {
-          "label": "Partner Portal",
-          "url": "https://partnerportal.hitachivantara.com/s/"
-        },
-        {
-          "label": "Partner Marketing Hub",
-          "url": "https://partnermarketing.hitachivantara.com/"
-        },
-        {
-          "label": "Hitachi Vantara Partner Program",
-          "url": "https://www.hitachivantara.com/en-us/partners/partner-ecosystem"
+          "label": "Fast Start incentives",
+          "url": "https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Incentives-AMER?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk2_PAM&utm_content=LATAM_terms"
         }
       ],
       "status": "Ready to personalize",
-      "source": "FY26 Fast Start Promotional Resources · Email Schedule (3) · Row 10 · PAM Email Message (with links)",
+      "source": "PAM_Email_Wk2_LATAM.eml · Original Outlook HTML and plain-text alternative supplied by Partner Programs Marketing",
       "objective": "Campaign promotion",
       "language": "English",
       "reviewStatus": "Needs review",
       "reviewOwner": "Partner Programs Marketing",
       "lastReviewed": "",
-      "reviewDue": ""
+      "reviewDue": "",
+      "htmlBody": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><title>Where Fast Start pays: before, during and after the deal</title></head><body style=\"font-family:Calibri,Arial,Helvetica,sans-serif;font-size:11pt;color:#000000;\">\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">Hi <span style=\"background-color:#FFFF00;\">[First name]</span>,</p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\"><span style=\"background-color:#FFFF00;\">[Optional personal line: a recent conversation, an opportunity, or a thank-you. Delete if not needed.]</span></p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">Following up on Fast Start. I wanted to show you how the rewards add up, because there’s a payout at every stage:</p>\n<ul style=\"margin:0 0 12px 22px;padding:0;\"><li style=\"margin:0 0 6px 0;line-height:1.4;\"><b>Before the deal closes: </b>$200 for a <a href=\"https://coe.hitachivantara.com/en-us/home.html\" style=\"color:#C40016;text-decoration:underline;\">CoE demo or data discovery</a> with a brand-new client, and $200 for an <a href=\"https://partnerportal.hitachivantara.com/s/promotions-center\" style=\"color:#C40016;text-decoration:underline;\">approved deal registration</a>.</li><li style=\"margin:0 0 6px 0;line-height:1.4;\"><b>While you build skills: </b>$50 for the Solution Selling certification and $100 for the Presales Data Infrastructure Foundation certification.</li><li style=\"margin:0 0 6px 0;line-height:1.4;\"><b>After the win: </b>$1,500 for every <a href=\"https://www.partnermarketing.hitachivantara.com/CustomerAdvocacy?utm_source=pam&amp;utm_medium=email&amp;utm_campaign=FY26_FastStart_Wk2_PAM&amp;utm_content=LATAM_stories\" style=\"color:#C40016;text-decoration:underline;\">published customer success story</a>, up to $4,500.</li></ul>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">Put together, each seller can earn up to <b>$5,750</b>.</p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">The easiest place to start is a demo. If you have a client in mind, I can help you set up the CoE demo and get the deal registered. And if you want more clients to bring in, the marketing campaign is ready whenever you are: <a href=\"https://hitachivantara.atworkweb.com/VSPOnePromo?utm_source=pam&amp;utm_medium=email&amp;utm_campaign=FY26_FastStart_Wk2_PAM&amp;utm_content=LATAM_campaign#ibkviq\" style=\"color:#C40016;text-decoration:underline;\">co-brand and activate it</a>.</p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\"><a href=\"https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Global?utm_source=pam&amp;utm_medium=email&amp;utm_campaign=FY26_FastStart_Wk2_PAM&amp;utm_content=LATAM_start\" style=\"color:#C40016;text-decoration:underline;font-weight:bold;\">Start Selling Now ➔</a></p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">Best,</p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\"><span style=\"background-color:#FFFF00;\">[Your name]</span></p>\n<p style=\"margin:14px 0 0 0;font-size:9pt;color:#666666;\">Full program terms: <a href=\"https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Incentives-AMER?utm_source=pam&amp;utm_medium=email&amp;utm_campaign=FY26_FastStart_Wk2_PAM&amp;utm_content=LATAM_terms\" style=\"color:#C40016;text-decoration:underline;\">Fast Start incentives</a>. Payouts are in USD.</p>\n</body></html>"
     },
     {
       "id": "fast-start-w3-us",
@@ -287,61 +239,46 @@
       "week": 3,
       "title": "Fast Start · Week 3 · US & Canada",
       "subject": "Earn up to $5,000 before you close a deal",
-      "body": "Hi [First Name],\n\nOne thing about Fast Start that surprises people: you can start earning before a deal ever closes.\n\nPipeline rewards (brand-new customers)\nCoE demo or data discovery $500\nApproved deal registration $500\n\nDo both for a brand-new customer and that’s $1,000. Do it five times and you’ve earned the full $5,000 in activity rewards, before a single deal closes. When those deals do close, your reps earn from\n$1,000 to $5,000 each on top of it.\n\nTip: a demo needs an approved deal registration to qualify, so request the demo and register the deal at the same time.\n\nIs there a customer you’d like to start with? Tell me about it and I’ll help you line up the demo and the registration.\n\nIf you need more customers to talk to, the marketing campaign can help: co-brand and activate it.\n\nStart Selling Now ➔\n\nBest,\n[Your name]\n\nFull program terms: US incentives | Canada incentives. Payouts are in USD; Canadian partners can convert to CAD.\n\nLINKS\nUS incentives: https://stwb.co/ehpzsph\nCanada incentives: https://stwb.co/ehppzrc\nCustomer story incentive: https://hitachivantara.atworkweb.com/Customer-Stories-Incentives\nCoE demo: https://coe.hitachivantara.com/en-us/home.html\nDeal registration: https://partnerportal.hitachivantara.com/s/promotions-center\nReady-to-launch marketing campaign: https://www.partnermarketing.hitachivantara.com/VSPOnePromo?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk3_PAM&utm_content=US_mktg#iupjm4\nCo-brand and activate campaign: https://hitachivantara.atworkweb.com/VSPOnePromo?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk3_PAM&utm_content=US_campaign#ibkviq\nStart Selling Now: https://www.partnermarketing.hitachivantara.com/FastStart?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk3_PAM&utm_content=US_start\n\nHelpful partner links:\nPartner Portal ↗ https://partnerportal.hitachivantara.com/s/\nPartner Marketing Hub ↗ https://partnermarketing.hitachivantara.com/\nHitachi Vantara Partner Program ↗ https://www.hitachivantara.com/en-us/partners/partner-ecosystem",
+      "body": "Hi [First name],\n\n[Optional personal line: a recent conversation, an opportunity, or a thank-you. Delete if not needed.]\n\nOne thing about Fast Start that surprises people: you can start earning before a deal ever closes.\n\nPIPELINE REWARDS (BRAND-NEW CUSTOMERS)\n  CoE demo or data discovery: $500\n  Approved deal registration: $500\n\nDo both for a brand-new customer and that’s $1,000. Do it five times and you’ve earned the full $5,000 in activity rewards, before a single deal closes. When those deals do close, your reps earn from $1,000 to $5,000 each on top of it.\n\nTip: a demo needs an approved deal registration to qualify, so request the demo (https://coe.hitachivantara.com/en-us/home.html) and register the deal (https://partnerportal.hitachivantara.com/s/promotions-center) at the same time.\n\nIs there a customer you’d like to start with? Tell me about it and I’ll help you line up the demo and the registration. If you need more customers to talk to, the marketing campaign can help: co-brand and activate it (https://hitachivantara.atworkweb.com/VSPOnePromo?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk3_PAM&utm_content=US_campaign#ibkviq).\n\nStart Selling Now ➔ (https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Global?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk3_PAM&utm_content=US_start)\n\nBest,\n\n[Your name]\n\nFull program terms: Fast Start incentives (https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Incentives-AMER?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk3_PAM&utm_content=US_terms). Payouts are in USD; Canadian partners can convert to CAD.",
       "links": [
         {
-          "label": "US incentives",
-          "url": "https://stwb.co/ehpzsph"
-        },
-        {
-          "label": "Canada incentives",
-          "url": "https://stwb.co/ehppzrc"
-        },
-        {
-          "label": "Customer story incentive",
-          "url": "https://hitachivantara.atworkweb.com/Customer-Stories-Incentives"
-        },
-        {
-          "label": "CoE demo",
+          "label": "CoE demo or data discovery",
           "url": "https://coe.hitachivantara.com/en-us/home.html"
         },
         {
-          "label": "Deal registration",
+          "label": "Approved deal registration",
           "url": "https://partnerportal.hitachivantara.com/s/promotions-center"
         },
         {
-          "label": "Ready-to-launch marketing campaign",
-          "url": "https://www.partnermarketing.hitachivantara.com/VSPOnePromo?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk3_PAM&utm_content=US_mktg#iupjm4"
+          "label": "request the demo",
+          "url": "https://coe.hitachivantara.com/en-us/home.html"
         },
         {
-          "label": "Co-brand and activate campaign",
+          "label": "register the deal",
+          "url": "https://partnerportal.hitachivantara.com/s/promotions-center"
+        },
+        {
+          "label": "co-brand and activate it",
           "url": "https://hitachivantara.atworkweb.com/VSPOnePromo?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk3_PAM&utm_content=US_campaign#ibkviq"
         },
         {
-          "label": "Start Selling Now",
-          "url": "https://www.partnermarketing.hitachivantara.com/FastStart?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk3_PAM&utm_content=US_start"
+          "label": "Start Selling Now ➔",
+          "url": "https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Global?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk3_PAM&utm_content=US_start"
         },
         {
-          "label": "Partner Portal",
-          "url": "https://partnerportal.hitachivantara.com/s/"
-        },
-        {
-          "label": "Partner Marketing Hub",
-          "url": "https://partnermarketing.hitachivantara.com/"
-        },
-        {
-          "label": "Hitachi Vantara Partner Program",
-          "url": "https://www.hitachivantara.com/en-us/partners/partner-ecosystem"
+          "label": "Fast Start incentives",
+          "url": "https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Incentives-AMER?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk3_PAM&utm_content=US_terms"
         }
       ],
       "status": "Ready to personalize",
-      "source": "FY26 Fast Start Promotional Resources · Email Schedule (3) · Row 11 · PAM Email Message (with links)",
+      "source": "PAM_Email_Wk3_US.eml · Original Outlook HTML and plain-text alternative supplied by Partner Programs Marketing",
       "objective": "Campaign promotion",
       "language": "English",
       "reviewStatus": "Needs review",
       "reviewOwner": "Partner Programs Marketing",
       "lastReviewed": "",
-      "reviewDue": ""
+      "reviewDue": "",
+      "htmlBody": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><title>Earn up to $5,000 before you close a deal</title></head><body style=\"font-family:Calibri,Arial,Helvetica,sans-serif;font-size:11pt;color:#000000;\">\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">Hi <span style=\"background-color:#FFFF00;\">[First name]</span>,</p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\"><span style=\"background-color:#FFFF00;\">[Optional personal line: a recent conversation, an opportunity, or a thank-you. Delete if not needed.]</span></p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">One thing about Fast Start that surprises people: you can start earning before a deal ever closes.</p>\n<table cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"560\" style=\"border-collapse:collapse;width:560px;max-width:100%;margin:2px 0 16px 0;\"><tr><td colspan=\"2\" style=\"background-color:#EDEDED;padding:6px 10px;font-weight:bold;font-size:10pt;border:1px solid #CCCCCC;\">Pipeline rewards (brand-new customers)</td></tr><tr><td style=\"padding:7px 10px;border:1px solid #CCCCCC;\"><a href=\"https://coe.hitachivantara.com/en-us/home.html\" style=\"color:#C40016;text-decoration:underline;\">CoE demo or data discovery</a></td><td align=\"right\" style=\"padding:7px 10px;border:1px solid #CCCCCC;font-weight:bold;white-space:nowrap;\">$500</td></tr><tr><td style=\"padding:7px 10px;border:1px solid #CCCCCC;\"><a href=\"https://partnerportal.hitachivantara.com/s/promotions-center\" style=\"color:#C40016;text-decoration:underline;\">Approved deal registration</a></td><td align=\"right\" style=\"padding:7px 10px;border:1px solid #CCCCCC;font-weight:bold;white-space:nowrap;\">$500</td></tr></table>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">Do both for a brand-new customer and that’s <b>$1,000</b>. Do it five times and you’ve earned the full <b>$5,000</b> in activity rewards, before a single deal closes. When those deals do close, your reps earn from $1,000 to $5,000 each on top of it.</p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\"><b>Tip: </b>a demo needs an approved deal registration to qualify, so <a href=\"https://coe.hitachivantara.com/en-us/home.html\" style=\"color:#C40016;text-decoration:underline;\">request the demo</a> and <a href=\"https://partnerportal.hitachivantara.com/s/promotions-center\" style=\"color:#C40016;text-decoration:underline;\">register the deal</a> at the same time.</p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">Is there a customer you’d like to start with? Tell me about it and I’ll help you line up the demo and the registration. If you need more customers to talk to, the marketing campaign can help: <a href=\"https://hitachivantara.atworkweb.com/VSPOnePromo?utm_source=pam&amp;utm_medium=email&amp;utm_campaign=FY26_FastStart_Wk3_PAM&amp;utm_content=US_campaign#ibkviq\" style=\"color:#C40016;text-decoration:underline;\">co-brand and activate it</a>.</p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\"><a href=\"https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Global?utm_source=pam&amp;utm_medium=email&amp;utm_campaign=FY26_FastStart_Wk3_PAM&amp;utm_content=US_start\" style=\"color:#C40016;text-decoration:underline;font-weight:bold;\">Start Selling Now ➔</a></p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">Best,</p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\"><span style=\"background-color:#FFFF00;\">[Your name]</span></p>\n<p style=\"margin:14px 0 0 0;font-size:9pt;color:#666666;\">Full program terms: <a href=\"https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Incentives-AMER?utm_source=pam&amp;utm_medium=email&amp;utm_campaign=FY26_FastStart_Wk3_PAM&amp;utm_content=US_terms\" style=\"color:#C40016;text-decoration:underline;\">Fast Start incentives</a>. Payouts are in USD; Canadian partners can convert to CAD.</p>\n</body></html>"
     },
     {
       "id": "fast-start-w3-latam",
@@ -351,57 +288,46 @@
       "week": 3,
       "title": "Fast Start · Week 3 · Latin America",
       "subject": "Earn up to $1,250 before you close a deal",
-      "body": "Hi [First Name],\n\nOne thing about Fast Start that surprises people: you can start earning before a deal ever closes.\n\nPipeline rewards (brand-new clients)\nCoE demo or data discovery $200\nApproved deal registration $200\n\nWhile you build skills\nHQT-1026: Solution Selling certification $50\nHQT-2226: Presales Data Infrastructure Foundation certification $100\n\nDo both for a brand-new client and that’s $400. Add your two certifications for another $150 and keep going: activity and certification rewards go up to $1,250 per person, plus up to $4,500 for customer stories.\n\nTip: a demo needs an approved deal registration to qualify, so request the demo and register the deal at the same time.\n\nIs there a client you’d like to start with? Tell me about it and I’ll help you line up the demo and the registration.\n\nIf you need more clients to talk to, the marketing campaign can help: co-brand and activate it.\n\nStart Selling Now ➔\n\nBest,\n[Your name]\n\nFull program terms: LATAM incentives. Payouts are in USD.\n\nLINKS\nLATAM incentives: https://stwb.co/ehpelhh\nCustomer story incentive: https://hitachivantara.atworkweb.com/Customer-Stories-Incentives\nCoE demo: https://coe.hitachivantara.com/en-us/home.html\nDeal registration: https://partnerportal.hitachivantara.com/s/promotions-center\nReady-to-launch marketing campaign: https://www.partnermarketing.hitachivantara.com/VSPOnePromo?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk3_PAM&utm_content=LATAM_mktg#iupjm4\nCo-brand and activate campaign: https://hitachivantara.atworkweb.com/VSPOnePromo?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk3_PAM&utm_content=LATAM_campaign#ibkviq\nStart Selling Now: https://www.partnermarketing.hitachivantara.com/FastStart?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk3_PAM&utm_content=LATAM_start\n\nHelpful partner links:\nPartner Portal ↗ https://partnerportal.hitachivantara.com/s/\nPartner Marketing Hub ↗ https://partnermarketing.hitachivantara.com/\nHitachi Vantara Partner Program ↗ https://www.hitachivantara.com/en-us/partners/partner-ecosystem",
+      "body": "Hi [First name],\n\n[Optional personal line: a recent conversation, an opportunity, or a thank-you. Delete if not needed.]\n\nOne thing about Fast Start that surprises people: you can start earning before a deal ever closes.\n\nPIPELINE REWARDS (BRAND-NEW CLIENTS)\n  CoE demo or data discovery: $200\n  Approved deal registration: $200\nWHILE YOU BUILD SKILLS\n  HQT-1026: Solution Selling certification: $50\n  HQT-2226: Presales Data Infrastructure Foundation certification: $100\n\nDo both for a brand-new client and that’s $400. Add your two certifications for another $150 and keep going: activity and certification rewards go up to $1,250 per person, plus up to $4,500 for customer stories.\n\nTip: a demo needs an approved deal registration to qualify, so request the demo (https://coe.hitachivantara.com/en-us/home.html) and register the deal (https://partnerportal.hitachivantara.com/s/promotions-center) at the same time.\n\nIs there a client you’d like to start with? Tell me about it and I’ll help you line up the demo and the registration. If you need more clients to talk to, the marketing campaign can help: co-brand and activate it (https://hitachivantara.atworkweb.com/VSPOnePromo?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk3_PAM&utm_content=LATAM_campaign#ibkviq).\n\nStart Selling Now ➔ (https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Global?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk3_PAM&utm_content=LATAM_start)\n\nBest,\n\n[Your name]\n\nFull program terms: Fast Start incentives (https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Incentives-AMER?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk3_PAM&utm_content=LATAM_terms). Payouts are in USD.",
       "links": [
         {
-          "label": "LATAM incentives",
-          "url": "https://stwb.co/ehpelhh"
-        },
-        {
-          "label": "Customer story incentive",
-          "url": "https://hitachivantara.atworkweb.com/Customer-Stories-Incentives"
-        },
-        {
-          "label": "CoE demo",
+          "label": "CoE demo or data discovery",
           "url": "https://coe.hitachivantara.com/en-us/home.html"
         },
         {
-          "label": "Deal registration",
+          "label": "Approved deal registration",
           "url": "https://partnerportal.hitachivantara.com/s/promotions-center"
         },
         {
-          "label": "Ready-to-launch marketing campaign",
-          "url": "https://www.partnermarketing.hitachivantara.com/VSPOnePromo?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk3_PAM&utm_content=LATAM_mktg#iupjm4"
+          "label": "request the demo",
+          "url": "https://coe.hitachivantara.com/en-us/home.html"
         },
         {
-          "label": "Co-brand and activate campaign",
+          "label": "register the deal",
+          "url": "https://partnerportal.hitachivantara.com/s/promotions-center"
+        },
+        {
+          "label": "co-brand and activate it",
           "url": "https://hitachivantara.atworkweb.com/VSPOnePromo?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk3_PAM&utm_content=LATAM_campaign#ibkviq"
         },
         {
-          "label": "Start Selling Now",
-          "url": "https://www.partnermarketing.hitachivantara.com/FastStart?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk3_PAM&utm_content=LATAM_start"
+          "label": "Start Selling Now ➔",
+          "url": "https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Global?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk3_PAM&utm_content=LATAM_start"
         },
         {
-          "label": "Partner Portal",
-          "url": "https://partnerportal.hitachivantara.com/s/"
-        },
-        {
-          "label": "Partner Marketing Hub",
-          "url": "https://partnermarketing.hitachivantara.com/"
-        },
-        {
-          "label": "Hitachi Vantara Partner Program",
-          "url": "https://www.hitachivantara.com/en-us/partners/partner-ecosystem"
+          "label": "Fast Start incentives",
+          "url": "https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Incentives-AMER?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk3_PAM&utm_content=LATAM_terms"
         }
       ],
       "status": "Ready to personalize",
-      "source": "FY26 Fast Start Promotional Resources · Email Schedule (3) · Row 12 · PAM Email Message (with links)",
+      "source": "PAM_Email_Wk3_LATAM.eml · Original Outlook HTML and plain-text alternative supplied by Partner Programs Marketing",
       "objective": "Campaign promotion",
       "language": "English",
       "reviewStatus": "Needs review",
       "reviewOwner": "Partner Programs Marketing",
       "lastReviewed": "",
-      "reviewDue": ""
+      "reviewDue": "",
+      "htmlBody": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><title>Earn up to $1,250 before you close a deal</title></head><body style=\"font-family:Calibri,Arial,Helvetica,sans-serif;font-size:11pt;color:#000000;\">\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">Hi <span style=\"background-color:#FFFF00;\">[First name]</span>,</p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\"><span style=\"background-color:#FFFF00;\">[Optional personal line: a recent conversation, an opportunity, or a thank-you. Delete if not needed.]</span></p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">One thing about Fast Start that surprises people: you can start earning before a deal ever closes.</p>\n<table cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"560\" style=\"border-collapse:collapse;width:560px;max-width:100%;margin:2px 0 16px 0;\"><tr><td colspan=\"2\" style=\"background-color:#EDEDED;padding:6px 10px;font-weight:bold;font-size:10pt;border:1px solid #CCCCCC;\">Pipeline rewards (brand-new clients)</td></tr><tr><td style=\"padding:7px 10px;border:1px solid #CCCCCC;\"><a href=\"https://coe.hitachivantara.com/en-us/home.html\" style=\"color:#C40016;text-decoration:underline;\">CoE demo or data discovery</a></td><td align=\"right\" style=\"padding:7px 10px;border:1px solid #CCCCCC;font-weight:bold;white-space:nowrap;\">$200</td></tr><tr><td style=\"padding:7px 10px;border:1px solid #CCCCCC;\"><a href=\"https://partnerportal.hitachivantara.com/s/promotions-center\" style=\"color:#C40016;text-decoration:underline;\">Approved deal registration</a></td><td align=\"right\" style=\"padding:7px 10px;border:1px solid #CCCCCC;font-weight:bold;white-space:nowrap;\">$200</td></tr><tr><td colspan=\"2\" style=\"background-color:#EDEDED;padding:6px 10px;font-weight:bold;font-size:10pt;border:1px solid #CCCCCC;\">While you build skills</td></tr><tr><td style=\"padding:7px 10px;border:1px solid #CCCCCC;\">HQT-1026: Solution Selling certification</td><td align=\"right\" style=\"padding:7px 10px;border:1px solid #CCCCCC;font-weight:bold;white-space:nowrap;\">$50</td></tr><tr><td style=\"padding:7px 10px;border:1px solid #CCCCCC;\">HQT-2226: Presales Data Infrastructure Foundation certification</td><td align=\"right\" style=\"padding:7px 10px;border:1px solid #CCCCCC;font-weight:bold;white-space:nowrap;\">$100</td></tr></table>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">Do both for a brand-new client and that’s <b>$400</b>. Add your two certifications for another <b>$150</b> and keep going: activity and certification rewards go up to <b>$1,250</b> per person, plus up to $4,500 for customer stories.</p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\"><b>Tip: </b>a demo needs an approved deal registration to qualify, so <a href=\"https://coe.hitachivantara.com/en-us/home.html\" style=\"color:#C40016;text-decoration:underline;\">request the demo</a> and <a href=\"https://partnerportal.hitachivantara.com/s/promotions-center\" style=\"color:#C40016;text-decoration:underline;\">register the deal</a> at the same time.</p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">Is there a client you’d like to start with? Tell me about it and I’ll help you line up the demo and the registration. If you need more clients to talk to, the marketing campaign can help: <a href=\"https://hitachivantara.atworkweb.com/VSPOnePromo?utm_source=pam&amp;utm_medium=email&amp;utm_campaign=FY26_FastStart_Wk3_PAM&amp;utm_content=LATAM_campaign#ibkviq\" style=\"color:#C40016;text-decoration:underline;\">co-brand and activate it</a>.</p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\"><a href=\"https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Global?utm_source=pam&amp;utm_medium=email&amp;utm_campaign=FY26_FastStart_Wk3_PAM&amp;utm_content=LATAM_start\" style=\"color:#C40016;text-decoration:underline;font-weight:bold;\">Start Selling Now ➔</a></p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">Best,</p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\"><span style=\"background-color:#FFFF00;\">[Your name]</span></p>\n<p style=\"margin:14px 0 0 0;font-size:9pt;color:#666666;\">Full program terms: <a href=\"https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Incentives-AMER?utm_source=pam&amp;utm_medium=email&amp;utm_campaign=FY26_FastStart_Wk3_PAM&amp;utm_content=LATAM_terms\" style=\"color:#C40016;text-decoration:underline;\">Fast Start incentives</a>. Payouts are in USD.</p>\n</body></html>"
     },
     {
       "id": "fast-start-w4-us",
@@ -411,53 +337,30 @@
       "week": 4,
       "title": "Fast Start · Week 4 · US & Canada",
       "subject": "Quick check-in on Fast Start",
-      "body": "Hi [First Name],\n\nI wanted to check in on Fast Start and see whether you’ve had a chance to look at it. The short version of what’s in it for you and your team:\n$500 for each CoE demo or data discovery, and\n$500 for each approved deal registration, with brand-new customers\n$1,000 to $5,000 per rep when a VSP One Block deal closes\n$1,500 for each published customer success story, up to $4,500\nPlus promotional pricing and a ready-to-launch marketing campaign\n\nIs there a customer or opportunity where this could help? If so, tell me about it and I’ll help you line it up. If you haven’t yet, the one thing to do now is register in the Incentive Portal so you can claim rewards as you earn them.\n\nStart Selling Now ➔\n\nBest,\n[Your name]\n\nFull program terms: US incentives | Canada incentives. Payouts are in USD; Canadian partners can convert to CAD.\n\nLINKS\nUS incentives: https://stwb.co/ehpzsph\nCanada incentives: https://stwb.co/ehppzrc\nCustomer story incentive: https://hitachivantara.atworkweb.com/Customer-Stories-Incentives\nReady-to-launch marketing campaign: https://www.partnermarketing.hitachivantara.com/VSPOnePromo?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk4_PAM&utm_content=US_mktg#iupjm4\nIncentive Portal: https://www.citplatform.com/hitachivantara/1.aspx\nStart Selling Now: https://www.partnermarketing.hitachivantara.com/FastStart?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk4_PAM&utm_content=US_start\n\nHelpful partner links:\nPartner Portal ↗ https://partnerportal.hitachivantara.com/s/\nPartner Marketing Hub ↗ https://partnermarketing.hitachivantara.com/\nHitachi Vantara Partner Program ↗ https://www.hitachivantara.com/en-us/partners/partner-ecosystem",
+      "body": "Hi [First name],\n\n[Optional personal line: a recent conversation, an opportunity, or a thank-you. Delete if not needed.]\n\nI wanted to check in on Fast Start and see whether you’ve had a chance to look at it. The short version of what’s in it for you and your team:\n\n- $500 for each CoE demo or data discovery, and $500 for each approved deal registration, with brand-new customers\n- $1,000 to $5,000 per rep when a VSP One Block deal closes\n- $1,500 for each published customer success story, up to $4,500\n- Plus promotional pricing and a ready-to-launch marketing campaign\n\nIs there a customer or opportunity where this could help? If so, tell me about it and I’ll help you line it up. If you haven’t yet, the one thing to do now is register in the Incentive Portal (https://www.citplatform.com/hitachivantara/1.aspx) so you can claim rewards as you earn them.\n\nStart Selling Now ➔ (https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Global?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk4_PAM&utm_content=US_start)\n\nBest,\n\n[Your name]\n\nFull program terms: Fast Start incentives (https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Incentives-AMER?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk4_PAM&utm_content=US_terms). Payouts are in USD; Canadian partners can convert to CAD.",
       "links": [
         {
-          "label": "US incentives",
-          "url": "https://stwb.co/ehpzsph"
-        },
-        {
-          "label": "Canada incentives",
-          "url": "https://stwb.co/ehppzrc"
-        },
-        {
-          "label": "Customer story incentive",
-          "url": "https://hitachivantara.atworkweb.com/Customer-Stories-Incentives"
-        },
-        {
-          "label": "Ready-to-launch marketing campaign",
-          "url": "https://www.partnermarketing.hitachivantara.com/VSPOnePromo?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk4_PAM&utm_content=US_mktg#iupjm4"
-        },
-        {
-          "label": "Incentive Portal",
+          "label": "register in the Incentive Portal",
           "url": "https://www.citplatform.com/hitachivantara/1.aspx"
         },
         {
-          "label": "Start Selling Now",
-          "url": "https://www.partnermarketing.hitachivantara.com/FastStart?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk4_PAM&utm_content=US_start"
+          "label": "Start Selling Now ➔",
+          "url": "https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Global?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk4_PAM&utm_content=US_start"
         },
         {
-          "label": "Partner Portal",
-          "url": "https://partnerportal.hitachivantara.com/s/"
-        },
-        {
-          "label": "Partner Marketing Hub",
-          "url": "https://partnermarketing.hitachivantara.com/"
-        },
-        {
-          "label": "Hitachi Vantara Partner Program",
-          "url": "https://www.hitachivantara.com/en-us/partners/partner-ecosystem"
+          "label": "Fast Start incentives",
+          "url": "https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Incentives-AMER?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk4_PAM&utm_content=US_terms"
         }
       ],
       "status": "Ready to personalize",
-      "source": "FY26 Fast Start Promotional Resources · Email Schedule (3) · Row 13 · PAM Email Message (with links)",
+      "source": "PAM_Email_Wk4_US.eml · Original Outlook HTML and plain-text alternative supplied by Partner Programs Marketing",
       "objective": "Campaign promotion",
       "language": "English",
       "reviewStatus": "Needs review",
       "reviewOwner": "Partner Programs Marketing",
       "lastReviewed": "",
-      "reviewDue": ""
+      "reviewDue": "",
+      "htmlBody": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><title>Quick check-in on Fast Start</title></head><body style=\"font-family:Calibri,Arial,Helvetica,sans-serif;font-size:11pt;color:#000000;\">\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">Hi <span style=\"background-color:#FFFF00;\">[First name]</span>,</p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\"><span style=\"background-color:#FFFF00;\">[Optional personal line: a recent conversation, an opportunity, or a thank-you. Delete if not needed.]</span></p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">I wanted to check in on Fast Start and see whether you’ve had a chance to look at it. The short version of what’s in it for you and your team:</p>\n<ul style=\"margin:0 0 12px 22px;padding:0;\"><li style=\"margin:0 0 6px 0;line-height:1.4;\">$500 for each CoE demo or data discovery, and $500 for each approved deal registration, with brand-new customers</li><li style=\"margin:0 0 6px 0;line-height:1.4;\">$1,000 to $5,000 per rep when a VSP One Block deal closes</li><li style=\"margin:0 0 6px 0;line-height:1.4;\">$1,500 for each published customer success story, up to $4,500</li><li style=\"margin:0 0 6px 0;line-height:1.4;\">Plus promotional pricing and a ready-to-launch marketing campaign</li></ul>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">Is there a customer or opportunity where this could help? If so, tell me about it and I’ll help you line it up. If you haven’t yet, the one thing to do now is <a href=\"https://www.citplatform.com/hitachivantara/1.aspx\" style=\"color:#C40016;text-decoration:underline;\">register in the Incentive Portal</a> so you can claim rewards as you earn them.</p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\"><a href=\"https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Global?utm_source=pam&amp;utm_medium=email&amp;utm_campaign=FY26_FastStart_Wk4_PAM&amp;utm_content=US_start\" style=\"color:#C40016;text-decoration:underline;font-weight:bold;\">Start Selling Now ➔</a></p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">Best,</p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\"><span style=\"background-color:#FFFF00;\">[Your name]</span></p>\n<p style=\"margin:14px 0 0 0;font-size:9pt;color:#666666;\">Full program terms: <a href=\"https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Incentives-AMER?utm_source=pam&amp;utm_medium=email&amp;utm_campaign=FY26_FastStart_Wk4_PAM&amp;utm_content=US_terms\" style=\"color:#C40016;text-decoration:underline;\">Fast Start incentives</a>. Payouts are in USD; Canadian partners can convert to CAD.</p>\n</body></html>"
     },
     {
       "id": "fast-start-w4-latam",
@@ -467,49 +370,30 @@
       "week": 4,
       "title": "Fast Start · Week 4 · Latin America",
       "subject": "Quick check-in on Fast Start",
-      "body": "Hi [First Name],\n\nI wanted to check in on Fast Start and see whether you’ve had a chance to look at it. The short version of what’s in it for you and your team:\n$200 for each CoE demo or data discovery, and\n$200 for each approved deal registration, with brand-new clients\n$50 and $100 for the sales and presales certifications\n$1,500 for each published customer success story, up to $4,500\nPlus promotional pricing and a ready-to-launch marketing campaign\n\nIs there a customer or opportunity where this could help? If so, tell me about it and I’ll help you line it up. If you haven’t yet, the one thing to do now is register in the Incentive Portal so you can claim rewards as you earn them.\n\nStart Selling Now ➔\n\nBest,\n[Your name]\n\nFull program terms: LATAM incentives. Payouts are in USD.\n\nLINKS\nLATAM incentives: https://stwb.co/ehpelhh\nCustomer story incentive: https://hitachivantara.atworkweb.com/Customer-Stories-Incentives\nReady-to-launch marketing campaign: https://www.partnermarketing.hitachivantara.com/VSPOnePromo?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk4_PAM&utm_content=LATAM_mktg#iupjm4\nIncentive Portal: https://www.citplatform.com/hitachivantara/1.aspx\nStart Selling Now: https://www.partnermarketing.hitachivantara.com/FastStart?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk4_PAM&utm_content=LATAM_start\n\nHelpful partner links:\nPartner Portal ↗ https://partnerportal.hitachivantara.com/s/\nPartner Marketing Hub ↗ https://partnermarketing.hitachivantara.com/\nHitachi Vantara Partner Program ↗ https://www.hitachivantara.com/en-us/partners/partner-ecosystem",
+      "body": "Hi [First name],\n\n[Optional personal line: a recent conversation, an opportunity, or a thank-you. Delete if not needed.]\n\nI wanted to check in on Fast Start and see whether you’ve had a chance to look at it. The short version of what’s in it for you and your team:\n\n- $200 for each CoE demo or data discovery, and $200 for each approved deal registration, with brand-new clients\n- $50 and $100 for the sales and presales certifications\n- $1,500 for each published customer success story, up to $4,500\n- Plus promotional pricing and a ready-to-launch marketing campaign\n\nIs there a customer or opportunity where this could help? If so, tell me about it and I’ll help you line it up. If you haven’t yet, the one thing to do now is register in the Incentive Portal (https://www.citplatform.com/hitachivantara/1.aspx) so you can claim rewards as you earn them.\n\nStart Selling Now ➔ (https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Global?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk4_PAM&utm_content=LATAM_start)\n\nBest,\n\n[Your name]\n\nFull program terms: Fast Start incentives (https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Incentives-AMER?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk4_PAM&utm_content=LATAM_terms). Payouts are in USD.",
       "links": [
         {
-          "label": "LATAM incentives",
-          "url": "https://stwb.co/ehpelhh"
-        },
-        {
-          "label": "Customer story incentive",
-          "url": "https://hitachivantara.atworkweb.com/Customer-Stories-Incentives"
-        },
-        {
-          "label": "Ready-to-launch marketing campaign",
-          "url": "https://www.partnermarketing.hitachivantara.com/VSPOnePromo?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk4_PAM&utm_content=LATAM_mktg#iupjm4"
-        },
-        {
-          "label": "Incentive Portal",
+          "label": "register in the Incentive Portal",
           "url": "https://www.citplatform.com/hitachivantara/1.aspx"
         },
         {
-          "label": "Start Selling Now",
-          "url": "https://www.partnermarketing.hitachivantara.com/FastStart?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk4_PAM&utm_content=LATAM_start"
+          "label": "Start Selling Now ➔",
+          "url": "https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Global?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk4_PAM&utm_content=LATAM_start"
         },
         {
-          "label": "Partner Portal",
-          "url": "https://partnerportal.hitachivantara.com/s/"
-        },
-        {
-          "label": "Partner Marketing Hub",
-          "url": "https://partnermarketing.hitachivantara.com/"
-        },
-        {
-          "label": "Hitachi Vantara Partner Program",
-          "url": "https://www.hitachivantara.com/en-us/partners/partner-ecosystem"
+          "label": "Fast Start incentives",
+          "url": "https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Incentives-AMER?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk4_PAM&utm_content=LATAM_terms"
         }
       ],
       "status": "Ready to personalize",
-      "source": "FY26 Fast Start Promotional Resources · Email Schedule (3) · Row 14 · PAM Email Message (with links)",
+      "source": "PAM_Email_Wk4_LATAM.eml · Original Outlook HTML and plain-text alternative supplied by Partner Programs Marketing",
       "objective": "Campaign promotion",
       "language": "English",
       "reviewStatus": "Needs review",
       "reviewOwner": "Partner Programs Marketing",
       "lastReviewed": "",
-      "reviewDue": ""
+      "reviewDue": "",
+      "htmlBody": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><title>Quick check-in on Fast Start</title></head><body style=\"font-family:Calibri,Arial,Helvetica,sans-serif;font-size:11pt;color:#000000;\">\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">Hi <span style=\"background-color:#FFFF00;\">[First name]</span>,</p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\"><span style=\"background-color:#FFFF00;\">[Optional personal line: a recent conversation, an opportunity, or a thank-you. Delete if not needed.]</span></p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">I wanted to check in on Fast Start and see whether you’ve had a chance to look at it. The short version of what’s in it for you and your team:</p>\n<ul style=\"margin:0 0 12px 22px;padding:0;\"><li style=\"margin:0 0 6px 0;line-height:1.4;\">$200 for each CoE demo or data discovery, and $200 for each approved deal registration, with brand-new clients</li><li style=\"margin:0 0 6px 0;line-height:1.4;\">$50 and $100 for the sales and presales certifications</li><li style=\"margin:0 0 6px 0;line-height:1.4;\">$1,500 for each published customer success story, up to $4,500</li><li style=\"margin:0 0 6px 0;line-height:1.4;\">Plus promotional pricing and a ready-to-launch marketing campaign</li></ul>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">Is there a customer or opportunity where this could help? If so, tell me about it and I’ll help you line it up. If you haven’t yet, the one thing to do now is <a href=\"https://www.citplatform.com/hitachivantara/1.aspx\" style=\"color:#C40016;text-decoration:underline;\">register in the Incentive Portal</a> so you can claim rewards as you earn them.</p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\"><a href=\"https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Global?utm_source=pam&amp;utm_medium=email&amp;utm_campaign=FY26_FastStart_Wk4_PAM&amp;utm_content=LATAM_start\" style=\"color:#C40016;text-decoration:underline;font-weight:bold;\">Start Selling Now ➔</a></p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">Best,</p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\"><span style=\"background-color:#FFFF00;\">[Your name]</span></p>\n<p style=\"margin:14px 0 0 0;font-size:9pt;color:#666666;\">Full program terms: <a href=\"https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Incentives-AMER?utm_source=pam&amp;utm_medium=email&amp;utm_campaign=FY26_FastStart_Wk4_PAM&amp;utm_content=LATAM_terms\" style=\"color:#C40016;text-decoration:underline;\">Fast Start incentives</a>. Payouts are in USD.</p>\n</body></html>"
     },
     {
       "id": "fast-start-w5-us",
@@ -519,61 +403,46 @@
       "week": 5,
       "title": "Fast Start · Week 5 · US & Canada",
       "subject": "Fast Start: let’s get your first reward on the board",
-      "body": "Hi [First Name],\n\nOne more note from me on Fast Start. The program runs through March 31, 2027, and every qualifying demo, deal registration and customer story pays. Rewards do need to be claimed within 60 days of being awarded, so it’s worth getting set up now. Here’s the full picture:\n\nBefore the deal closes (brand-new customers)\nCoE demo or data discovery $500\nApproved deal registration $500\n\nWhen the deal closes (sales and pre-sales reps each earn)\nVSP One Block 24 $1,000 per rep\nVSP One Block 26 $2,000 per rep\nVSP One Block 28 $2,500 per rep\nVSP One Block High End $5,000 per rep\n\nAfter the win\nPublished customer success story $1,500 each, up to $4,500\n\nThe simplest next step: pick one brand-new customer, book the CoE demo and register the deal. That’s $1,000 earned. I’d be glad to help you pick the customer and get it moving. Reply to this email or send me a time that works for a quick call. Or start with the marketing campaign: co-brand and activate it.\n\nStart Selling Now ➔\n\nBest,\n[Your name]\n\nFull program terms: US incentives | Canada incentives. Payouts are in USD; Canadian partners can convert to CAD.\n\nLINKS\nUS incentives: https://stwb.co/ehpzsph\nCanada incentives: https://stwb.co/ehppzrc\nCustomer story incentive: https://hitachivantara.atworkweb.com/Customer-Stories-Incentives\nCoE demo: https://coe.hitachivantara.com/en-us/home.html\nDeal registration: https://partnerportal.hitachivantara.com/s/promotions-center\nReady-to-launch marketing campaign: https://www.partnermarketing.hitachivantara.com/VSPOnePromo?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk5_PAM&utm_content=US_mktg#iupjm4\nCo-brand and activate campaign: https://hitachivantara.atworkweb.com/VSPOnePromo?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk5_PAM&utm_content=US_campaign#ibkviq\nStart Selling Now: https://www.partnermarketing.hitachivantara.com/FastStart?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk5_PAM&utm_content=US_start\n\nHelpful partner links:\nPartner Portal ↗ https://partnerportal.hitachivantara.com/s/\nPartner Marketing Hub ↗ https://partnermarketing.hitachivantara.com/\nHitachi Vantara Partner Program ↗ https://www.hitachivantara.com/en-us/partners/partner-ecosystem",
+      "body": "Hi [First name],\n\n[Optional personal line: a recent conversation, an opportunity, or a thank-you. Delete if not needed.]\n\nOne more note from me on Fast Start. The program runs through March 31, 2027, and every qualifying demo, deal registration and customer story pays. Rewards do need to be claimed within 60 days of being awarded, so it’s worth getting set up now. Here’s the full picture:\n\nBEFORE THE DEAL CLOSES (BRAND-NEW CUSTOMERS)\n  CoE demo or data discovery: $500\n  Approved deal registration: $500\nWHEN THE DEAL CLOSES (SALES AND PRE-SALES REPS EACH EARN)\n  VSP One Block 24: $1,000 per rep\n  VSP One Block 26: $2,000 per rep\n  VSP One Block 28: $2,500 per rep\n  VSP One Block High End: $5,000 per rep\nAFTER THE WIN\n  Published customer success story: $1,500 each, up to $4,500\n\nThe simplest next step: pick one brand-new customer, book the CoE demo and register the deal. That’s $1,000 earned.\n\nI’d be glad to help you pick the customer and get it moving. Reply to this email or send me a time that works for a quick call. Or start with the campaign: co-brand and activate it (https://hitachivantara.atworkweb.com/VSPOnePromo?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk5_PAM&utm_content=US_campaign#ibkviq).\n\nStart Selling Now ➔ (https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Global?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk5_PAM&utm_content=US_start)\n\nBest,\n\n[Your name]\n\nFull program terms: Fast Start incentives (https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Incentives-AMER?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk5_PAM&utm_content=US_terms). Payouts are in USD; Canadian partners can convert to CAD.",
       "links": [
         {
-          "label": "US incentives",
-          "url": "https://stwb.co/ehpzsph"
-        },
-        {
-          "label": "Canada incentives",
-          "url": "https://stwb.co/ehppzrc"
-        },
-        {
-          "label": "Customer story incentive",
-          "url": "https://hitachivantara.atworkweb.com/Customer-Stories-Incentives"
-        },
-        {
-          "label": "CoE demo",
+          "label": "CoE demo or data discovery",
           "url": "https://coe.hitachivantara.com/en-us/home.html"
         },
         {
-          "label": "Deal registration",
+          "label": "Approved deal registration",
           "url": "https://partnerportal.hitachivantara.com/s/promotions-center"
         },
         {
-          "label": "Ready-to-launch marketing campaign",
-          "url": "https://www.partnermarketing.hitachivantara.com/VSPOnePromo?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk5_PAM&utm_content=US_mktg#iupjm4"
+          "label": "VSP One Block High End",
+          "url": "https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Incentives-AMER?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk5_PAM&utm_content=US_highend"
         },
         {
-          "label": "Co-brand and activate campaign",
+          "label": "Published customer success story",
+          "url": "https://www.partnermarketing.hitachivantara.com/CustomerAdvocacy?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk5_PAM&utm_content=US_stories"
+        },
+        {
+          "label": "co-brand and activate it",
           "url": "https://hitachivantara.atworkweb.com/VSPOnePromo?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk5_PAM&utm_content=US_campaign#ibkviq"
         },
         {
-          "label": "Start Selling Now",
-          "url": "https://www.partnermarketing.hitachivantara.com/FastStart?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk5_PAM&utm_content=US_start"
+          "label": "Start Selling Now ➔",
+          "url": "https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Global?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk5_PAM&utm_content=US_start"
         },
         {
-          "label": "Partner Portal",
-          "url": "https://partnerportal.hitachivantara.com/s/"
-        },
-        {
-          "label": "Partner Marketing Hub",
-          "url": "https://partnermarketing.hitachivantara.com/"
-        },
-        {
-          "label": "Hitachi Vantara Partner Program",
-          "url": "https://www.hitachivantara.com/en-us/partners/partner-ecosystem"
+          "label": "Fast Start incentives",
+          "url": "https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Incentives-AMER?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk5_PAM&utm_content=US_terms"
         }
       ],
       "status": "Ready to personalize",
-      "source": "FY26 Fast Start Promotional Resources · Email Schedule (3) · Row 15 · PAM Email Message (with links)",
+      "source": "PAM_Email_Wk5_US.eml · Original Outlook HTML and plain-text alternative supplied by Partner Programs Marketing",
       "objective": "Campaign promotion",
       "language": "English",
       "reviewStatus": "Needs review",
       "reviewOwner": "Partner Programs Marketing",
       "lastReviewed": "",
-      "reviewDue": ""
+      "reviewDue": "",
+      "htmlBody": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><title>Fast Start: let’s get your first reward on the board</title></head><body style=\"font-family:Calibri,Arial,Helvetica,sans-serif;font-size:11pt;color:#000000;\">\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">Hi <span style=\"background-color:#FFFF00;\">[First name]</span>,</p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\"><span style=\"background-color:#FFFF00;\">[Optional personal line: a recent conversation, an opportunity, or a thank-you. Delete if not needed.]</span></p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">One more note from me on Fast Start. The program runs through March 31, 2027, and every qualifying demo, deal registration and customer story pays. Rewards do need to be claimed within 60 days of being awarded, so it’s worth getting set up now. Here’s the full picture:</p>\n<table cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"560\" style=\"border-collapse:collapse;width:560px;max-width:100%;margin:2px 0 16px 0;\"><tr><td colspan=\"2\" style=\"background-color:#EDEDED;padding:6px 10px;font-weight:bold;font-size:10pt;border:1px solid #CCCCCC;\">Before the deal closes (brand-new customers)</td></tr><tr><td style=\"padding:7px 10px;border:1px solid #CCCCCC;\"><a href=\"https://coe.hitachivantara.com/en-us/home.html\" style=\"color:#C40016;text-decoration:underline;\">CoE demo or data discovery</a></td><td align=\"right\" style=\"padding:7px 10px;border:1px solid #CCCCCC;font-weight:bold;white-space:nowrap;\">$500</td></tr><tr><td style=\"padding:7px 10px;border:1px solid #CCCCCC;\"><a href=\"https://partnerportal.hitachivantara.com/s/promotions-center\" style=\"color:#C40016;text-decoration:underline;\">Approved deal registration</a></td><td align=\"right\" style=\"padding:7px 10px;border:1px solid #CCCCCC;font-weight:bold;white-space:nowrap;\">$500</td></tr><tr><td colspan=\"2\" style=\"background-color:#EDEDED;padding:6px 10px;font-weight:bold;font-size:10pt;border:1px solid #CCCCCC;\">When the deal closes (sales and pre-sales reps each earn)</td></tr><tr><td style=\"padding:7px 10px;border:1px solid #CCCCCC;\">VSP One Block 24</td><td align=\"right\" style=\"padding:7px 10px;border:1px solid #CCCCCC;font-weight:bold;white-space:nowrap;\">$1,000 per rep</td></tr><tr><td style=\"padding:7px 10px;border:1px solid #CCCCCC;\">VSP One Block 26</td><td align=\"right\" style=\"padding:7px 10px;border:1px solid #CCCCCC;font-weight:bold;white-space:nowrap;\">$2,000 per rep</td></tr><tr><td style=\"padding:7px 10px;border:1px solid #CCCCCC;\">VSP One Block 28</td><td align=\"right\" style=\"padding:7px 10px;border:1px solid #CCCCCC;font-weight:bold;white-space:nowrap;\">$2,500 per rep</td></tr><tr><td style=\"padding:7px 10px;border:1px solid #CCCCCC;\"><a href=\"https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Incentives-AMER?utm_source=pam&amp;utm_medium=email&amp;utm_campaign=FY26_FastStart_Wk5_PAM&amp;utm_content=US_highend\" style=\"color:#C40016;text-decoration:underline;\">VSP One Block High End</a></td><td align=\"right\" style=\"padding:7px 10px;border:1px solid #CCCCCC;font-weight:bold;white-space:nowrap;\">$5,000 per rep</td></tr><tr><td colspan=\"2\" style=\"background-color:#EDEDED;padding:6px 10px;font-weight:bold;font-size:10pt;border:1px solid #CCCCCC;\">After the win</td></tr><tr><td style=\"padding:7px 10px;border:1px solid #CCCCCC;\"><a href=\"https://www.partnermarketing.hitachivantara.com/CustomerAdvocacy?utm_source=pam&amp;utm_medium=email&amp;utm_campaign=FY26_FastStart_Wk5_PAM&amp;utm_content=US_stories\" style=\"color:#C40016;text-decoration:underline;\">Published customer success story</a></td><td align=\"right\" style=\"padding:7px 10px;border:1px solid #CCCCCC;font-weight:bold;white-space:nowrap;\">$1,500 each, up to $4,500</td></tr></table>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">The simplest next step: pick one brand-new customer, book the CoE demo and register the deal. That’s <b>$1,000</b> earned.</p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">I’d be glad to help you pick the customer and get it moving. Reply to this email or send me a time that works for a quick call. Or start with the campaign: <a href=\"https://hitachivantara.atworkweb.com/VSPOnePromo?utm_source=pam&amp;utm_medium=email&amp;utm_campaign=FY26_FastStart_Wk5_PAM&amp;utm_content=US_campaign#ibkviq\" style=\"color:#C40016;text-decoration:underline;\">co-brand and activate it</a>.</p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\"><a href=\"https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Global?utm_source=pam&amp;utm_medium=email&amp;utm_campaign=FY26_FastStart_Wk5_PAM&amp;utm_content=US_start\" style=\"color:#C40016;text-decoration:underline;font-weight:bold;\">Start Selling Now ➔</a></p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">Best,</p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\"><span style=\"background-color:#FFFF00;\">[Your name]</span></p>\n<p style=\"margin:14px 0 0 0;font-size:9pt;color:#666666;\">Full program terms: <a href=\"https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Incentives-AMER?utm_source=pam&amp;utm_medium=email&amp;utm_campaign=FY26_FastStart_Wk5_PAM&amp;utm_content=US_terms\" style=\"color:#C40016;text-decoration:underline;\">Fast Start incentives</a>. Payouts are in USD; Canadian partners can convert to CAD.</p>\n</body></html>"
     },
     {
       "id": "fast-start-w5-latam",
@@ -583,57 +452,42 @@
       "week": 5,
       "title": "Fast Start · Week 5 · Latin America",
       "subject": "Fast Start: let’s get your first reward on the board",
-      "body": "Hi [First Name],\n\nOne more note from me on Fast Start. The program runs through March 31, 2027, and every qualifying demo, deal registration and customer story pays. Rewards do need to be claimed within 60 days of being awarded, so it’s worth getting set up now. Here’s the full picture:\n\nBefore the deal closes (brand-new clients)\nCoE demo or data discovery $200\nApproved deal registration $200\n\nWhile you build skills\nHQT-1026: Solution Selling certification $50\nHQT-2226: Presales Data Infrastructure Foundation certification $100\n\nAfter the win\nPublished customer success story $1,500 each, up to $4,500\n\nThe simplest next step: pick one brand-new client, book the CoE demo and register the deal. That’s $400 earned. I’d be glad to help you pick the client and get it moving. Reply to this email or send me a time that works for a quick call. Or start with the marketing campaign: co-brand and activate it.\n\nStart Selling Now ➔\n\nBest,\n[Your name]\n\nFull program terms: LATAM incentives. Payouts are in USD.\n\nLINKS\nLATAM incentives: https://stwb.co/ehpelhh\nCustomer story incentive: https://hitachivantara.atworkweb.com/Customer-Stories-Incentives\nCoE demo: https://coe.hitachivantara.com/en-us/home.html\nDeal registration: https://partnerportal.hitachivantara.com/s/promotions-center\nReady-to-launch marketing campaign: https://www.partnermarketing.hitachivantara.com/VSPOnePromo?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk5_PAM&utm_content=LATAM_mktg#iupjm4\nCo-brand and activate campaign: https://hitachivantara.atworkweb.com/VSPOnePromo?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk5_PAM&utm_content=LATAM_campaign#ibkviq\nStart Selling Now: https://www.partnermarketing.hitachivantara.com/FastStart?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk5_PAM&utm_content=LATAM_start\n\nHelpful partner links:\nPartner Portal ↗ https://partnerportal.hitachivantara.com/s/\nPartner Marketing Hub ↗ https://partnermarketing.hitachivantara.com/\nHitachi Vantara Partner Program ↗ https://www.hitachivantara.com/en-us/partners/partner-ecosystem",
+      "body": "Hi [First name],\n\n[Optional personal line: a recent conversation, an opportunity, or a thank-you. Delete if not needed.]\n\nOne more note from me on Fast Start. The program runs through March 31, 2027, and every qualifying demo, deal registration and customer story pays. Rewards do need to be claimed within 60 days of being awarded, so it’s worth getting set up now. Here’s the full picture:\n\nBEFORE THE DEAL CLOSES (BRAND-NEW CLIENTS)\n  CoE demo or data discovery: $200\n  Approved deal registration: $200\nWHILE YOU BUILD SKILLS\n  HQT-1026: Solution Selling certification: $50\n  HQT-2226: Presales Data Infrastructure Foundation certification: $100\nAFTER THE WIN\n  Published customer success story: $1,500 each, up to $4,500\n\nThe simplest next step: pick one brand-new client, book the CoE demo and register the deal. That’s $400 earned.\n\nI’d be glad to help you pick the client and get it moving. Reply to this email or send me a time that works for a quick call. Or start with the campaign: co-brand and activate it (https://hitachivantara.atworkweb.com/VSPOnePromo?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk5_PAM&utm_content=LATAM_campaign#ibkviq).\n\nStart Selling Now ➔ (https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Global?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk5_PAM&utm_content=LATAM_start)\n\nBest,\n\n[Your name]\n\nFull program terms: Fast Start incentives (https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Incentives-AMER?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk5_PAM&utm_content=LATAM_terms). Payouts are in USD.",
       "links": [
         {
-          "label": "LATAM incentives",
-          "url": "https://stwb.co/ehpelhh"
-        },
-        {
-          "label": "Customer story incentive",
-          "url": "https://hitachivantara.atworkweb.com/Customer-Stories-Incentives"
-        },
-        {
-          "label": "CoE demo",
+          "label": "CoE demo or data discovery",
           "url": "https://coe.hitachivantara.com/en-us/home.html"
         },
         {
-          "label": "Deal registration",
+          "label": "Approved deal registration",
           "url": "https://partnerportal.hitachivantara.com/s/promotions-center"
         },
         {
-          "label": "Ready-to-launch marketing campaign",
-          "url": "https://www.partnermarketing.hitachivantara.com/VSPOnePromo?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk5_PAM&utm_content=LATAM_mktg#iupjm4"
+          "label": "Published customer success story",
+          "url": "https://www.partnermarketing.hitachivantara.com/CustomerAdvocacy?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk5_PAM&utm_content=LATAM_stories"
         },
         {
-          "label": "Co-brand and activate campaign",
+          "label": "co-brand and activate it",
           "url": "https://hitachivantara.atworkweb.com/VSPOnePromo?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk5_PAM&utm_content=LATAM_campaign#ibkviq"
         },
         {
-          "label": "Start Selling Now",
-          "url": "https://www.partnermarketing.hitachivantara.com/FastStart?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk5_PAM&utm_content=LATAM_start"
+          "label": "Start Selling Now ➔",
+          "url": "https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Global?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk5_PAM&utm_content=LATAM_start"
         },
         {
-          "label": "Partner Portal",
-          "url": "https://partnerportal.hitachivantara.com/s/"
-        },
-        {
-          "label": "Partner Marketing Hub",
-          "url": "https://partnermarketing.hitachivantara.com/"
-        },
-        {
-          "label": "Hitachi Vantara Partner Program",
-          "url": "https://www.hitachivantara.com/en-us/partners/partner-ecosystem"
+          "label": "Fast Start incentives",
+          "url": "https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Incentives-AMER?utm_source=pam&utm_medium=email&utm_campaign=FY26_FastStart_Wk5_PAM&utm_content=LATAM_terms"
         }
       ],
       "status": "Ready to personalize",
-      "source": "FY26 Fast Start Promotional Resources · Email Schedule (3) · Row 16 · PAM Email Message (with links)",
+      "source": "PAM_Email_Wk5_LATAM.eml · Original Outlook HTML and plain-text alternative supplied by Partner Programs Marketing",
       "objective": "Campaign promotion",
       "language": "English",
       "reviewStatus": "Needs review",
       "reviewOwner": "Partner Programs Marketing",
       "lastReviewed": "",
-      "reviewDue": ""
+      "reviewDue": "",
+      "htmlBody": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><title>Fast Start: let’s get your first reward on the board</title></head><body style=\"font-family:Calibri,Arial,Helvetica,sans-serif;font-size:11pt;color:#000000;\">\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">Hi <span style=\"background-color:#FFFF00;\">[First name]</span>,</p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\"><span style=\"background-color:#FFFF00;\">[Optional personal line: a recent conversation, an opportunity, or a thank-you. Delete if not needed.]</span></p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">One more note from me on Fast Start. The program runs through March 31, 2027, and every qualifying demo, deal registration and customer story pays. Rewards do need to be claimed within 60 days of being awarded, so it’s worth getting set up now. Here’s the full picture:</p>\n<table cellpadding=\"0\" cellspacing=\"0\" border=\"0\" width=\"560\" style=\"border-collapse:collapse;width:560px;max-width:100%;margin:2px 0 16px 0;\"><tr><td colspan=\"2\" style=\"background-color:#EDEDED;padding:6px 10px;font-weight:bold;font-size:10pt;border:1px solid #CCCCCC;\">Before the deal closes (brand-new clients)</td></tr><tr><td style=\"padding:7px 10px;border:1px solid #CCCCCC;\"><a href=\"https://coe.hitachivantara.com/en-us/home.html\" style=\"color:#C40016;text-decoration:underline;\">CoE demo or data discovery</a></td><td align=\"right\" style=\"padding:7px 10px;border:1px solid #CCCCCC;font-weight:bold;white-space:nowrap;\">$200</td></tr><tr><td style=\"padding:7px 10px;border:1px solid #CCCCCC;\"><a href=\"https://partnerportal.hitachivantara.com/s/promotions-center\" style=\"color:#C40016;text-decoration:underline;\">Approved deal registration</a></td><td align=\"right\" style=\"padding:7px 10px;border:1px solid #CCCCCC;font-weight:bold;white-space:nowrap;\">$200</td></tr><tr><td colspan=\"2\" style=\"background-color:#EDEDED;padding:6px 10px;font-weight:bold;font-size:10pt;border:1px solid #CCCCCC;\">While you build skills</td></tr><tr><td style=\"padding:7px 10px;border:1px solid #CCCCCC;\">HQT-1026: Solution Selling certification</td><td align=\"right\" style=\"padding:7px 10px;border:1px solid #CCCCCC;font-weight:bold;white-space:nowrap;\">$50</td></tr><tr><td style=\"padding:7px 10px;border:1px solid #CCCCCC;\">HQT-2226: Presales Data Infrastructure Foundation certification</td><td align=\"right\" style=\"padding:7px 10px;border:1px solid #CCCCCC;font-weight:bold;white-space:nowrap;\">$100</td></tr><tr><td colspan=\"2\" style=\"background-color:#EDEDED;padding:6px 10px;font-weight:bold;font-size:10pt;border:1px solid #CCCCCC;\">After the win</td></tr><tr><td style=\"padding:7px 10px;border:1px solid #CCCCCC;\"><a href=\"https://www.partnermarketing.hitachivantara.com/CustomerAdvocacy?utm_source=pam&amp;utm_medium=email&amp;utm_campaign=FY26_FastStart_Wk5_PAM&amp;utm_content=LATAM_stories\" style=\"color:#C40016;text-decoration:underline;\">Published customer success story</a></td><td align=\"right\" style=\"padding:7px 10px;border:1px solid #CCCCCC;font-weight:bold;white-space:nowrap;\">$1,500 each, up to $4,500</td></tr></table>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">The simplest next step: pick one brand-new client, book the CoE demo and register the deal. That’s <b>$400</b> earned.</p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">I’d be glad to help you pick the client and get it moving. Reply to this email or send me a time that works for a quick call. Or start with the campaign: <a href=\"https://hitachivantara.atworkweb.com/VSPOnePromo?utm_source=pam&amp;utm_medium=email&amp;utm_campaign=FY26_FastStart_Wk5_PAM&amp;utm_content=LATAM_campaign#ibkviq\" style=\"color:#C40016;text-decoration:underline;\">co-brand and activate it</a>.</p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\"><a href=\"https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Global?utm_source=pam&amp;utm_medium=email&amp;utm_campaign=FY26_FastStart_Wk5_PAM&amp;utm_content=LATAM_start\" style=\"color:#C40016;text-decoration:underline;font-weight:bold;\">Start Selling Now ➔</a></p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\">Best,</p>\n<p style=\"margin:0 0 12px 0;line-height:1.4;\"><span style=\"background-color:#FFFF00;\">[Your name]</span></p>\n<p style=\"margin:14px 0 0 0;font-size:9pt;color:#666666;\">Full program terms: <a href=\"https://hitachivantara.atworkweb.com/VSP-One-Fast-Start-Incentives-AMER?utm_source=pam&amp;utm_medium=email&amp;utm_campaign=FY26_FastStart_Wk5_PAM&amp;utm_content=LATAM_terms\" style=\"color:#C40016;text-decoration:underline;\">Fast Start incentives</a>. Payouts are in USD.</p>\n</body></html>"
     }
   ]
 }
