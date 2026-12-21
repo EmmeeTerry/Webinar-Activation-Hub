@@ -1,5 +1,5 @@
 {
-  "lastRefreshed": "2026-12-21T18:53:36.562380+00:00",
+  "lastRefreshed": "2026-12-21T23:09:48.330309+00:00",
   "items": [
     {
       "id": "10-reasons-to-buy-build-or-borrow-ai-implementation-ebook-1",
@@ -125,10 +125,11 @@
       "partnerUse": true,
       "paidMediaDate": "2026-06-01",
       "paidMediaDateDisplay": "Jun 01, 2026",
-      "primaryActivation": "Content Syndication, Outbound Email, Paid Social, Paid Search, Sales Email",
+      "primaryActivation": "Content Syndication, Outbound Email, Nurture Email, Paid Social, Paid Search, Sales Email",
       "plannedActivations": [
         "Content Syndication",
         "Outbound Email / Email Cadence",
+        "Nurture Email",
         "Paid Media",
         "Paid Search",
         "Sales Outreach"
@@ -226,7 +227,7 @@
       "url": "https://www.brighttalk.com/webcast/12821/679754",
       "type": "Webinar",
       "campaign": "AI Data Foundation",
-      "useCase": "High Performance AI-Ready Infrastructure",
+      "useCase": "Data Readiness and Activation for AI, High Performance AI-Ready Infrastructure",
       "funnelStage": "MOFU",
       "ownerTeam": "Global Campaigns",
       "audience": "Enterprise",
@@ -276,7 +277,7 @@
       "url": "https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.hitachivantara.com%2Fcontent%2Fdam%2Fhvac%2Fpdfs%2Fanalyst-content%2Fgigaom-radar-storage-ai-workloads.pdf&data=05%7C02%7Csulochna.khokhrai%40hitachivantara.com%7C0bb461d98f6a436e1db908df573da428%7C18791e1761594f52a8d4de814ca8284a%7C0%7C0%7C639325594387821048%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=rJVhc6DOrGCEX%2B9DMECO9pesJkhyvHLcJuRe1a7lIhg%3D&reserved=0",
       "type": "Analyst Report",
       "campaign": "AI Data Foundation",
-      "useCase": "High Performance AI-Ready Infrastructure",
+      "useCase": "Data Readiness and Activation for AI, High Performance AI-Ready Infrastructure",
       "funnelStage": "Hero",
       "ownerTeam": "PMM",
       "audience": "Enterprise",
@@ -3647,7 +3648,7 @@
       "newsAnnouncement": "Not Requested",
       "newsPublishedUrl": null,
       "newsPublishedDate": null,
-      "marketoOutboundImage": null,
+      "marketoOutboundImage": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME4815&isPreview",
       "partnerCampaignLink": null,
       "fiscalYear": "FY27",
       "fiscalQuarter": "Q3",
@@ -4536,9 +4537,10 @@
       "partnerUse": true,
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
-      "primaryActivation": "Outbound Email",
+      "primaryActivation": "Outbound Email, Nurture Email",
       "plannedActivations": [
-        "Outbound Email / Email Cadence"
+        "Outbound Email / Email Cadence",
+        "Nurture Email"
       ],
       "marketingEmail": null,
       "outboundEmailEnterprise": "https://hitachivantara.sharepoint.com/:w:/s/GlobalCampaignsAssets505/IQCR1HEGY2RMRYYIKK_f7DVjARENWzgBLil47ND8SbB4ujQ?e=rQnKo0",
@@ -7219,10 +7221,11 @@
       "partnerUse": true,
       "paidMediaDate": "2026-06-04",
       "paidMediaDateDisplay": "Jun 04, 2026",
-      "primaryActivation": "Webinar Syndication, Outbound Email, Paid Social, Sales Email",
+      "primaryActivation": "Webinar Syndication, Outbound Email, Nurture Email, Paid Social, Sales Email",
       "plannedActivations": [
         "Webinar Syndication",
         "Outbound Email / Email Cadence",
+        "Nurture Email",
         "Paid Media",
         "Sales Outreach",
         "Content Syndication"
@@ -8704,7 +8707,7 @@
       "newsAnnouncement": "Not Requested",
       "newsPublishedUrl": null,
       "newsPublishedDate": null,
-      "marketoOutboundImage": null,
+      "marketoOutboundImage": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME5007&isPreview",
       "partnerCampaignLink": null,
       "fiscalYear": "FY27",
       "fiscalQuarter": "Q3",
@@ -13230,7 +13233,7 @@
       "newsAnnouncement": "Not Requested",
       "newsPublishedUrl": null,
       "newsPublishedDate": null,
-      "marketoOutboundImage": null,
+      "marketoOutboundImage": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME5018&isPreview",
       "partnerCampaignLink": "https://www.partnermarketing.hitachivantara.com/ai-data-foundation",
       "fiscalYear": "FY27",
       "fiscalQuarter": "Q3",
