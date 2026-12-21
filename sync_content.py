@@ -58,7 +58,7 @@ COLUMN_MAP = {
     "actionRequired":     "Action Required",
     "issueType":          "Issue Type",
     "abstract":           "Description",
-    "partnerCampaignLink": "Partner Campaign Link",
+    "partnerCampaignLink": "PMH Campaign Link",
     "fiscalYear":         "Fiscal Year",
     "fiscalQuarter":      "Fiscal Quarter",
     "outboundEmailEnterprise": "Outbound Email - Enterprise Audience",
@@ -275,10 +275,18 @@ def fetch_content_rows(client, sheet_id):
                   f"object_value={getattr(pp_cell,'object_value',None)!r})  "
                   f"Used in Campaign lookup={uic!r}")
 
+    if "PMH Campaign Link" not in col_id_by_title and "Partner Campaign Link" not in col_id_by_title:
+        print("WARNING: No PMH Campaign Link or Partner Campaign Link column found; partner emails cannot include campaign-specific CTAs.")
     items = []
     for row in sheet.rows:
         raw = {k: cell_lookup_by_id(row, col_id_by_title, v, text_only=k in TEXT_ONLY_FIELDS)
                for k, v in COLUMN_MAP.items()}
+        # Older versions of the master sheet called this "Partner Campaign Link".
+        # Use the PMH-specific column where present, with backward compatibility.
+        if not raw.get("partnerCampaignLink"):
+            raw["partnerCampaignLink"] = cell_lookup_by_id(
+                row, col_id_by_title, "Partner Campaign Link")
+
 
         title = raw.get("title")
         if not title:
