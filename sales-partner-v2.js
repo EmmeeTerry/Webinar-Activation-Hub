@@ -539,7 +539,7 @@ if(sidebarPanel){
  // Keep the Content Library CTA outside the scrollable template list and
  // immediately after its browse/count controls, before optional imports.
  const libraryMore=byId('contentLibraryInvite');
- if(libraryMore)byId('count').after(libraryMore);
+ if(libraryMore)sidebarPanel.appendChild(libraryMore);
 }
 
 // For SharePoint: a compact, customer-only view, with locked recipient filter.
