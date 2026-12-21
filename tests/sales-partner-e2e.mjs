@@ -243,7 +243,9 @@ try{
  await assetPage.locator('#eml').click();
  const exported=await downloadPromise;
  const exportedText=await readFile(await exported.path(),'utf8');
- const base64=exportedText.split(/\\r?\\n\\r?\\n/).slice(1).join('\\n').replace(/\\s/g,'');
+ const mimeSeparator=exportedText.indexOf('\r\n\r\n');
+ assert(mimeSeparator>=0,'Outlook EML must contain MIME header/body separator');
+ const base64=exportedText.slice(mimeSeparator+4).replace(/\s/g,'');
  const decoded=Buffer.from(base64,'base64').toString('utf8');
  assert(decoded.includes('Promote this content in the Partner Marketing Hub'),'Outlook .eml must include the actual PMH CTA');
  assert(decoded.includes('href="'+campaign+'"')&&decoded.includes('href="'+cleanAsset+'"'),'Outlook output must preserve clickable original links');
