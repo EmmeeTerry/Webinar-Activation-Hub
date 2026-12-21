@@ -8,19 +8,52 @@
 const params=new URLSearchParams(location.hash.slice(1));
 const get=k=>params.get(k)||'';
 let subject='',body='',mailto='';
+const validUrl=s=>{try{const u=new URL(s);return /^https?:$/.test(u.protocol)?u.href:''}catch{return''}};
+function extractDescription(input){
+  const doc=new DOMParser().parseFromString(input||'','text/html');
+  doc.querySelectorAll('script,style,iframe,object,embed,svg').forEach(el=>el.remove());
+  const resources=[], seen=new Set();
+  // Capture hyperlinks BEFORE converting rich text to plain text, so the href is not lost.
+  doc.querySelectorAll('a[href]').forEach(a=>{
+    const href=validUrl(a.getAttribute('href')||'');
+    if(href&&!seen.has(href)){
+      resources.push({label:(a.textContent||'').replace(/\s+/g,' ').trim(),url:href});
+      seen.add(href);
+    }
+  });
+  // Preserve a readable separation between SharePoint paragraphs and list items.
+  doc.querySelectorAll('br').forEach(el=>el.replaceWith('\n'));
+  doc.querySelectorAll('p,div,li,h1,h2,h3,h4').forEach(el=>el.append('\n'));
+  const plain=(doc.body.textContent||'').replace(/\u00a0/g,' ').replace(/[ \t]+/g,' ').replace(/\n[ \t]*/g,'\n').replace(/\n{3,}/g,'\n\n').trim();
+  // Links written directly into descriptions should also remain available.
+  const matches=plain.match(/https?:\/\/[^\s<>"']+/gi)||[];
+  matches.forEach(s=>{const url=validUrl(s.replace(/[),.;!?]+$/,''));if(url&&!seen.has(url)){resources.push({label:'',url});seen.add(url)}});
+  return {plain,resources};
+}
+function truncateReadable(s,max=450){
+  if(s.length<=max)return s;
+  const chunk=s.slice(0,max);
+  const boundary=Math.max(chunk.lastIndexOf('. '),chunk.lastIndexOf('? '),chunk.lastIndexOf('! '));
+  return chunk.slice(0,boundary>170?boundary+1:(chunk.lastIndexOf(' ')||max)).trim()+'…';
+}
 try{
   const title=get('title').trim();if(!title)throw Error('No event selected. Open this from the Global Events Calendar.');
-  const raw=get('description').replace(/\s+/g,' ').trim();
-  let summary=raw;if(summary.length>450){const chunk=summary.slice(0,450);const boundary=Math.max(chunk.lastIndexOf('. '),chunk.lastIndexOf('? '),chunk.lastIndexOf('! '));summary=chunk.slice(0,boundary>170?boundary+1:(chunk.lastIndexOf(' ')||450)).trim()+'…'}
-  const link=get('eventUrl')||get('url');
+  const {plain,resources}=extractDescription(get('description'));
   const dates=get('date');
+  const eventUrl=validUrl(get('eventUrl')||get('url'));
+  // Keep links from rich SharePoint descriptions even when the summary is shortened.
+  if(eventUrl&&!resources.some(r=>r.url===eventUrl))resources.push({label:'Event details / registration',url:eventUrl});
+  const resourceLines=resources.map(r=>(r.label && r.label!==r.url?r.label+': ':'')+r.url);
   subject='Thought this might be useful: '+title;
-  body=['Hi,','','I thought this event might be relevant to your team.','',title,summary,dates?'Event dates: '+dates:'',/^https?:\/\/\S+$/i.test(link)?'Event details: '+link:'','Happy to discuss how this may apply to your organization.','','Best,'].filter(Boolean).join('\n\n');
+  body=['Hi,','I thought this event might be relevant to your team.',title,truncateReadable(plain),
+        dates?'Event dates: '+dates:'',
+        resourceLines.length?'Event links:\n'+resourceLines.join('\n'):'',
+        'Happy to discuss how this may apply to your organization.','Best,'].filter(Boolean).join('\n\n');
   mailto='mailto:?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
   document.getElementById('status').textContent=title;
   document.getElementById('preview').textContent='Subject: '+subject+'\n\n'+body;
   document.getElementById('actions').hidden=false;
-}catch(err){document.getElementById('status').textContent=err.message;}
+}catch(err){document.getElementById('status').textContent=err.message}
 document.getElementById('open').addEventListener('click',()=>{if(mailto)location.href=mailto});
 document.getElementById('copy').addEventListener('click',async()=>{const value='Subject: '+subject+'\n\n'+body;try{await navigator.clipboard.writeText(value);document.getElementById('copy').textContent='Copied!'}catch(e){window.prompt('Copy email details:',value)}});
 </script>
