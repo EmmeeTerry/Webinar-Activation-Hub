@@ -536,9 +536,10 @@ if(contribution&&jump)contribution.before(jump);
 const sidebarPanel=document.querySelector('.layout > aside');
 if(sidebarPanel){
  sidebarPanel.appendChild(hint);
- // Content Library discovery belongs after all sidebar actions, including optional import.
+ // Keep the Content Library CTA outside the scrollable template list and
+ // immediately after its browse/count controls, before optional imports.
  const libraryMore=byId('contentLibraryInvite');
- if(libraryMore)sidebarPanel.appendChild(libraryMore);
+ if(libraryMore)byId('count').after(libraryMore);
 }
 
 // For SharePoint: a compact, customer-only view, with locked recipient filter.
