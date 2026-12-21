@@ -219,6 +219,41 @@ try{
  await assetPage.goto(assetBase+'&description=Test%20description&url=https%3A%2F%2Fexample.com%2Fasset');
  await assetPage.locator('#title').filter({hasText:'Regression test asset'}).waitFor({timeout:25000});
  assert((await assetPage.locator('#body').inputValue()).includes('https://example.com/asset'),'Generated partner draft must contain selected asset URL');
+ // Regression for the GigaOm report and PMH Campaign Link from Content Library.
+ const gigaTitle='2026 GigaOm Radar for High-Performance Storage Optimized for AI Workloads | Analyst Report';
+ const cleanAsset='https://www.hitachivantara.com/content/dam/hvac/pdfs/analyst-content/gigaom-radar-storage-ai-workloads.pdf';
+ const wrappedAsset='https://nam04.safelinks.protection.outlook.com/?url='+encodeURIComponent(cleanAsset)+'&data=unused';
+ const campaign='https://partnermarketing.hitachivantara.com/campaign/gigaom-ai-storage';
+ const sourceUrl=new URL('http://127.0.0.1:8765/pam-email-hub.html');
+ for(const [key,value] of Object.entries({audience:'PAM',source:'content',title:gigaTitle,description:'Hitachi Vantara is positioned as a Leader in the Foundation Builders quadrant and rated Fast Following.\\n\\nGigaOm highlights an integrated AI infrastructure stack.',url:wrappedAsset,pmh:campaign,topic:'High Performance AI-Ready Infrastructure'}))sourceUrl.searchParams.set(key,value);
+ await assetPage.goto(sourceUrl.href);
+ await assetPage.locator('#title').filter({hasText:gigaTitle}).waitFor({timeout:25000});
+ await assetPage.waitForFunction(()=>document.querySelector('#richEmail')?.contentDocument?.body?.querySelectorAll('a').length===2,{timeout:12000});
+ const emailView=await assetPage.evaluate(()=>{
+  const iframe=document.querySelector('#richEmail'),body=iframe.contentDocument.body;
+  return {html:body.innerHTML,text:body.innerText,links:[...body.querySelectorAll('a')].map(a=>({label:a.textContent,url:a.href})),plainEditorHidden:document.querySelector('#plainEmailFields').hidden}
+ });
+ assert(emailView.plainEditorHidden,'PAM asset emails must use the polished rich editor, not a raw textarea');
+ assert(emailView.links.length===2,'Asset with campaign should have exactly two action links');
+ assert(emailView.links.some(x=>x.url===cleanAsset&&!x.label.includes('http')),'Asset link must unwrap Outlook SafeLinks and have a readable label');
+ assert(emailView.links.some(x=>x.url===campaign&&x.label.includes('Promote this content in the Partner Marketing Hub')),'PMH campaign must have an explicit clickable CTA');
+ assert(!emailView.text.includes('safelinks.protection.outlook.com'),'No huge raw SafeLinks URLs should appear in the email');
+ assert(emailView.html.includes('<p'),'Email should have normal paragraphs');
+ const downloadPromise=assetPage.waitForEvent('download');
+ await assetPage.locator('#eml').click();
+ const exported=await downloadPromise;
+ const exportedText=await readFile(await exported.path(),'utf8');
+ const base64=exportedText.split(/\\r?\\n\\r?\\n/).slice(1).join('\\n').replace(/\\s/g,'');
+ const decoded=Buffer.from(base64,'base64').toString('utf8');
+ assert(decoded.includes('Promote this content in the Partner Marketing Hub'),'Outlook .eml must include the actual PMH CTA');
+ assert(decoded.includes('href="'+campaign+'"')&&decoded.includes('href="'+cleanAsset+'"'),'Outlook output must preserve clickable original links');
+ console.log('PASS: GigaOm draft includes polished hyperlinked asset and PMH CTA in preview and Outlook export');
+ sourceUrl.searchParams.delete('pmh');
+ await assetPage.goto(sourceUrl.href);
+ await assetPage.locator('#title').filter({hasText:gigaTitle}).waitFor({timeout:25000});
+ await assetPage.waitForFunction(()=>document.querySelector('#richEmail')?.contentDocument?.body?.querySelectorAll('a').length===1,{timeout:12000});
+ assert(!await assetPage.locator('#richEmail').evaluate(frame=>frame.contentDocument.body.innerText.includes('promote this content to your customers through the Partner Marketing Hub')),'No invented campaign CTA when PMH link is absent');
+ console.log('PASS: No false PMH campaign CTA if the source record has no link');
  await assetPage.goto(assetBase);
  await assetPage.locator('#title').filter({hasText:'not available to share yet'}).waitFor({timeout:25000});
  assert(await assetPage.locator('#edit').isHidden(),'Missing asset must not select an unrelated draft');
