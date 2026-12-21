@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Partner Paid Media Engagement</title>
+  <style>
+    :root{color-scheme:light;--red:#c00;--ink:#171717;--muted:#565656;--line:#dedede}
+    *{box-sizing:border-box}
+    body{margin:0;font:15px/1.5 Arial,Helvetica,sans-serif;color:var(--ink);background:#fff}
+    .wrap{max-width:1260px;margin:0 auto;padding:0 18px 14px}
+    header{border-top:4px solid var(--red);padding:15px 0 12px}
+    .title-row{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap}
+    h1{font-size:clamp(23px,3vw,30px);letter-spacing:-.4px;line-height:1.2;margin:0;font-weight:700}
+    .intro{margin:5px 0 11px;color:var(--muted);max-width:1000px}
+    .button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:9px 15px;border:1px solid #b00000;background:var(--red);color:#fff;font-size:14px;font-weight:700;text-decoration:none;border-radius:3px;white-space:nowrap}
+    .button:hover{background:#a70000}
+    .button:focus-visible{outline:3px solid #1a73e8;outline-offset:3px}
+    .guide{border:1px solid var(--line);border-left:4px solid var(--red);border-radius:3px;background:#fafafa;padding:10px 13px}
+    h2{font-size:15px;line-height:1.3;margin:0 0 7px}
+    ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px 18px;list-style:none;margin:0;padding:0;counter-reset:step}
+    li{counter-increment:step;display:flex;gap:9px;align-items:flex-start;font-size:14px;line-height:1.35}
+    li::before{content:counter(step);font-weight:700;color:white;background:#333;display:flex;justify-content:center;align-items:center;flex:0 0 24px;height:24px;border-radius:50%;font-size:13px}
+    .note{font-size:12px;line-height:1.4;color:var(--muted);margin:8px 0 0}
+    .report{margin:0;overflow:hidden;border:1px solid var(--line);border-radius:3px;background:#f4f4f4}
+    iframe{display:block;width:100%;aspect-ratio:4/3;border:0;min-height:450px;background:white}
+    footer{font-size:12px;color:var(--muted);padding:8px 0 0}
+    footer a{color:#8c0000}
+    @media(max-width:660px){.wrap{padding:0 10px 12px}header{padding-top:10px}ol{grid-template-columns:1fr}.button{white-space:normal}iframe{min-height:550px}.title-row{gap:8px}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div class="title-row">
+        <h1>Partner Paid Media Engagement</h1>
+        <a class="button" href="https://datastudio.google.com/s/hGsKEvnyxVY" target="_blank" rel="noopener noreferrer">Open full report in new tab <span aria-hidden="true">&#8599;</span></a>
+      </div>
+      <p class="intro">See which companies are engaging with our LinkedIn partner campaigns. Use the latest available reporting to identify engagement across your accounts and inform partner follow-up.</p>
+      <section class="guide" aria-labelledby="download-heading">
+        <h2 id="download-heading">How to download the full Companies Engaged list</h2>
+        <ol>
+          <li><span>Select your <strong>Region</strong> (e.g. AMER) and the desired <strong>date range</strong>.</span></li>
+          <li><span>Hover over the <strong>Companies engaged</strong> pie chart and click the three-dot <strong>More</strong> menu.</span></li>
+          <li><span>Select <strong>Export chart &gt; Data</strong>, choose CSV (Excel), and click <strong>Export</strong>.</span></li>
+        </ol>
+        <p class="note">The pie chart highlights leading companies; the export includes the additional companies grouped as &ldquo;Others&rdquo; that are available in the report. If the download is unavailable here, open the full report in a new tab and repeat these steps.</p>
+      </section>
+    </header>
+    <section class="report" aria-label="Live LinkedIn VAR and VAD regional overview">
+      <iframe title="LinkedIn Overview — VAR + VAD" src="https://datastudio.google.com/embed/reporting/185623c5-0f3a-4266-8503-47e2439b9d69/page/p_cfzsef8o7d" width="1200" height="900" allowfullscreen sandbox="allow-storage-access-by-user-activation allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox allow-downloads"></iframe>
+    </section>
+    <footer>Data updates according to the source report's refresh schedule. Existing Data Studio access permissions apply. <a href="https://datastudio.google.com/s/hGsKEvnyxVY" target="_blank" rel="noopener noreferrer">Trouble viewing the embedded report? Open it directly.</a></footer>
+  </main>
+</body>
+</html>
