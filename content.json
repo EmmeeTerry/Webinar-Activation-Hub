@@ -1,5 +1,5 @@
 {
-  "lastRefreshed": "2026-12-22T18:37:36.515445+00:00",
+  "lastRefreshed": "2026-12-22T21:36:19.352258+00:00",
   "items": [
     {
       "id": "10-reasons-to-buy-build-or-borrow-ai-implementation-ebook-1",
@@ -2121,10 +2121,11 @@
       "partnerUse": true,
       "paidMediaDate": "2026-06-01",
       "paidMediaDateDisplay": "Jun 01, 2026",
-      "primaryActivation": "Content Syndication, Outbound Email, Paid Social",
+      "primaryActivation": "Content Syndication, Outbound Email, Nurture Email, Paid Social",
       "plannedActivations": [
         "Content Syndication",
         "Outbound Email / Email Cadence",
+        "Nurture Email",
         "Paid Media"
       ],
       "marketingEmail": null,
@@ -4734,10 +4735,11 @@
       "partnerUse": true,
       "paidMediaDate": "2026-06-01",
       "paidMediaDateDisplay": "Jun 01, 2026",
-      "primaryActivation": "Webinar Syndication, Outbound Email, Paid Social, Sales Email",
+      "primaryActivation": "Webinar Syndication, Outbound Email, Nurture Email, Paid Social, Sales Email",
       "plannedActivations": [
         "Webinar Syndication",
         "Outbound Email / Email Cadence",
+        "Nurture Email",
         "Paid Media",
         "Sales Outreach",
         "Content Syndication"
@@ -11794,8 +11796,9 @@
       "partnerUse": true,
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
-      "primaryActivation": "Sales Enablement",
+      "primaryActivation": "Nurture Email, Sales Enablement",
       "plannedActivations": [
+        "Nurture Email",
         "Sales Enablement"
       ],
       "marketingEmail": null,
