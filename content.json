@@ -1,5 +1,5 @@
 {
-  "lastRefreshed": "2026-12-23T08:10:50.113131+00:00",
+  "lastRefreshed": "2026-12-23T11:41:59.329709+00:00",
   "items": [
     {
       "id": "10-reasons-to-buy-build-or-borrow-ai-implementation-ebook-1",
@@ -7,7 +7,7 @@
       "url": "https://www.hitachivantara.com/en-us/gated-forms/ten-reasons-buy-build-borrow-ai-implementation",
       "type": "eBook",
       "campaign": "AI Data Foundation",
-      "useCase": "High Performance AI-Ready Infrastructure, performa, storage",
+      "useCase": "High Performance AI-Ready Infrastructure",
       "funnelStage": "TOFU",
       "ownerTeam": "PMM",
       "audience": "Enterprise",
@@ -4693,9 +4693,9 @@
         "Nurture Email"
       ],
       "marketingEmail": null,
-      "outboundEmailEnterprise": null,
-      "outboundBannerEnterprise": null,
-      "marketoPreviewEnterprise": null,
+      "outboundEmailEnterprise": "https://hitachivantara.sharepoint.com/:w:/s/GlobalCampaignsAssets505/IQBHsGtJm9NxTqSNIcW97yuVAck0nKXz2OWDj9Ea5YyAZzA?e=SpNSuS",
+      "outboundBannerEnterprise": "https://brand.hitachivantara.com/studio/#/designs?create=true&template=874289&page=template_preview",
+      "marketoPreviewEnterprise": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3788&isPreview",
       "paidSocialAds": "https://hitachi-vantara.github.io/paid-media-hub/?asset=eBook-legacy-to-velocity",
       "salesEmail": null,
       "sdrEmail": null,
@@ -4712,7 +4712,7 @@
       "newsAnnouncement": "Not Requested",
       "newsPublishedUrl": null,
       "newsPublishedDate": null,
-      "marketoOutboundImage": null,
+      "marketoOutboundImage": "https://sj17.marketodesigner.com/m?explictHostname=app-sj17.marketo.com#EME3788&isPreview",
       "partnerCampaignLink": "https://app.smartsheet.com/reports/9hV7q8xGHHHh55pQpvP3vG7crfPqQrGHHqQ7CpV1",
       "fiscalYear": "FY26",
       "fiscalQuarter": "Q4",
@@ -5525,9 +5525,10 @@
       "partnerUse": true,
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
-      "primaryActivation": "Outbound Email, Sales Enablement",
+      "primaryActivation": "Outbound Email, Nurture Email, Sales Enablement",
       "plannedActivations": [
         "Outbound Email / Email Cadence",
+        "Nurture Email",
         "Sales Enablement"
       ],
       "marketingEmail": null,
@@ -7806,7 +7807,7 @@
       "funnelStage": "MOFU",
       "ownerTeam": "PMM",
       "audience": "Enterprise, Midmarket",
-      "status": "Updates Required",
+      "status": "Expired",
       "region": "Global",
       "publishDate": "2024-05-01",
       "publishDateDisplay": "May 01, 2024",
@@ -8117,7 +8118,7 @@
       "funnelStage": "MOFU",
       "ownerTeam": "PMM",
       "audience": "Enterprise, Midmarket",
-      "status": "Updates Required",
+      "status": "Expired",
       "region": "Global",
       "publishDate": "2026-04-01",
       "publishDateDisplay": "Apr 01, 2026",
@@ -8318,10 +8319,11 @@
       "partnerUse": true,
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
-      "primaryActivation": "Content Syndication, Outbound Email",
+      "primaryActivation": "Content Syndication, Outbound Email, Nurture Email",
       "plannedActivations": [
         "Content Syndication",
-        "Outbound Email / Email Cadence"
+        "Outbound Email / Email Cadence",
+        "Nurture Email"
       ],
       "marketingEmail": null,
       "outboundEmailEnterprise": "https://hitachivantara.sharepoint.com/:w:/s/GlobalCampaignsAssets505/IQCLZ_xU4TYiTKdUjaKBqiPQAaSYZgV1P4g2ljmuWhlgmCU?e=G2GqLm",
@@ -11844,10 +11846,11 @@
       "partnerUse": true,
       "paidMediaDate": null,
       "paidMediaDateDisplay": "",
-      "primaryActivation": "Webinar Syndication, Outbound Email, Sales Email",
+      "primaryActivation": "Webinar Syndication, Outbound Email, Nurture Email, Sales Email",
       "plannedActivations": [
         "Webinar Syndication",
         "Outbound Email / Email Cadence",
+        "Nurture Email",
         "Sales Outreach",
         "Content Syndication"
       ],
